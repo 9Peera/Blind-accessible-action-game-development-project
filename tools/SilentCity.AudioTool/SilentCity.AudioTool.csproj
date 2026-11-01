@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Audio production helper: exports the voice script and the sound cue sheet, checks recorded files,
+    and imports recordings into the game (convert, trim, level, loop).
+      run: see the top of Program.cs
+    It compiles the game's sound list (SoundSynth*.cs) directly, so it always knows every sound name.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseAppHost>false</UseAppHost>
+    <RootNamespace>SilentCity.AudioTool</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\SilentCity.Core\SilentCity.Core.csproj" />
+    <Compile Include="..\..\src\SilentCity.Game\SoundSynth*.cs" Link="SoundSynth\%(Filename)%(Extension)" />
+  </ItemGroup>
+
+</Project>

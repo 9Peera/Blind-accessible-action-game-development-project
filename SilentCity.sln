@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{0EDDB598-68CF-4BF9-A045-BFFFDDC0A0CF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SilentCity.Core", "src\SilentCity.Core\SilentCity.Core.csproj", "{64A36A14-7F0E-4842-8A98-DCF04AE3FF1F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{B84C1292-7B90-4498-A1BC-89EA1DCCB804}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SilentCity.SelfTest", "tests\SilentCity.SelfTest\SilentCity.SelfTest.csproj", "{8D683052-F67E-4E17-9A0E-7D4521C6F2A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SilentCity.Game", "src\SilentCity.Game\SilentCity.Game.csproj", "{EBFDD6F8-38E8-40DC-884A-3E662B29E76C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SilentCity.Server", "src\SilentCity.Server\SilentCity.Server.csproj", "{3C1585B1-7A0B-466A-B0E8-5699C5BE85F4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tools", "tools", "{CCBED3BC-1A1C-43F8-888C-D0A9DCBAC900}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SilentCity.AudioTool", "tools\SilentCity.AudioTool\SilentCity.AudioTool.csproj", "{D963C2C6-A480-4555-AAC0-55EB01E5E080}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{64A36A14-7F0E-4842-8A98-DCF04AE3FF1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64A36A14-7F0E-4842-8A98-DCF04AE3FF1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64A36A14-7F0E-4842-8A98-DCF04AE3FF1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64A36A14-7F0E-4842-8A98-DCF04AE3FF1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D683052-F67E-4E17-9A0E-7D4521C6F2A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D683052-F67E-4E17-9A0E-7D4521C6F2A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D683052-F67E-4E17-9A0E-7D4521C6F2A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D683052-F67E-4E17-9A0E-7D4521C6F2A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EBFDD6F8-38E8-40DC-884A-3E662B29E76C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBFDD6F8-38E8-40DC-884A-3E662B29E76C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBFDD6F8-38E8-40DC-884A-3E662B29E76C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBFDD6F8-38E8-40DC-884A-3E662B29E76C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C1585B1-7A0B-466A-B0E8-5699C5BE85F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C1585B1-7A0B-466A-B0E8-5699C5BE85F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C1585B1-7A0B-466A-B0E8-5699C5BE85F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C1585B1-7A0B-466A-B0E8-5699C5BE85F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D963C2C6-A480-4555-AAC0-55EB01E5E080}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D963C2C6-A480-4555-AAC0-55EB01E5E080}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D963C2C6-A480-4555-AAC0-55EB01E5E080}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D963C2C6-A480-4555-AAC0-55EB01E5E080}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{64A36A14-7F0E-4842-8A98-DCF04AE3FF1F} = {0EDDB598-68CF-4BF9-A045-BFFFDDC0A0CF}
+		{8D683052-F67E-4E17-9A0E-7D4521C6F2A7} = {B84C1292-7B90-4498-A1BC-89EA1DCCB804}
+		{EBFDD6F8-38E8-40DC-884A-3E662B29E76C} = {0EDDB598-68CF-4BF9-A045-BFFFDDC0A0CF}
+		{3C1585B1-7A0B-466A-B0E8-5699C5BE85F4} = {0EDDB598-68CF-4BF9-A045-BFFFDDC0A0CF}
+		{D963C2C6-A480-4555-AAC0-55EB01E5E080} = {CCBED3BC-1A1C-43F8-888C-D0A9DCBAC900}
+	EndGlobalSection
+EndGlobal

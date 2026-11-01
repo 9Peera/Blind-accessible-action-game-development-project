@@ -1,0 +1,1345 @@
+[
+  {
+    "id": "m1",
+    "map": "er",
+    "titleKey": "m1.title",
+    "briefingKey": "m1.briefing",
+    "completeKey": "m1.complete",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 6
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 7
+      },
+      {
+        "type": "screamer",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 75,
+      "maxAlive": 7,
+      "types": [
+        "hollow"
+      ]
+    },
+    "stages": [
+      {
+        "type": "collect",
+        "item": "medsupply",
+        "count": 3,
+        "textKey": "stage.m1.collect"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "hospital",
+    "lootChance": 0.7,
+    "tape": "tape_1",
+    "reward": {
+      "scrap": 120,
+      "cloth": 4,
+      "chemical": 2
+    },
+    "chapter": 1,
+    "reverb": "room",
+    "ambience": "ambience"
+  },
+  {
+    "id": "m2",
+    "map": "ward",
+    "titleKey": "m2.title",
+    "briefingKey": "m2.briefing",
+    "completeKey": "m2.complete",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 6
+      },
+      {
+        "type": "screamer",
+        "count": 2
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 6
+      },
+      {
+        "type": "screamer",
+        "count": 2
+      },
+      {
+        "type": "crawler",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 70,
+      "maxAlive": 8,
+      "types": [
+        "hollow",
+        "hollow",
+        "screamer"
+      ]
+    },
+    "stages": [
+      {
+        "type": "rescue",
+        "textKey": "stage.m2.rescue"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.m2.extract"
+      }
+    ],
+    "loot": "hospital",
+    "lootChance": 0.7,
+    "tape": "tape_2",
+    "blueprint": "blueprint_shotgun",
+    "reward": {
+      "scrap": 150,
+      "spring": 3
+    },
+    "chapter": 1,
+    "reverb": "room",
+    "ambience": "ambience"
+  },
+  {
+    "id": "m3",
+    "map": "basement",
+    "titleKey": "m3.title",
+    "briefingKey": "m3.briefing",
+    "completeKey": "m3.complete",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 4
+      },
+      {
+        "type": "crawler",
+        "count": 4
+      },
+      {
+        "type": "pob",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "crawler",
+        "count": 4
+      },
+      {
+        "type": "pob",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 80,
+      "maxAlive": 8,
+      "types": [
+        "hollow",
+        "crawler"
+      ]
+    },
+    "stages": [
+      {
+        "type": "collect",
+        "item": "receiver_part",
+        "count": 3,
+        "textKey": "stage.m3.collect"
+      },
+      {
+        "type": "defend",
+        "seconds": 60,
+        "waveEvery": 12,
+        "waves": [
+          {
+            "type": "hollow",
+            "count": 2
+          },
+          {
+            "type": "crawler",
+            "count": 1
+          }
+        ],
+        "textKey": "stage.m3.defend"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "hospital",
+    "lootChance": 0.7,
+    "tape": "tape_3",
+    "blueprint": "blueprint_crossbow",
+    "reward": {
+      "scrap": 200,
+      "gunpowder": 4,
+      "pipe": 2
+    },
+    "chapter": 1,
+    "reverb": "room",
+    "ambience": "ambience"
+  },
+  {
+    "id": "m4",
+    "map": "surgery",
+    "titleKey": "m4.title",
+    "briefingKey": "m4.briefing",
+    "completeKey": "m4.complete",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 3
+      },
+      {
+        "type": "crawler",
+        "count": 2
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "crawler",
+        "count": 2
+      },
+      {
+        "type": "pob",
+        "count": 1
+      }
+    ],
+    "stages": [
+      {
+        "type": "boss",
+        "textKey": "stage.m4.boss"
+      }
+    ],
+    "loot": "hospital",
+    "lootChance": 0.7,
+    "tape": "tape_4",
+    "reward": {
+      "scrap": 400,
+      "circuit": 2
+    },
+    "chapter": 1,
+    "reverb": "hall",
+    "ambience": "ambience",
+    "boss": "nurse"
+  },
+  {
+    "id": "m5",
+    "chapter": 2,
+    "map": "station",
+    "titleKey": "m5.title",
+    "briefingKey": "m5.briefing",
+    "completeKey": "m5.complete",
+    "reverb": "hall",
+    "ambience": "subway_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "screamer",
+        "count": 1
+      },
+      {
+        "type": "stalker",
+        "count": 2
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "screamer",
+        "count": 1
+      },
+      {
+        "type": "stalker",
+        "count": 2
+      },
+      {
+        "type": "rat",
+        "count": 4
+      }
+    ],
+    "reinforce": {
+      "every": 70,
+      "maxAlive": 9,
+      "types": [
+        "hollow",
+        "hollow",
+        "stalker"
+      ]
+    },
+    "stages": [
+      {
+        "type": "collect",
+        "item": "relay",
+        "count": 3,
+        "textKey": "stage.m5.collect"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "subway",
+    "lootChance": 0.7,
+    "tape": "tape_5",
+    "blueprint": "blueprint_rifle",
+    "reward": {
+      "scrap": 250,
+      "wire": 3,
+      "speaker": 1
+    }
+  },
+  {
+    "id": "m6",
+    "chapter": 2,
+    "map": "tunnel",
+    "titleKey": "m6.title",
+    "briefingKey": "m6.briefing",
+    "completeKey": "m6.complete",
+    "reverb": "tunnel",
+    "ambience": "subway_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 4
+      },
+      {
+        "type": "crawler",
+        "count": 2
+      },
+      {
+        "type": "taihong",
+        "count": 2
+      },
+      {
+        "type": "rat",
+        "count": 5
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "crawler",
+        "count": 2
+      },
+      {
+        "type": "taihong",
+        "count": 2
+      },
+      {
+        "type": "rat",
+        "count": 6
+      },
+      {
+        "type": "stalker",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 75,
+      "maxAlive": 10,
+      "types": [
+        "hollow",
+        "rat",
+        "rat"
+      ]
+    },
+    "stages": [
+      {
+        "type": "rescue",
+        "textKey": "stage.m6.rescue"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.m6.extract"
+      }
+    ],
+    "loot": "subway",
+    "lootChance": 0.7,
+    "tape": "tape_6",
+    "blueprint": "blueprint_smg",
+    "reward": {
+      "scrap": 280,
+      "circuit": 1,
+      "gunpowder": 4
+    }
+  },
+  {
+    "id": "m7",
+    "chapter": 2,
+    "map": "depot",
+    "titleKey": "m7.title",
+    "briefingKey": "m7.briefing",
+    "completeKey": "m7.complete",
+    "reverb": "hall",
+    "ambience": "subway_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "stalker",
+        "count": 2
+      },
+      {
+        "type": "giant",
+        "count": 1
+      },
+      {
+        "type": "rat",
+        "count": 4
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 6
+      },
+      {
+        "type": "stalker",
+        "count": 2
+      },
+      {
+        "type": "giant",
+        "count": 1
+      },
+      {
+        "type": "rat",
+        "count": 6
+      },
+      {
+        "type": "screamer",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 80,
+      "maxAlive": 10,
+      "types": [
+        "hollow",
+        "rat"
+      ]
+    },
+    "stages": [
+      {
+        "type": "collect",
+        "item": "fuse",
+        "count": 2,
+        "textKey": "stage.m7.collect"
+      },
+      {
+        "type": "defend",
+        "seconds": 75,
+        "waveEvery": 12,
+        "waves": [
+          {
+            "type": "rat",
+            "count": 3
+          },
+          {
+            "type": "hollow",
+            "count": 1
+          }
+        ],
+        "textKey": "stage.m7.defend"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "subway",
+    "lootChance": 0.7,
+    "tape": "tape_7",
+    "reward": {
+      "scrap": 300,
+      "magnet": 1,
+      "pipe": 2
+    }
+  },
+  {
+    "id": "m8",
+    "chapter": 2,
+    "map": "kingtunnel",
+    "titleKey": "m8.title",
+    "briefingKey": "m8.briefing",
+    "completeKey": "m8.complete",
+    "reverb": "tunnel",
+    "ambience": "subway_ambience",
+    "boss": "tunnelking",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 3
+      },
+      {
+        "type": "rat",
+        "count": 4
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "rat",
+        "count": 6
+      },
+      {
+        "type": "giant",
+        "count": 1
+      },
+      {
+        "type": "taihong",
+        "count": 1
+      }
+    ],
+    "stages": [
+      {
+        "type": "boss",
+        "textKey": "stage.m8.boss"
+      }
+    ],
+    "loot": "subway",
+    "lootChance": 0.7,
+    "tape": "tape_8",
+    "reward": {
+      "scrap": 500,
+      "circuit": 2,
+      "magnet": 2
+    }
+  },
+  {
+    "id": "m9",
+    "chapter": 3,
+    "map": "pier",
+    "titleKey": "m9.title",
+    "briefingKey": "m9.briefing",
+    "completeKey": "m9.complete",
+    "reverb": "room",
+    "ambience": "canal_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "prai",
+        "count": 3
+      },
+      {
+        "type": "crawler",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "prai",
+        "count": 4
+      },
+      {
+        "type": "crawler",
+        "count": 2
+      },
+      {
+        "type": "stalker",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 75,
+      "maxAlive": 10,
+      "types": [
+        "hollow",
+        "prai"
+      ]
+    },
+    "stages": [
+      {
+        "type": "collect",
+        "item": "boat_part",
+        "count": 3,
+        "textKey": "stage.m9.collect"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "canal",
+    "lootChance": 0.7,
+    "tape": "tape_9",
+    "reward": {
+      "scrap": 320,
+      "chemical": 3,
+      "cloth": 3
+    }
+  },
+  {
+    "id": "m10",
+    "chapter": 3,
+    "map": "market",
+    "titleKey": "m10.title",
+    "briefingKey": "m10.briefing",
+    "completeKey": "m10.complete",
+    "reverb": "room",
+    "ambience": "canal_ambience",
+    "keyItem": "house_key",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 4
+      },
+      {
+        "type": "prai",
+        "count": 4
+      },
+      {
+        "type": "mimic",
+        "count": 2
+      },
+      {
+        "type": "krasue",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "prai",
+        "count": 4
+      },
+      {
+        "type": "mimic",
+        "count": 2
+      },
+      {
+        "type": "krasue",
+        "count": 2
+      }
+    ],
+    "reinforce": {
+      "every": 80,
+      "maxAlive": 11,
+      "types": [
+        "hollow",
+        "prai",
+        "krasue"
+      ]
+    },
+    "stages": [
+      {
+        "type": "rescue",
+        "textKey": "stage.m10.rescue"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.m10.extract"
+      }
+    ],
+    "loot": "canal",
+    "lootChance": 0.7,
+    "tape": "tape_10",
+    "blueprint": "blueprint_flamethrower",
+    "reward": {
+      "scrap": 340,
+      "circuit": 1,
+      "pipe": 2
+    }
+  },
+  {
+    "id": "m11",
+    "chapter": 3,
+    "map": "canallock",
+    "titleKey": "m11.title",
+    "briefingKey": "m11.briefing",
+    "completeKey": "m11.complete",
+    "reverb": "hall",
+    "ambience": "canal_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 4
+      },
+      {
+        "type": "prai",
+        "count": 4
+      },
+      {
+        "type": "krasue",
+        "count": 2
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "prai",
+        "count": 5
+      },
+      {
+        "type": "krasue",
+        "count": 3
+      },
+      {
+        "type": "giant",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 80,
+      "maxAlive": 11,
+      "types": [
+        "hollow",
+        "krasue"
+      ]
+    },
+    "stages": [
+      {
+        "type": "defend",
+        "seconds": 90,
+        "waveEvery": 13,
+        "waves": [
+          {
+            "type": "krasue",
+            "count": 2
+          },
+          {
+            "type": "hollow",
+            "count": 1
+          }
+        ],
+        "textKey": "stage.m11.defend"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "canal",
+    "lootChance": 0.7,
+    "tape": "tape_11",
+    "reward": {
+      "scrap": 360,
+      "magnet": 1,
+      "chemical": 3
+    }
+  },
+  {
+    "id": "m12",
+    "chapter": 3,
+    "map": "basin",
+    "titleKey": "m12.title",
+    "briefingKey": "m12.briefing",
+    "completeKey": "m12.complete",
+    "reverb": "hall",
+    "ambience": "canal_ambience",
+    "boss": "nangkhlong",
+    "enemies": [
+      {
+        "type": "prai",
+        "count": 2
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "prai",
+        "count": 5
+      },
+      {
+        "type": "krasue",
+        "count": 3
+      }
+    ],
+    "stages": [
+      {
+        "type": "boss",
+        "textKey": "stage.m12.boss"
+      }
+    ],
+    "loot": "canal",
+    "lootChance": 0.8,
+    "tape": "tape_12",
+    "reward": {
+      "scrap": 600,
+      "circuit": 2,
+      "magnet": 2
+    }
+  },
+  {
+    "id": "m13",
+    "chapter": 4,
+    "map": "warehouse",
+    "titleKey": "m13.title",
+    "briefingKey": "m13.briefing",
+    "completeKey": "m13.complete",
+    "reverb": "factory",
+    "ambience": "factory_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "riveter",
+        "count": 4
+      },
+      {
+        "type": "stalker",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 6
+      },
+      {
+        "type": "riveter",
+        "count": 5
+      },
+      {
+        "type": "stalker",
+        "count": 2
+      }
+    ],
+    "reinforce": {
+      "every": 75,
+      "maxAlive": 12,
+      "types": [
+        "hollow",
+        "riveter"
+      ]
+    },
+    "stages": [
+      {
+        "type": "collect",
+        "item": "control_board",
+        "count": 3,
+        "textKey": "stage.m13.collect"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "factory",
+    "lootChance": 0.7,
+    "tape": "tape_13",
+    "reward": {
+      "scrap": 380,
+      "wire": 3,
+      "circuit": 1
+    }
+  },
+  {
+    "id": "m14",
+    "chapter": 4,
+    "map": "textile",
+    "titleKey": "m14.title",
+    "briefingKey": "m14.briefing",
+    "completeKey": "m14.complete",
+    "reverb": "factory",
+    "ambience": "factory_ambience",
+    "keyItem": "factory_key",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 4
+      },
+      {
+        "type": "riveter",
+        "count": 3
+      },
+      {
+        "type": "kahang",
+        "count": 3
+      },
+      {
+        "type": "screamer",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "riveter",
+        "count": 4
+      },
+      {
+        "type": "kahang",
+        "count": 3
+      },
+      {
+        "type": "screamer",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 80,
+      "maxAlive": 12,
+      "types": [
+        "hollow",
+        "kahang",
+        "riveter"
+      ]
+    },
+    "stages": [
+      {
+        "type": "rescue",
+        "textKey": "stage.m14.rescue"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.m14.extract"
+      }
+    ],
+    "loot": "factory",
+    "lootChance": 0.7,
+    "tape": "tape_14",
+    "blueprint": "blueprint_arcgun",
+    "reward": {
+      "scrap": 400,
+      "magnet": 1,
+      "wire": 2
+    }
+  },
+  {
+    "id": "m15",
+    "chapter": 4,
+    "map": "powerplant",
+    "titleKey": "m15.title",
+    "briefingKey": "m15.briefing",
+    "completeKey": "m15.complete",
+    "reverb": "factory",
+    "ambience": "factory_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 4
+      },
+      {
+        "type": "riveter",
+        "count": 2
+      },
+      {
+        "type": "kahang",
+        "count": 2
+      },
+      {
+        "type": "giant",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "riveter",
+        "count": 4
+      },
+      {
+        "type": "kahang",
+        "count": 3
+      },
+      {
+        "type": "giant",
+        "count": 1
+      }
+    ],
+    "reinforce": {
+      "every": 80,
+      "maxAlive": 12,
+      "types": [
+        "hollow",
+        "riveter",
+        "kahang"
+      ]
+    },
+    "stages": [
+      {
+        "type": "defend",
+        "seconds": 100,
+        "waveEvery": 14,
+        "waves": [
+          {
+            "type": "hollow",
+            "count": 2
+          },
+          {
+            "type": "kahang",
+            "count": 1
+          }
+        ],
+        "textKey": "stage.m15.defend"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "factory",
+    "lootChance": 0.7,
+    "tape": "tape_15",
+    "reward": {
+      "scrap": 420,
+      "circuit": 2,
+      "spring": 2
+    }
+  },
+  {
+    "id": "m16",
+    "chapter": 4,
+    "map": "yard",
+    "titleKey": "m16.title",
+    "briefingKey": "m16.briefing",
+    "completeKey": "m16.complete",
+    "reverb": "none",
+    "ambience": "factory_ambience",
+    "boss": "pusom",
+    "enemies": [
+      {
+        "type": "riveter",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "riveter",
+        "count": 4
+      },
+      {
+        "type": "kahang",
+        "count": 3
+      },
+      {
+        "type": "hollow",
+        "count": 4
+      }
+    ],
+    "stages": [
+      {
+        "type": "boss",
+        "textKey": "stage.m16.boss"
+      }
+    ],
+    "loot": "factory",
+    "lootChance": 0.8,
+    "tape": "tape_16",
+    "reward": {
+      "scrap": 650,
+      "circuit": 2,
+      "magnet": 2
+    }
+  },
+  {
+    "id": "m17",
+    "chapter": 5,
+    "map": "plaza",
+    "titleKey": "m17.title",
+    "briefingKey": "m17.briefing",
+    "completeKey": "m17.complete",
+    "reverb": "none",
+    "ambience": "tower_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "listener",
+        "count": 4
+      },
+      {
+        "type": "screamer",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 6
+      },
+      {
+        "type": "listener",
+        "count": 5
+      },
+      {
+        "type": "riveter",
+        "count": 2
+      }
+    ],
+    "reinforce": {
+      "every": 75,
+      "maxAlive": 12,
+      "types": [
+        "hollow",
+        "listener"
+      ]
+    },
+    "stages": [
+      {
+        "type": "silence",
+        "textKey": "stage.m17.silence"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "tower",
+    "lootChance": 0.7,
+    "tape": "tape_17",
+    "reward": {
+      "scrap": 420,
+      "speaker": 1,
+      "circuit": 1
+    }
+  },
+  {
+    "id": "m18",
+    "chapter": 5,
+    "map": "studio",
+    "titleKey": "m18.title",
+    "briefingKey": "m18.briefing",
+    "completeKey": "m18.complete",
+    "reverb": "room",
+    "ambience": "tower_ambience",
+    "keyItem": "studio_key",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 4
+      },
+      {
+        "type": "listener",
+        "count": 4
+      },
+      {
+        "type": "pret",
+        "count": 1
+      },
+      {
+        "type": "kahang",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "listener",
+        "count": 5
+      },
+      {
+        "type": "pret",
+        "count": 2
+      }
+    ],
+    "reinforce": {
+      "every": 80,
+      "maxAlive": 12,
+      "types": [
+        "hollow",
+        "listener"
+      ]
+    },
+    "stages": [
+      {
+        "type": "rescue",
+        "textKey": "stage.m18.rescue"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.m18.extract"
+      }
+    ],
+    "loot": "tower",
+    "lootChance": 0.7,
+    "tape": "tape_18",
+    "blueprint": "blueprint_sonic",
+    "reward": {
+      "scrap": 440,
+      "speaker": 1,
+      "magnet": 1
+    }
+  },
+  {
+    "id": "m19",
+    "chapter": 5,
+    "map": "liftroom",
+    "titleKey": "m19.title",
+    "briefingKey": "m19.briefing",
+    "completeKey": "m19.complete",
+    "reverb": "factory",
+    "ambience": "tower_ambience",
+    "enemies": [
+      {
+        "type": "hollow",
+        "count": 4
+      },
+      {
+        "type": "listener",
+        "count": 3
+      },
+      {
+        "type": "riveter",
+        "count": 2
+      },
+      {
+        "type": "pret",
+        "count": 1
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "hollow",
+        "count": 5
+      },
+      {
+        "type": "listener",
+        "count": 4
+      },
+      {
+        "type": "riveter",
+        "count": 2
+      },
+      {
+        "type": "pret",
+        "count": 2
+      }
+    ],
+    "reinforce": {
+      "every": 80,
+      "maxAlive": 12,
+      "types": [
+        "hollow",
+        "listener",
+        "kahang"
+      ]
+    },
+    "stages": [
+      {
+        "type": "defend",
+        "seconds": 110,
+        "waveEvery": 15,
+        "waves": [
+          {
+            "type": "hollow",
+            "count": 2
+          },
+          {
+            "type": "listener",
+            "count": 1
+          }
+        ],
+        "textKey": "stage.m19.defend"
+      },
+      {
+        "type": "extract",
+        "textKey": "stage.extract"
+      }
+    ],
+    "loot": "tower",
+    "lootChance": 0.7,
+    "tape": "tape_19",
+    "reward": {
+      "scrap": 460,
+      "circuit": 2,
+      "spring": 2
+    }
+  },
+  {
+    "id": "m20",
+    "chapter": 5,
+    "map": "booth",
+    "titleKey": "m20.title",
+    "briefingKey": "m20.briefing",
+    "completeKey": "m20.complete",
+    "reverb": "hall",
+    "ambience": "tower_ambience",
+    "boss": "announcer",
+    "enemies": [
+      {
+        "type": "listener",
+        "count": 2
+      }
+    ],
+    "scavengeEnemies": [
+      {
+        "type": "listener",
+        "count": 5
+      },
+      {
+        "type": "pret",
+        "count": 2
+      },
+      {
+        "type": "hollow",
+        "count": 4
+      }
+    ],
+    "stages": [
+      {
+        "type": "boss",
+        "textKey": "stage.m20.boss"
+      }
+    ],
+    "loot": "tower",
+    "lootChance": 0.8,
+    "tape": "tape_20",
+    "reward": {
+      "scrap": 1000,
+      "circuit": 3,
+      "magnet": 3
+    }
+  }
+]

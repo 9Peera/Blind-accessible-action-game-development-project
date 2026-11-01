@@ -1,0 +1,566 @@
+{
+  "hospital": [
+    {
+      "item": "scrap",
+      "weight": 30,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "cloth",
+      "weight": 14
+    },
+    {
+      "item": "chemical",
+      "weight": 12
+    },
+    {
+      "item": "spring",
+      "weight": 8
+    },
+    {
+      "item": "wire",
+      "weight": 8
+    },
+    {
+      "item": "gunpowder",
+      "weight": 8
+    },
+    {
+      "item": "pipe",
+      "weight": 5
+    },
+    {
+      "item": "bandage",
+      "weight": 8
+    },
+    {
+      "item": "ammo_pistol",
+      "weight": 14,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "battery",
+      "weight": 6
+    },
+    {
+      "item": "medkit",
+      "weight": 3
+    },
+    {
+      "item": "circuit",
+      "weight": 3
+    },
+    {
+      "item": "magnet",
+      "weight": 1
+    },
+    {
+      "item": "speaker",
+      "weight": 1
+    },
+    {
+      "item": "ammo_shell",
+      "weight": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "ammo_bolt",
+      "weight": 3,
+      "min": 2,
+      "max": 3
+    },
+    {
+      "item": "stim",
+      "weight": 2
+    },
+    {
+      "item": "blueprint_silencer",
+      "weight": 1
+    }
+  ],
+  "enemy": [
+    {
+      "item": "scrap",
+      "weight": 40,
+      "min": 3,
+      "max": 8
+    },
+    {
+      "item": "ammo_pistol",
+      "weight": 25,
+      "min": 3,
+      "max": 6
+    },
+    {
+      "item": "cloth",
+      "weight": 10
+    },
+    {
+      "item": "bandage",
+      "weight": 8
+    },
+    {
+      "item": "battery",
+      "weight": 6
+    },
+    {
+      "item": "chemical",
+      "weight": 6
+    },
+    {
+      "item": "ammo_shell",
+      "weight": 5,
+      "min": 2,
+      "max": 3
+    }
+  ],
+  "rare": [
+    {
+      "item": "scrap",
+      "weight": 30,
+      "min": 15,
+      "max": 30
+    },
+    {
+      "item": "circuit",
+      "weight": 20
+    },
+    {
+      "item": "magnet",
+      "weight": 15
+    },
+    {
+      "item": "speaker",
+      "weight": 15
+    },
+    {
+      "item": "medkit",
+      "weight": 10
+    },
+    {
+      "item": "stim",
+      "weight": 10
+    }
+  ],
+  "boss": [
+    {
+      "item": "scrap",
+      "weight": 40,
+      "min": 60,
+      "max": 100
+    },
+    {
+      "item": "circuit",
+      "weight": 20
+    },
+    {
+      "item": "magnet",
+      "weight": 20
+    },
+    {
+      "item": "medkit",
+      "weight": 20
+    }
+  ],
+  "city": [
+    {
+      "item": "scrap",
+      "weight": 34,
+      "min": 6,
+      "max": 16
+    },
+    {
+      "item": "cloth",
+      "weight": 14
+    },
+    {
+      "item": "wire",
+      "weight": 10
+    },
+    {
+      "item": "spring",
+      "weight": 7
+    },
+    {
+      "item": "chemical",
+      "weight": 8
+    },
+    {
+      "item": "gunpowder",
+      "weight": 7
+    },
+    {
+      "item": "pipe",
+      "weight": 4
+    },
+    {
+      "item": "bandage",
+      "weight": 8
+    },
+    {
+      "item": "battery",
+      "weight": 6
+    },
+    {
+      "item": "ammo_pistol",
+      "weight": 12,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "ammo_shell",
+      "weight": 3,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "medkit",
+      "weight": 2
+    },
+    {
+      "item": "circuit",
+      "weight": 2
+    }
+  ],
+  "subway": [
+    {
+      "item": "scrap",
+      "weight": 30,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "wire",
+      "weight": 12
+    },
+    {
+      "item": "cloth",
+      "weight": 8
+    },
+    {
+      "item": "spring",
+      "weight": 8
+    },
+    {
+      "item": "gunpowder",
+      "weight": 8
+    },
+    {
+      "item": "pipe",
+      "weight": 7
+    },
+    {
+      "item": "circuit",
+      "weight": 5
+    },
+    {
+      "item": "magnet",
+      "weight": 3
+    },
+    {
+      "item": "speaker",
+      "weight": 4
+    },
+    {
+      "item": "chemical",
+      "weight": 6
+    },
+    {
+      "item": "bandage",
+      "weight": 7
+    },
+    {
+      "item": "battery",
+      "weight": 8
+    },
+    {
+      "item": "ammo_pistol",
+      "weight": 12,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "ammo_shell",
+      "weight": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "ammo_rifle",
+      "weight": 3,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "medkit",
+      "weight": 3
+    },
+    {
+      "item": "lure",
+      "weight": 2
+    },
+    {
+      "item": "blueprint_silencer",
+      "weight": 1
+    }
+  ],
+  "canal": [
+    {
+      "item": "scrap",
+      "weight": 30,
+      "min": 8,
+      "max": 20
+    },
+    {
+      "item": "cloth",
+      "weight": 12
+    },
+    {
+      "item": "chemical",
+      "weight": 10
+    },
+    {
+      "item": "wire",
+      "weight": 8
+    },
+    {
+      "item": "spring",
+      "weight": 6
+    },
+    {
+      "item": "pipe",
+      "weight": 6
+    },
+    {
+      "item": "gunpowder",
+      "weight": 7
+    },
+    {
+      "item": "circuit",
+      "weight": 4
+    },
+    {
+      "item": "magnet",
+      "weight": 3
+    },
+    {
+      "item": "speaker",
+      "weight": 3
+    },
+    {
+      "item": "bandage",
+      "weight": 8
+    },
+    {
+      "item": "battery",
+      "weight": 7
+    },
+    {
+      "item": "ammo_pistol",
+      "weight": 10,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "ammo_shell",
+      "weight": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "ammo_rifle",
+      "weight": 3,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "holy_water",
+      "weight": 4
+    },
+    {
+      "item": "medkit",
+      "weight": 3
+    },
+    {
+      "item": "fuel",
+      "weight": 2,
+      "min": 8,
+      "max": 15
+    }
+  ],
+  "factory": [
+    {
+      "item": "scrap",
+      "weight": 30,
+      "min": 10,
+      "max": 22
+    },
+    {
+      "item": "wire",
+      "weight": 12
+    },
+    {
+      "item": "pipe",
+      "weight": 9
+    },
+    {
+      "item": "spring",
+      "weight": 8
+    },
+    {
+      "item": "chemical",
+      "weight": 7
+    },
+    {
+      "item": "gunpowder",
+      "weight": 7
+    },
+    {
+      "item": "circuit",
+      "weight": 5
+    },
+    {
+      "item": "magnet",
+      "weight": 4
+    },
+    {
+      "item": "speaker",
+      "weight": 3
+    },
+    {
+      "item": "bandage",
+      "weight": 8
+    },
+    {
+      "item": "battery",
+      "weight": 8
+    },
+    {
+      "item": "ammo_pistol",
+      "weight": 10,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "ammo_shell",
+      "weight": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "ammo_rifle",
+      "weight": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "medkit",
+      "weight": 3
+    },
+    {
+      "item": "fuel",
+      "weight": 2,
+      "min": 8,
+      "max": 15
+    },
+    {
+      "item": "cell",
+      "weight": 3,
+      "min": 3,
+      "max": 6
+    },
+    {
+      "item": "holy_water",
+      "weight": 2
+    }
+  ],
+  "tower": [
+    {
+      "item": "scrap",
+      "weight": 30,
+      "min": 10,
+      "max": 22
+    },
+    {
+      "item": "wire",
+      "weight": 12
+    },
+    {
+      "item": "pipe",
+      "weight": 9
+    },
+    {
+      "item": "spring",
+      "weight": 8
+    },
+    {
+      "item": "chemical",
+      "weight": 7
+    },
+    {
+      "item": "gunpowder",
+      "weight": 7
+    },
+    {
+      "item": "circuit",
+      "weight": 5
+    },
+    {
+      "item": "magnet",
+      "weight": 4
+    },
+    {
+      "item": "speaker",
+      "weight": 6
+    },
+    {
+      "item": "bandage",
+      "weight": 8
+    },
+    {
+      "item": "battery",
+      "weight": 8
+    },
+    {
+      "item": "ammo_pistol",
+      "weight": 10,
+      "min": 4,
+      "max": 8
+    },
+    {
+      "item": "ammo_shell",
+      "weight": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "ammo_rifle",
+      "weight": 4,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "item": "medkit",
+      "weight": 3
+    },
+    {
+      "item": "fuel",
+      "weight": 2,
+      "min": 8,
+      "max": 15
+    },
+    {
+      "item": "cell",
+      "weight": 3,
+      "min": 3,
+      "max": 6
+    },
+    {
+      "item": "holy_water",
+      "weight": 4
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  // The open city (Phase 3a). Zones are tile rectangles [x1, y1, x2, y2] on maps/city.txt.
+  // The first zone that contains a position wins: keep the shelter and the arena first.
+  "map": "city",
+  "home": [12, 17],
+  "zones": [
+    { "id": "shelter",    "kind": "safe",  "rect": [1, 1, 23, 17],   "nameKey": "zone.shelter" },
+    { "id": "arena",      "kind": "arena", "rect": [75, 41, 88, 58], "nameKey": "zone.arena" },
+    { "id": "glassworks", "kind": "area",  "rect": [27, 11, 48, 16], "nameKey": "zone.glassworks" },
+    { "id": "houses",     "kind": "area",  "rect": [26, 1, 48, 10],  "nameKey": "zone.houses" },
+    { "id": "canal",      "kind": "area",  "rect": [49, 1, 74, 17],  "nameKey": "zone.canal" },
+    { "id": "garage",     "kind": "area",  "rect": [75, 1, 88, 17],  "nameKey": "zone.garage" },
+    { "id": "mainroad",   "kind": "area",  "rect": [1, 18, 88, 20],  "nameKey": "zone.mainroad" },
+    { "id": "southroad",  "kind": "area",  "rect": [1, 38, 88, 40],  "nameKey": "zone.southroad" },
+    { "id": "flats",      "kind": "area",  "rect": [1, 21, 23, 37],  "nameKey": "zone.flats" },
+    { "id": "market",     "kind": "area",  "rect": [24, 21, 52, 37], "nameKey": "zone.market" },
+    { "id": "temple",     "kind": "area",  "rect": [53, 21, 71, 37], "nameKey": "zone.temple" },
+    { "id": "offices",    "kind": "area",  "rect": [72, 21, 88, 37], "nameKey": "zone.offices" },
+    { "id": "warehouse",  "kind": "area",  "rect": [1, 41, 23, 58],  "nameKey": "zone.warehouse" },
+    { "id": "depot",      "kind": "area",  "rect": [24, 41, 52, 58], "nameKey": "zone.depot" },
+    { "id": "templeyard", "kind": "area",  "rect": [53, 41, 74, 58], "nameKey": "zone.templeyard" }
+  ]
+}

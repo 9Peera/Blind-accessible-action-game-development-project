@@ -1,0 +1,544 @@
+[
+  {
+    "id": "scrap",
+    "nameKey": "item.scrap",
+    "category": "currency",
+    "rarity": 0,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "spring",
+    "nameKey": "item.spring",
+    "category": "material",
+    "rarity": 0,
+    "weight": 0.2,
+    "value": 6
+  },
+  {
+    "id": "wire",
+    "nameKey": "item.wire",
+    "category": "material",
+    "rarity": 0,
+    "weight": 0.2,
+    "value": 5
+  },
+  {
+    "id": "gunpowder",
+    "nameKey": "item.gunpowder",
+    "category": "material",
+    "rarity": 0,
+    "weight": 0.2,
+    "value": 4
+  },
+  {
+    "id": "cloth",
+    "nameKey": "item.cloth",
+    "category": "material",
+    "rarity": 0,
+    "weight": 0.1,
+    "value": 3
+  },
+  {
+    "id": "chemical",
+    "nameKey": "item.chemical",
+    "category": "material",
+    "rarity": 0,
+    "weight": 0.3,
+    "value": 5
+  },
+  {
+    "id": "pipe",
+    "nameKey": "item.pipe",
+    "category": "material",
+    "rarity": 0,
+    "weight": 0.8,
+    "value": 8
+  },
+  {
+    "id": "circuit",
+    "nameKey": "item.circuit",
+    "category": "rare",
+    "rarity": 2,
+    "weight": 0.2,
+    "value": 25
+  },
+  {
+    "id": "magnet",
+    "nameKey": "item.magnet",
+    "category": "rare",
+    "rarity": 2,
+    "weight": 0.5,
+    "value": 30
+  },
+  {
+    "id": "speaker",
+    "nameKey": "item.speaker",
+    "category": "rare",
+    "rarity": 2,
+    "weight": 0.6,
+    "value": 30
+  },
+  {
+    "id": "ammo_pistol",
+    "nameKey": "item.ammo_pistol",
+    "category": "ammo",
+    "rarity": 0,
+    "weight": 0.02,
+    "value": 1,
+    "pickupAmount": 6
+  },
+  {
+    "id": "ammo_shell",
+    "nameKey": "item.ammo_shell",
+    "category": "ammo",
+    "rarity": 0,
+    "weight": 0.05,
+    "value": 3,
+    "pickupAmount": 4
+  },
+  {
+    "id": "ammo_bolt",
+    "nameKey": "item.ammo_bolt",
+    "category": "ammo",
+    "rarity": 0,
+    "weight": 0.08,
+    "value": 3,
+    "pickupAmount": 3
+  },
+  {
+    "id": "bandage",
+    "nameKey": "item.bandage",
+    "category": "consumable",
+    "rarity": 0,
+    "weight": 0.1,
+    "value": 8
+  },
+  {
+    "id": "medkit",
+    "nameKey": "item.medkit",
+    "category": "consumable",
+    "rarity": 1,
+    "weight": 0.5,
+    "value": 25
+  },
+  {
+    "id": "stim",
+    "nameKey": "item.stim",
+    "category": "consumable",
+    "rarity": 1,
+    "weight": 0.1,
+    "value": 20
+  },
+  {
+    "id": "battery",
+    "nameKey": "item.battery",
+    "category": "consumable",
+    "rarity": 0,
+    "weight": 0.2,
+    "value": 10
+  },
+  {
+    "id": "medsupply",
+    "nameKey": "item.medsupply",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "receiver_part",
+    "nameKey": "item.receiver_part",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "keycard",
+    "nameKey": "item.keycard",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "blueprint_shotgun",
+    "nameKey": "item.blueprint_shotgun",
+    "category": "blueprint",
+    "rarity": 2,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "blueprint_crossbow",
+    "nameKey": "item.blueprint_crossbow",
+    "category": "blueprint",
+    "rarity": 2,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "blueprint_silencer",
+    "nameKey": "item.blueprint_silencer",
+    "category": "blueprint",
+    "rarity": 2,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_1",
+    "nameKey": "item.tape_1",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_2",
+    "nameKey": "item.tape_2",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_3",
+    "nameKey": "item.tape_3",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_4",
+    "nameKey": "item.tape_4",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "amulet_old",
+    "nameKey": "item.amulet_old",
+    "category": "charm",
+    "rarity": 3,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "lost_bag",
+    "nameKey": "item.lost_bag",
+    "category": "bag",
+    "rarity": 2,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "ammo_rifle",
+    "nameKey": "item.ammo_rifle",
+    "category": "ammo",
+    "rarity": 1,
+    "weight": 0.05,
+    "value": 6,
+    "pickupAmount": 4
+  },
+  {
+    "id": "relay",
+    "nameKey": "item.relay",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0.5,
+    "value": 0
+  },
+  {
+    "id": "fuse",
+    "nameKey": "item.fuse",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0.4,
+    "value": 0
+  },
+  {
+    "id": "lure",
+    "nameKey": "item.lure",
+    "category": "device",
+    "rarity": 1,
+    "weight": 0.5,
+    "value": 25
+  },
+  {
+    "id": "sound_bomb",
+    "nameKey": "item.sound_bomb",
+    "category": "device",
+    "rarity": 2,
+    "weight": 0.8,
+    "value": 40
+  },
+  {
+    "id": "blueprint_rifle",
+    "nameKey": "item.blueprint_rifle",
+    "category": "blueprint",
+    "rarity": 2,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "blueprint_smg",
+    "nameKey": "item.blueprint_smg",
+    "category": "blueprint",
+    "rarity": 2,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_5",
+    "nameKey": "item.tape_5",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_6",
+    "nameKey": "item.tape_6",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_7",
+    "nameKey": "item.tape_7",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_8",
+    "nameKey": "item.tape_8",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "fuel",
+    "nameKey": "item.fuel",
+    "category": "ammo",
+    "rarity": 1,
+    "weight": 0.03,
+    "value": 2,
+    "pickupAmount": 15
+  },
+  {
+    "id": "boat_part",
+    "nameKey": "item.boat_part",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 1.0,
+    "value": 0
+  },
+  {
+    "id": "house_key",
+    "nameKey": "item.house_key",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "holy_water",
+    "nameKey": "item.holy_water",
+    "category": "device",
+    "rarity": 1,
+    "weight": 0.4,
+    "value": 25
+  },
+  {
+    "id": "saisin",
+    "nameKey": "item.saisin",
+    "category": "device",
+    "rarity": 1,
+    "weight": 0.1,
+    "value": 30
+  },
+  {
+    "id": "blueprint_flamethrower",
+    "nameKey": "item.blueprint_flamethrower",
+    "category": "blueprint",
+    "rarity": 2,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "pha_yant",
+    "nameKey": "item.pha_yant",
+    "category": "charm",
+    "rarity": 3,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_9",
+    "nameKey": "item.tape_9",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_10",
+    "nameKey": "item.tape_10",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_11",
+    "nameKey": "item.tape_11",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_12",
+    "nameKey": "item.tape_12",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "cell",
+    "nameKey": "item.cell",
+    "category": "ammo",
+    "rarity": 1,
+    "weight": 0.05,
+    "value": 5,
+    "pickupAmount": 4
+  },
+  {
+    "id": "control_board",
+    "nameKey": "item.control_board",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0.8,
+    "value": 0
+  },
+  {
+    "id": "factory_key",
+    "nameKey": "item.factory_key",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "blueprint_arcgun",
+    "nameKey": "item.blueprint_arcgun",
+    "category": "blueprint",
+    "rarity": 2,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "shock_mine",
+    "nameKey": "item.shock_mine",
+    "category": "device",
+    "rarity": 1,
+    "weight": 0.6,
+    "value": 30
+  },
+  {
+    "id": "som_coin",
+    "nameKey": "item.som_coin",
+    "category": "charm",
+    "rarity": 3,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_13",
+    "nameKey": "item.tape_13",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_14",
+    "nameKey": "item.tape_14",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_15",
+    "nameKey": "item.tape_15",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_16",
+    "nameKey": "item.tape_16",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "studio_key",
+    "nameKey": "item.studio_key",
+    "category": "quest",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "blueprint_sonic",
+    "nameKey": "item.blueprint_sonic",
+    "category": "blueprint",
+    "rarity": 3,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_17",
+    "nameKey": "item.tape_17",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_18",
+    "nameKey": "item.tape_18",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_19",
+    "nameKey": "item.tape_19",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  },
+  {
+    "id": "tape_20",
+    "nameKey": "item.tape_20",
+    "category": "tape",
+    "rarity": 1,
+    "weight": 0,
+    "value": 0
+  }
+]

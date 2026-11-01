@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Windows-only game client. No NuGet packages: OpenAL Soft, NVDA and Win32
+    are called directly. Put soft_oal.dll and nvdaControllerClient.dll in ../../lib
+    and they are copied next to the exe on build.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>SilentCity</AssemblyName>
+    <RootNamespace>SilentCity.Game</RootNamespace>
+    <PlatformTarget>x64</PlatformTarget>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Version>0.0.1</Version>
+    <Product>Silent City</Product>
+    <Authors>Peera Pilarit</Authors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SilentCity.Core\SilentCity.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\data\**\*" LinkBase="data" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\sounds\**\*.wav" LinkBase="sounds" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\sounds\CREDITS.csv" LinkBase="sounds" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\sounds\CREDITS.csv')" />
+    <None Include="..\..\lib\*.dll" LinkBase="." CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>

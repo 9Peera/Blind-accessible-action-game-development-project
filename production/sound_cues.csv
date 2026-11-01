@@ -1,0 +1,224 @@
+﻿ชื่อเสียง (ชื่อไฟล์),หมวด,คำอธิบาย,วน (loop),จำนวนแบบ,ใช้ที่,คำค้นภาษาอังกฤษ,ไฟล์ที่ต้องส่ง,สถานะ
+step_floor,ฝีเท้า,เสียงเท้าผู้เล่นบนพื้นกระเบื้อง/ปูน รองเท้าผ้าใบ,,3,,footstep sneaker tile concrete,step_floor_1.wav step_floor_2.wav step_floor_3.wav,ยังเป็นเสียงสังเคราะห์
+step_wood,ฝีเท้า,เสียงเท้าบนพื้นไม้ ทางเดินไม้ สะพานไม้ ดังกลวงนิดๆ,,3,,footstep wooden floor boardwalk,step_wood_1.wav step_wood_2.wav step_wood_3.wav,ยังเป็นเสียงสังเคราะห์
+step_water,ฝีเท้า,ลุยน้ำตื้นระดับข้อเท้า น้ำกระฉอก,,3,,footstep water splash wading shallow,step_water_1.wav step_water_2.wav step_water_3.wav,ยังเป็นเสียงสังเคราะห์
+step_glass,ฝีเท้า,เหยียบเศษกระจก กรอบแกรบ,,3,,footstep broken glass crunch,step_glass_1.wav step_glass_2.wav step_glass_3.wav,ยังเป็นเสียงสังเคราะห์
+step_metal,ฝีเท้า,เท้าบนพื้นเหล็ก ตะแกรงเหล็ก โลหะก้อง,,2,ช่างหมุดย้ำ (step),footstep metal grate catwalk,step_metal_1.wav step_metal_2.wav,ยังเป็นเสียงสังเคราะห์
+drag,ฝีเท้า,ลากเท้า เสียงเท้าของพวกกลวง,,2,"พวกกลวง (step), ตัวเลียนเสียง (step), กระหัง (step), ผู้ฟัง (step)",zombie foot drag shuffle,drag_1.wav drag_2.wav,ยังเป็นเสียงสังเคราะห์
+bump,ผู้เล่น,ชนกำแพง ตุ้บทึบสั้นๆ,,1,,body bump wall thud,bump.wav,ยังเป็นเสียงสังเคราะห์
+tick,UI,ติ๊กทั่วไป,,1,,ui tick,tick.wav,ยังเป็นเสียงสังเคราะห์
+pistol_fire,อาวุธ,ปืนพกยิง,,2,ปืนพก,pistol gunshot 9mm indoor,pistol_fire_1.wav pistol_fire_2.wav,ยังเป็นเสียงสังเคราะห์
+swing,อาวุธ,มีดเหวี่ยงลม,,2,มีดพก,knife swing whoosh,swing_1.wav swing_2.wav,ยังเป็นเสียงสังเคราะห์
+hit,อาวุธ,ยิงหรือตีโดนตัว เสียงเนื้อ,,2,,bullet impact flesh hit,hit_1.wav hit_2.wav,ยังเป็นเสียงสังเคราะห์
+crit,อาวุธ,โดนจุดตาย แรงกว่า hit,,1,,critical hit impact heavy,crit.wav,ยังเป็นเสียงสังเคราะห์
+backstab,อาวุธ,แทงข้างหลังฆ่าทันที มีดเสียบ,,1,,knife stab kill,backstab.wav,ยังเป็นเสียงสังเคราะห์
+enemy_death,ศัตรู,ศัตรูตาย ล้มลง,,2,"พวกกลวง (death), ตัวกรีดร้อง (death), ตัวคลาน (death), ตัวเลียนเสียง (death)",zombie death fall,enemy_death_1.wav enemy_death_2.wav,ยังเป็นเสียงสังเคราะห์
+ricochet,อาวุธ,กระสุนพลาดกระทบกำแพง,,2,,bullet ricochet wall,ricochet_1.wav ricochet_2.wav,ยังเป็นเสียงสังเคราะห์
+dry,อาวุธ,ยิงตอนกระสุนหมด คลิก,,1,,gun dry fire click empty,dry.wav,ยังเป็นเสียงสังเคราะห์
+reload_start,อาวุธ,ถอดแม็ก,,1,,magazine out reload,reload_start.wav,ยังเป็นเสียงสังเคราะห์
+reload_done,อาวุธ,ใส่แม็กแล้วขึ้นลำ,,1,,magazine insert slide rack,reload_done.wav,ยังเป็นเสียงสังเคราะห์
+switch,อาวุธ,เปลี่ยนอาวุธ,,1,,weapon switch holster,switch.wav,ยังเป็นเสียงสังเคราะห์
+groan,ศัตรู: พวกกลวง,ครางต่ำแบบซอมบี้ (4 แบบ),,4,พวกกลวง (idle),zombie groan moan,groan_1.wav groan_2.wav groan_3.wav groan_4.wav,ยังเป็นเสียงสังเคราะห์
+snarl,ศัตรู: พวกกลวง,คำรามตอนไล่,,2,"พวกกลวง (chase), ตัวเลียนเสียง (chase)",zombie snarl angry,snarl_1.wav snarl_2.wav,ยังเป็นเสียงสังเคราะห์
+sniff,ศัตรู: พวกกลวง,ดมกลิ่น สงสัย,,1,พวกกลวง (suspicious),creature sniff,sniff.wav,ยังเป็นเสียงสังเคราะห์
+shriek,ศัตรู: พวกกลวง,กรีดร้องตอนเห็นผู้เล่น,,2,พวกกลวง (alert),zombie scream alert,shriek_1.wav shriek_2.wav,ยังเป็นเสียงสังเคราะห์
+windup,ศัตรู,หายใจเฮือกก่อนตี (เตือนว่ากำลังจะโจมตี),,1,"พวกกลวง (windup), ตัวกรีดร้อง (windup), ปอบ (windup), ตัวเลียนเสียง (windup), ผู้ฟัง (windup)",monster inhale before attack,windup.wav,ยังเป็นเสียงสังเคราะห์
+hurt,ผู้เล่น,ผู้เล่นโดนตี ครางเจ็บ (เสียงคน),,2,,male grunt pain hurt,hurt_1.wav hurt_2.wav,ยังเป็นเสียงสังเคราะห์
+heartbeat,ผู้เล่น,หัวใจเต้นเมื่อเลือดน้อย,,1,,heartbeat single beat,heartbeat.wav,ยังเป็นเสียงสังเคราะห์
+sonar_ping,นำทาง,โซนาร์ส่ง (ผู้เล่นกด F),,1,,sonar ping,sonar_ping.wav,ยังเป็นเสียงสังเคราะห์
+sonar_echo,นำทาง,เสียงสะท้อนจากกำแพง (สั้น ใส),,1,,short click echo,sonar_echo.wav,ยังเป็นเสียงสังเคราะห์
+sonar_enemy,นำทาง,เสียงสะท้อนจากศัตรู ต่างจากกำแพงชัดเจน,,1,,sonar blip low,sonar_enemy.wav,ยังเป็นเสียงสังเคราะห์
+wall_tone,นำทาง,เสียงฮัมบอกว่ากำแพงอยู่ใกล้ (วน),วน,1,,soft hum tone loop,wall_tone.wav,ยังเป็นเสียงสังเคราะห์
+item_chime,ไอเทม,กระดิ่งเบาๆ ไอเทมทั่วไปอยู่ใกล้,,1,,small bell chime,item_chime.wav,ยังเป็นเสียงสังเคราะห์
+pickup,ไอเทม,เก็บของ,,1,,item pickup,pickup.wav,ยังเป็นเสียงสังเคราะห์
+heal,ผู้เล่น,ใช้ยา ฉีกผ้าพันแผล/เปิดกล่องยา,,1,,bandage rip medkit open,heal.wav,ยังเป็นเสียงสังเคราะห์
+wave_start,เอาชีวิตรอด,คลื่นศัตรูเริ่ม,,1,,horror sting alarm,wave_start.wav,ยังเป็นเสียงสังเคราะห์
+wave_clear,เอาชีวิตรอด,ผ่านคลื่น,,1,,relief sting,wave_clear.wav,ยังเป็นเสียงสังเคราะห์
+victory,ภารกิจ,ชนะ,,1,,victory sting dark,victory.wav,ยังเป็นเสียงสังเคราะห์
+death,ผู้เล่น,ผู้เล่นตาย เสียงล้มแล้วหัวใจหยุด,,1,,death body fall heartbeat stop,death.wav,ยังเป็นเสียงสังเคราะห์
+ambience,บรรยากาศ,โรงพยาบาลร้าง ลมเย็น เสียงฮัม (วน),วน,1,"ภารกิจ m1, ภารกิจ m2, ภารกิจ m3, ภารกิจ m4",abandoned hospital ambience loop,ambience.wav,ยังเป็นเสียงสังเคราะห์
+swing_heavy,อาวุธ,ไม้เบสบอลเหวี่ยง ลมหนัก,,2,ไม้เบสบอล,bat swing heavy whoosh,swing_heavy_1.wav swing_heavy_2.wav,ยังเป็นเสียงสังเคราะห์
+shotgun_fire,อาวุธ,ปืนลูกซองยิง แล้วขึ้นลำ,,2,ปืนลูกซอง,shotgun shot pump,shotgun_fire_1.wav shotgun_fire_2.wav,ยังเป็นเสียงสังเคราะห์
+crossbow_fire,อาวุธ,หน้าไม้ยิง เสียงสายดีดเงียบๆ,,2,หน้าไม้,crossbow shot string twang,crossbow_fire_1.wav crossbow_fire_2.wav,ยังเป็นเสียงสังเคราะห์
+stun,อาวุธ,ศัตรูมึนจากไม้เบสบอล เสียงหึ่งในหัว,,1,,stunned dizzy hit,stun.wav,ยังเป็นเสียงสังเคราะห์
+screamer_idle,ศัตรู: ตัวกรีดร้อง,ครางแหลมสั่น,,2,"ตัวกรีดร้อง (idle), ตัวกรีดร้อง (suspicious), ตัวกรีดร้อง (chase)",high pitched creature whimper,screamer_idle_1.wav screamer_idle_2.wav,ยังเป็นเสียงสังเคราะห์
+screamer_cry,ศัตรู: ตัวกรีดร้อง,กรีดร้องเต็มเสียง เรียกศัตรูทั้งด่าน,,2,ตัวกรีดร้อง (alert),piercing scream creature,screamer_cry_1.wav screamer_cry_2.wav,ยังเป็นเสียงสังเคราะห์
+step_light,ฝีเท้า,เท้าเบาๆ เร็วๆ ของศัตรูตัวเล็ก (ตัวกรีดร้อง),,3,"ตัวกรีดร้อง (step), พยาบาลเงา (step)",light quick footsteps creature,step_light_1.wav step_light_2.wav step_light_3.wav,ยังเป็นเสียงสังเคราะห์
+crawler_idle,ศัตรู: ตัวคลาน,คลิกเปียกๆ จากพื้น,,2,"ตัวคลาน (idle), ตัวคลาน (suspicious)",wet clicking creature floor,crawler_idle_1.wav crawler_idle_2.wav,ยังเป็นเสียงสังเคราะห์
+crawler_hiss,ศัตรู: ตัวคลาน,ขู่ฟ่อ,,2,"ตัวคลาน (alert), ตัวคลาน (chase)",creature hiss,crawler_hiss_1.wav crawler_hiss_2.wav,ยังเป็นเสียงสังเคราะห์
+claws,ศัตรู: ตัวคลาน,เล็บขูดพื้น (เสียงเท้าของมัน),,3,ตัวคลาน (step),claws scratch floor,claws_1.wav claws_2.wav claws_3.wav,ยังเป็นเสียงสังเคราะห์
+crawler_lunge,ศัตรู: ตัวคลาน,พุ่งใส่,,1,ตัวคลาน (windup),creature lunge attack,crawler_lunge.wav,ยังเป็นเสียงสังเคราะห์
+pob_idle,ศัตรู: ปอบ,หัวเราะคิกคักต่ำๆ,,2,"ปอบ (idle), ปอบ (suspicious)",evil giggle creepy,pob_idle_1.wav pob_idle_2.wav,ยังเป็นเสียงสังเคราะห์
+pob_cackle,ศัตรู: ปอบ,หัวเราะเสียงดัง,,2,"ปอบ (alert), ปอบ (fed)",evil cackle witch,pob_cackle_1.wav pob_cackle_2.wav,ยังเป็นเสียงสังเคราะห์
+pob_growl,ศัตรู: ปอบ,คำราม,,2,ปอบ (chase),monster growl,pob_growl_1.wav pob_growl_2.wav,ยังเป็นเสียงสังเคราะห์
+pob_eat,ศัตรู: ปอบ,เคี้ยวเนื้อ (กินศพ),,3,ปอบ (eat),eating chewing gore,pob_eat_1.wav pob_eat_2.wav pob_eat_3.wav,ยังเป็นเสียงสังเคราะห์
+step_heavy,ฝีเท้า,เท้าหนักๆ ของปอบ,,2,ปอบ (step),heavy footsteps monster,step_heavy_1.wav step_heavy_2.wav,ยังเป็นเสียงสังเคราะห์
+pob_death,ศัตรู: ปอบ,ปอบตาย,,1,ปอบ (death),monster death scream,pob_death.wav,ยังเป็นเสียงสังเคราะห์
+nurse_whisper,บอส: พยาบาลเงา,กระซิบ (ตอนทิ้งรถเข็น),,3,"พยาบาลเงา (idle), พยาบาลเงา (whisper)",ghost whisper female,nurse_whisper_1.wav nurse_whisper_2.wav nurse_whisper_3.wav,ยังเป็นเสียงสังเคราะห์
+nurse_moan,บอส: พยาบาลเงา,ครางตอนมึน,,1,พยาบาลเงา (stunned),female ghost moan,nurse_moan.wav,ยังเป็นเสียงสังเคราะห์
+nurse_scream,บอส: พยาบาลเงา,กรีดร้องตอนตื่น,,1,"พยาบาลเงา (alert), พยาบาลเงา (intro), พยาบาลเงา (summon)",female ghost scream,nurse_scream.wav,ยังเป็นเสียงสังเคราะห์
+nurse_windup,บอส: พยาบาลเงา,รถเข็นสั่นถี่ขึ้น เตือนว่าจะพุ่ง,,1,พยาบาลเงา (windup),trolley rattle shaking,nurse_windup.wav,ยังเป็นเสียงสังเคราะห์
+nurse_charge,บอส: พยาบาลเงา,พุ่ง ล้อรถเข็นวิ่งเร็ว,,1,พยาบาลเงา (charge),trolley rolling fast,nurse_charge.wav,ยังเป็นเสียงสังเคราะห์
+nurse_death,บอส: พยาบาลเงา,ตาย,,1,พยาบาลเงา (death),ghost death wail,nurse_death.wav,ยังเป็นเสียงสังเคราะห์
+wall_crash,บอส,บอสชนกำแพง โครม,,1,,heavy crash impact wall,wall_crash.wav,ยังเป็นเสียงสังเคราะห์
+cart,บอส: พยาบาลเงา,ล้อรถเข็นเอี๊ยดอ๊าด เสียงวน,วน,1,พยาบาลเงา (loop),squeaky hospital trolley wheel loop,cart.wav,ยังเป็นเสียงสังเคราะห์
+door_open,โลก,ประตูเปิด เอี๊ยด,,3,,door open creak,door_open_1.wav door_open_2.wav door_open_3.wav,ยังเป็นเสียงสังเคราะห์
+door_locked,โลก,ประตูล็อก บิดลูกบิดไม่ออก,,1,,door locked handle rattle,door_locked.wav,ยังเป็นเสียงสังเคราะห์
+door_unlock,โลก,ปลดล็อกด้วยคีย์การ์ด,,1,,keycard beep unlock,door_unlock.wav,ยังเป็นเสียงสังเคราะห์
+sonar_door,นำทาง,เสียงสะท้อนจากประตู,,1,,sonar wood knock,sonar_door.wav,ยังเป็นเสียงสังเคราะห์
+objective_ping,ไอเทม,ระฆังสองเสียงทุก 2 วินาที ของที่ภารกิจต้องการ,,1,,two tone bell,objective_ping.wav,ยังเป็นเสียงสังเคราะห์
+find_chime,ไอเทม,กระดิ่งไล่โน้ตขึ้น เทปหรือแบบแปลน,,1,,ascending chime,find_chime.wav,ยังเป็นเสียงสังเคราะห์
+bag_chime,ไอเทม,เคาะทุ้มสองครั้งแล้วกระดิ่ง ถุงของที่ตกไว้,,1,,knock knock chime,bag_chime.wav,ยังเป็นเสียงสังเคราะห์
+item_rare,ไอเทม,กระดิ่งคู่ ของหายาก,,1,,double chime sparkle,item_rare.wav,ยังเป็นเสียงสังเคราะห์
+item_legendary,ไอเทม,กระดิ่งพิเศษ ของหายากมาก,,1,,magic chime shimmer,item_legendary.wav,ยังเป็นเสียงสังเคราะห์
+beacon,นำทาง,ปิ๊งนุ่มๆ จากเป้าหมาย (บีคอน),,1,,soft ping chime,beacon.wav,ยังเป็นเสียงสังเคราะห์
+survivor_call,ภารกิจ,ผู้รอดชีวิตตะโกน เฮ้ (เสียงคน),,1,,man shout hey,survivor_call.wav,ยังเป็นเสียงสังเคราะห์
+generator_start,ภารกิจ,เครื่องปั่นไฟติด,,1,,generator start pull cord,generator_start.wav,ยังเป็นเสียงสังเคราะห์
+generator_loop,ภารกิจ,เครื่องปั่นไฟเดิน (วน),วน,1,,generator running loop,generator_loop.wav,ยังเป็นเสียงสังเคราะห์
+generator_done,ภารกิจ,เครื่องปั่นไฟเสร็จ,,1,,generator power up done,generator_done.wav,ยังเป็นเสียงสังเคราะห์
+stage_complete,ภารกิจ,ทำขั้นภารกิจสำเร็จ,,1,,success sting short,stage_complete.wav,ยังเป็นเสียงสังเคราะห์
+progress,ภารกิจ,ความคืบหน้า (เก็บได้หนึ่งชิ้น),,1,,progress chime,progress.wav,ยังเป็นเสียงสังเคราะห์
+stim,ผู้เล่น,ฉีดยากระตุ้น เสียงฉีดสั้นๆ แล้วหายใจแรง,,1,,injection syringe inhale,stim.wav,ยังเป็นเสียงสังเคราะห์
+battery_swap,ผู้เล่น,เปลี่ยนแบตเตอรี่ คลิกพลาสติก,,1,,battery swap click plastic,battery_swap.wav,ยังเป็นเสียงสังเคราะห์
+too_heavy,ผู้เล่น,กระเป๋าหนักเกิน เสียงเตือนต่ำๆ,,1,,low error buzz,too_heavy.wav,ยังเป็นเสียงสังเคราะห์
+menu_move,UI,เลื่อนในเมนู,,1,,ui menu move click,menu_move.wav,ยังเป็นเสียงสังเคราะห์
+menu_select,UI,เลือกในเมนู,,1,,ui menu select,menu_select.wav,ยังเป็นเสียงสังเคราะห์
+menu_back,UI,ย้อนกลับในเมนู,,1,,ui menu back,menu_back.wav,ยังเป็นเสียงสังเคราะห์
+menu_edge,UI,สุดรายการ,,1,,ui bump edge,menu_edge.wav,ยังเป็นเสียงสังเคราะห์
+hub_ambience,บรรยากาศ,ศูนย์พักพิง: คนคุยไกลๆ ไฟฮัม (วน),วน,1,,shelter room tone people murmur loop,hub_ambience.wav,ยังเป็นเสียงสังเคราะห์
+lock_on,อาวุธ,ติ๊กสองครั้ง มีศัตรูอยู่ในแนวยิง (ช่วยเล็ง) ต้องเบาและสั้น,,1,,ui double tick soft,lock_on.wav,ยังเป็นเสียงสังเคราะห์
+compass_tick,นำทาง,ติ๊กทุก 15 องศาเมื่อหมุนด้วยเมาส์,,1,,ui tick soft,compass_tick.wav,ยังเป็นเสียงสังเคราะห์
+compass_north,นำทาง,ติ๊กพิเศษเมื่อหันทิศเหนือ,,1,,ui tick high,compass_north.wav,ยังเป็นเสียงสังเคราะห์
+mouse_grab,UI,จับเมาส์,,1,,ui click lock,mouse_grab.wav,ยังเป็นเสียงสังเคราะห์
+mouse_release,UI,ปล่อยเมาส์,,1,,ui click unlock,mouse_release.wav,ยังเป็นเสียงสังเคราะห์
+downed,ทีม,เพื่อนล้มลง ตุ้บแล้วเสียงต่ำลากยาว,,1,,body fall low drone,downed.wav,ยังเป็นเสียงสังเคราะห์
+help_call,ทีม,เพื่อนที่ล้มเรียกให้ชุบ สองโน้ตสลับ (ตัวเลียนเสียงก็ใช้),,1,,two tone call alarm soft,help_call.wav,ยังเป็นเสียงสังเคราะห์
+revive_start,ทีม,เริ่มชุบเพื่อน,,1,,revive start,revive_start.wav,ยังเป็นเสียงสังเคราะห์
+revive_stop,ทีม,หยุดชุบ,,1,,revive cancel,revive_stop.wav,ยังเป็นเสียงสังเคราะห์
+revive_done,ทีม,ชุบสำเร็จ ไล่โน้ตขึ้นสี่โน้ต,,1,,revive success arpeggio,revive_done.wav,ยังเป็นเสียงสังเคราะห์
+pin_drop,ทีม,ปักหมุด,,1,,marker place,pin_drop.wav,ยังเป็นเสียงสังเคราะห์
+pin_chime,ทีม,กระดิ่งสั่นๆ ของหมุด,,1,,marker chime,pin_chime.wav,ยังเป็นเสียงสังเคราะห์
+chat,ทีม,ข้อความแชตเข้า,,1,,message notification,chat.wav,ยังเป็นเสียงสังเคราะห์
+radio_on,ทีม,เปิดวิทยุ ซ่าสั้น,,1,,radio squelch on,radio_on.wav,ยังเป็นเสียงสังเคราะห์
+radio_off,ทีม,ปิดวิทยุ,,1,,radio squelch off,radio_off.wav,ยังเป็นเสียงสังเคราะห์
+player_join,ทีม,มีคนเข้าห้อง,,1,,join notification,player_join.wav,ยังเป็นเสียงสังเคราะห์
+player_leave,ทีม,มีคนออกจากห้อง,,1,,leave notification,player_leave.wav,ยังเป็นเสียงสังเคราะห์
+ready,ทีม,กดพร้อม,,1,,ready confirm,ready.wav,ยังเป็นเสียงสังเคราะห์
+cloth,ฝีเท้า,ผ้าเสียดสีเบาๆ ใช้แยกเสียงเท้าเพื่อนร่วมทีมจากเสียงเท้าตัวเอง,,3,,clothes rustle movement jacket,cloth_1.wav cloth_2.wav cloth_3.wav,ยังเป็นเสียงสังเคราะห์
+zone,เมืองเปิด,เดินเข้าย่านใหม่ เคาะไม้สองครั้ง,,1,,wood knock twice,zone.wav,ยังเป็นเสียงสังเคราะห์
+zone_safe,เมืองเปิด,เข้าศูนย์พักพิง คอร์ดอบอุ่น,,1,,warm chord safe,zone_safe.wav,ยังเป็นเสียงสังเคราะห์
+zone_arena,เมืองเปิด,เข้าลานประลอง ฆ้อง,,1,,gong,zone_arena.wav,ยังเป็นเสียงสังเคราะห์
+respawn,เมืองเปิด,ฟื้นที่ศูนย์พักพิง,,1,,respawn whoosh,respawn.wav,ยังเป็นเสียงสังเคราะห์
+arena_ko,เมืองเปิด,ล้มในลานประลอง,,1,,knockout bell,arena_ko.wav,ยังเป็นเสียงสังเคราะห์
+spot_chime,เมืองเปิด,เคาะเบาๆ ทุก 3 วินาที คนที่ซื้อขายได้ในศูนย์พักพิง,,1,,soft knock,spot_chime.wav,ยังเป็นเสียงสังเคราะห์
+contract_done,เมืองเปิด,สัญญาประจำวันเสร็จ ไล่โน้ตห้าโน้ต,,1,,reward fanfare short,contract_done.wav,ยังเป็นเสียงสังเคราะห์
+rifle_fire,อาวุธ,ไรเฟิลยิง ดังมาก ก้องในอุโมงค์ แล้วเสียงขึ้นลำ,,2,ปืนไรเฟิล,rifle shot bolt action,rifle_fire_1.wav rifle_fire_2.wav,ยังเป็นเสียงสังเคราะห์
+smg_fire,อาวุธ,ปืนกลยิงทีละนัด (เล่นซ้ำเร็วๆ ขณะกดค้าง) ต้องสั้นมาก,,3,ปืนกล,submachine gun single shot short,smg_fire_1.wav smg_fire_2.wav smg_fire_3.wav,ยังเป็นเสียงสังเคราะห์
+stalker_breath,ศัตรู: ตัวเงียบ,หายใจเปียกช้าๆ ใกล้ตัว (ได้ยินแค่ 3 เมตร),,2,"ตัวเงียบ (breath), ตัวเงียบ (stunned), ตัวเงียบ (idle)",creepy wet breathing,stalker_breath_1.wav stalker_breath_2.wav,ยังเป็นเสียงสังเคราะห์
+stalker_inhale,ศัตรู: ตัวเงียบ,สูดลมก่อนตี,,1,ตัวเงียบ (windup),sharp inhale creepy,stalker_inhale.wav,ยังเป็นเสียงสังเคราะห์
+stalker_death,ศัตรู: ตัวเงียบ,ตาย,,1,ตัวเงียบ (death),creature death gasp,stalker_death.wav,ยังเป็นเสียงสังเคราะห์
+giant_groan,ศัตรู: ยักษ์,ครางต่ำมาก,,2,"ยักษ์ (idle), ยักษ์ (suspicious), ยักษ์ (chase), ยักษ์ (stunned)",giant monster groan low,giant_groan_1.wav giant_groan_2.wav,ยังเป็นเสียงสังเคราะห์
+giant_roar,ศัตรู: ยักษ์,คำรามก่อนพุ่งชน,,1,"ยักษ์ (alert), ยักษ์ (windup), ยักษ์ (charge)",giant roar,giant_roar.wav,ยังเป็นเสียงสังเคราะห์
+giant_step,ศัตรู: ยักษ์,เท้ากระแทกพื้น,,3,"ยักษ์ (step), ราชาอุโมงค์ (step)",giant footstep stomp,giant_step_1.wav giant_step_2.wav giant_step_3.wav,ยังเป็นเสียงสังเคราะห์
+giant_death,ศัตรู: ยักษ์,ตาย ล้มหนัก,,1,ยักษ์ (death),giant death fall,giant_death.wav,ยังเป็นเสียงสังเคราะห์
+rat_squeak,ศัตรู: หนู,จี๊ดๆ,,3,"หนู (idle), หนู (suspicious), หนู (alert), หนู (chase)",rat squeak,rat_squeak_1.wav rat_squeak_2.wav rat_squeak_3.wav,ยังเป็นเสียงสังเคราะห์
+rat_patter,ศัตรู: หนู,เท้าเล็กๆ วิ่ง,,2,หนู (step),rats scurrying,rat_patter_1.wav rat_patter_2.wav,ยังเป็นเสียงสังเคราะห์
+rat_bite,ศัตรู: หนู,กัด,,1,หนู (windup),rat bite,rat_bite.wav,ยังเป็นเสียงสังเคราะห์
+rat_death,ศัตรู: หนู,ตาย,,1,หนู (death),rat squeal death,rat_death.wav,ยังเป็นเสียงสังเคราะห์
+ghost_hum,ศัตรู: ผีตายโหง,ฮัมเย็นๆ ขณะผีอยู่ (วน),วน,1,ผีตายโหง (loop),ghost hum loop eerie,ghost_hum.wav,ยังเป็นเสียงสังเคราะห์
+ghost_wail,ศัตรู: ผีตายโหง,โหยหวนตอนโผล่ (เสียงคน),,1,ผีตายโหง (wail),ghost wail female,ghost_wail.wav,ยังเป็นเสียงสังเคราะห์
+ghost_vanish,ศัตรู: ผีตายโหง,หายไป ลมหวีดดูด,,1,ผีตายโหง (vanish),ghost vanish whoosh reverse,ghost_vanish.wav,ยังเป็นเสียงสังเคราะห์
+ghost_windup,ศัตรู: ผีตายโหง,ก่อนพุ่ง,,1,ผีตายโหง (windup),ghost scream rise,ghost_windup.wav,ยังเป็นเสียงสังเคราะห์
+ghost_death,ศัตรู: ผีตายโหง,ตาย,,1,ผีตายโหง (death),ghost death fade,ghost_death.wav,ยังเป็นเสียงสังเคราะห์
+rail_rumble,บอส: ราชาอุโมงค์,รางสั่น (วน) ดังและสูงขึ้นเมื่อจะพุ่ง,วน,1,ราชาอุโมงค์ (loop),train rail rumble loop,rail_rumble.wav,ยังเป็นเสียงสังเคราะห์
+rail_rumble_near,บอส: ราชาอุโมงค์,รางสั่นใต้เท้า,,1,,rail vibration close,rail_rumble_near.wav,ยังเป็นเสียงสังเคราะห์
+king_roar,บอส: ราชาอุโมงค์,คำราม,,1,"ราชาอุโมงค์ (intro), ราชาอุโมงค์ (windup), ราชาอุโมงค์ (summon)",monster roar huge,king_roar.wav,ยังเป็นเสียงสังเคราะห์
+king_horn,บอส: ราชาอุโมงค์,แตรรถไฟเพี้ยน,,1,ราชาอุโมงค์ (charge),train horn distorted,king_horn.wav,ยังเป็นเสียงสังเคราะห์
+king_groan,บอส: ราชาอุโมงค์,คราง,,1,"ราชาอุโมงค์ (stunned), ราชาอุโมงค์ (idle)",monster groan metal,king_groan.wav,ยังเป็นเสียงสังเคราะห์
+king_death,บอส: ราชาอุโมงค์,ตาย,,1,ราชาอุโมงค์ (death),monster death metal collapse,king_death.wav,ยังเป็นเสียงสังเคราะห์
+stomp,บอส,กระทืบพื้น,,1,ราชาอุโมงค์ (stomp),ground stomp heavy,stomp.wav,ยังเป็นเสียงสังเคราะห์
+device_place,อุปกรณ์,วางอุปกรณ์ลงพื้น,,1,,device place down plastic,device_place.wav,ยังเป็นเสียงสังเคราะห์
+lure_beep,อุปกรณ์,ลำโพงล่อ บี๊บสองเสียง,,1,,beep beep electronic,lure_beep.wav,ยังเป็นเสียงสังเคราะห์
+bomb_tick,อุปกรณ์,ระเบิดเสียงติ๊ก,,1,,bomb timer tick,bomb_tick.wav,ยังเป็นเสียงสังเคราะห์
+explosion,อุปกรณ์,ระเบิด,,1,,explosion indoor,explosion.wav,ยังเป็นเสียงสังเคราะห์
+subway_ambience,บรรยากาศ,อุโมงค์รถไฟใต้ดิน น้ำหยด ลม (วน),วน,1,"ภารกิจ m5, ภารกิจ m6, ภารกิจ m7, ภารกิจ m8",subway tunnel ambience drip loop,subway_ambience.wav,ยังเป็นเสียงสังเคราะห์
+prai_bubbles,ศัตรู: พราย,ฟองอากาศผุดในน้ำ,,2,"พราย (idle), พราย (suspicious)",underwater bubbles,prai_bubbles_1.wav prai_bubbles_2.wav,ยังเป็นเสียงสังเคราะห์
+prai_hiss,ศัตรู: พราย,ขู่เปียกๆ,,2,"พราย (chase), พราย (windup)",wet hiss creature,prai_hiss_1.wav prai_hiss_2.wav,ยังเป็นเสียงสังเคราะห์
+prai_surface,ศัตรู: พราย,โผล่จากน้ำ น้ำแตกแล้วคราง,,1,พราย (wail),splash emerge water monster,prai_surface.wav,ยังเป็นเสียงสังเคราะห์
+prai_dive,ศัตรู: พราย,ดำลงน้ำ,,1,"พราย (vanish), นางคลอง (vanish)",dive into water gulp,prai_dive.wav,ยังเป็นเสียงสังเคราะห์
+prai_death,ศัตรู: พราย,ตาย จมน้ำ,,1,พราย (death),drowning gurgle death,prai_death.wav,ยังเป็นเสียงสังเคราะห์
+krasue_hum,ศัตรู: กระสือ,ฮัมแหลมสั่นเหนือหัว (วน),วน,1,กระสือ (loop),eerie high hum loop,krasue_hum.wav,ยังเป็นเสียงสังเคราะห์
+krasue_cackle,ศัตรู: กระสือ,หัวเราะคิกคักแหลม (เสียงผู้หญิง),,2,"กระสือ (idle), กระสือ (suspicious), กระสือ (chase)",female ghost giggle,krasue_cackle_1.wav krasue_cackle_2.wav,ยังเป็นเสียงสังเคราะห์
+krasue_shriek,ศัตรู: กระสือ,กรีดร้องแหลม,,1,"กระสือ (alert), กระสือ (windup)",female shriek ghost,krasue_shriek.wav,ยังเป็นเสียงสังเคราะห์
+krasue_death,ศัตรู: กระสือ,ตาย ร่วงลงพื้น,,1,กระสือ (death),ghost death fall,krasue_death.wav,ยังเป็นเสียงสังเคราะห์
+mimic_reveal,ศัตรู: ตัวเลียนเสียง,เสียงคนแปรเป็นเสียงสัตว์ประหลาด,,1,ตัวเลียนเสียง (alert),voice morph monster,mimic_reveal.wav,ยังเป็นเสียงสังเคราะห์
+khlong_bubbles,บอส: นางคลอง,ฟองอากาศใหญ่เคลื่อนใต้น้ำ (วน),วน,1,นางคลอง (loop),large bubbles underwater loop,khlong_bubbles.wav,ยังเป็นเสียงสังเคราะห์
+khlong_scream,บอส: นางคลอง,กรีดร้องพร้อมน้ำไหลจากตัว (เสียงผู้หญิง),,1,"นางคลอง (intro), นางคลอง (windup), นางคลอง (summon)",female ghost scream water,khlong_scream.wav,ยังเป็นเสียงสังเคราะห์
+khlong_grab,บอส: นางคลอง,คว้าตัว น้ำแตก,,1,นางคลอง (charge),big splash grab,khlong_grab.wav,ยังเป็นเสียงสังเคราะห์
+khlong_moan,บอส: นางคลอง,คราง,,2,"นางคลอง (stunned), นางคลอง (idle)",female moan ghost,khlong_moan_1.wav khlong_moan_2.wav,ยังเป็นเสียงสังเคราะห์
+khlong_death,บอส: นางคลอง,ตาย จมหายไป,,1,นางคลอง (death),ghost scream fade bubbles,khlong_death.wav,ยังเป็นเสียงสังเคราะห์
+flame_fire,อาวุธ,เครื่องพ่นไฟพ่น สั้น 0.2 วินาที เล่นซ้ำขณะกดค้าง,,2,เครื่องพ่นไฟ,flamethrower burst whoosh,flame_fire_1.wav flame_fire_2.wav,ยังเป็นเสียงสังเคราะห์
+fire_crackle,อุปกรณ์,กองไฟปะทุ,,2,,fire crackle,fire_crackle_1.wav fire_crackle_2.wav,ยังเป็นเสียงสังเคราะห์
+saisin_chime,อุปกรณ์,ระฆังเล็ก วงสายสิญจน์,,1,,small temple bell,saisin_chime.wav,ยังเป็นเสียงสังเคราะห์
+holy_splash,อุปกรณ์,สาดน้ำมนต์ น้ำกระเซ็นแล้วซ่า,,1,,water splash sizzle,holy_splash.wav,ยังเป็นเสียงสังเคราะห์
+canal_ambience,บรรยากาศ,คลอง น้ำกระทบเสาไม้ กบ ลมผ่านกก (วน),วน,1,"ภารกิจ m9, ภารกิจ m10, ภารกิจ m11, ภารกิจ m12",canal water lapping frogs loop,canal_ambience.wav,ยังเป็นเสียงสังเคราะห์
+riveter_mutter,ศัตรู: ช่างหมุดย้ำ,บ่นพึมพำ (เสียงผู้ชาย),,2,"ช่างหมุดย้ำ (idle), ช่างหมุดย้ำ (suspicious), ช่างหมุดย้ำ (chase)",man mumble creepy,riveter_mutter_1.wav riveter_mutter_2.wav,ยังเป็นเสียงสังเคราะห์
+riveter_alert,ศัตรู: ช่างหมุดย้ำ,ตะโกนเห็นผู้เล่น,,1,ช่างหมุดย้ำ (alert),man shout angry,riveter_alert.wav,ยังเป็นเสียงสังเคราะห์
+riveter_aim,ศัตรู: ช่างหมุดย้ำ,เล็ง แกร๊กแกร๊กแล้วหวีดขึ้น (คำเตือนสำคัญ ต้องชัด),,1,ช่างหมุดย้ำ (windup),pneumatic tool charge click,riveter_aim.wav,ยังเป็นเสียงสังเคราะห์
+riveter_death,ศัตรู: ช่างหมุดย้ำ,ตาย ปืนตกพื้น,,1,ช่างหมุดย้ำ (death),death metal drop,riveter_death.wav,ยังเป็นเสียงสังเคราะห์
+rivet_fire,ศัตรู: ช่างหมุดย้ำ,ยิงหมุด ลมอัด,,1,,nail gun shot pneumatic,rivet_fire.wav,ยังเป็นเสียงสังเคราะห์
+rivet_whiz,ศัตรู: ช่างหมุดย้ำ,หมุดหวีดผ่าน สั้นมาก 0.1 วินาที เล่นซ้ำตามเส้นทาง,,1,,bullet whiz short,rivet_whiz.wav,ยังเป็นเสียงสังเคราะห์
+rivet_wall,ศัตรู: ช่างหมุดย้ำ,หมุดกระทบเหล็ก,,2,,metal impact ping,rivet_wall_1.wav rivet_wall_2.wav,ยังเป็นเสียงสังเคราะห์
+rivet_hit,ศัตรู: ช่างหมุดย้ำ,หมุดโดนผู้เล่น,,1,,impact flesh thud,rivet_hit.wav,ยังเป็นเสียงสังเคราะห์
+kahang_wings,ศัตรู: กระหัง,กระด้งตีลม (วน),วน,1,กระหัง (loop),wings flapping large loop,kahang_wings.wav,ยังเป็นเสียงสังเคราะห์
+kahang_grunt,ศัตรู: กระหัง,ครางต่ำ,,2,"กระหัง (idle), กระหัง (suspicious)",creature grunt low,kahang_grunt_1.wav kahang_grunt_2.wav,ยังเป็นเสียงสังเคราะห์
+kahang_cry,ศัตรู: กระหัง,ร้อง,,1,"กระหัง (alert), กระหัง (chase)",creature cry,kahang_cry.wav,ยังเป็นเสียงสังเคราะห์
+kahang_dive,ศัตรู: กระหัง,หวีดแหลมแล้วต่ำลง (คำเตือนว่ากำลังดิ่ง),,1,กระหัง (windup),falling whistle dive,kahang_dive.wav,ยังเป็นเสียงสังเคราะห์
+kahang_land,ศัตรู: กระหัง,ลงพื้น ตุ้บ,,1,,heavy landing thud,kahang_land.wav,ยังเป็นเสียงสังเคราะห์
+kahang_rise,ศัตรู: กระหัง,บินขึ้น,,1,,wings takeoff,kahang_rise.wav,ยังเป็นเสียงสังเคราะห์
+kahang_death,ศัตรู: กระหัง,ตาย,,1,กระหัง (death),creature death,kahang_death.wav,ยังเป็นเสียงสังเคราะห์
+pusom_hum,บอส: ปู่โสม,ไฟฟ้าฮัม (วน),วน,1,ปู่โสม (loop),electrical hum transformer loop,pusom_hum.wav,ยังเป็นเสียงสังเคราะห์
+pusom_intro,บอส: ปู่โสม,ปู่โสมลุกขึ้น เสียงทุ้มต่ำกับไฟฟ้า (เสียงชายแก่),,1,"ปู่โสม (intro), ปู่โสม (summon)",deep old man groan electric,pusom_intro.wav,ยังเป็นเสียงสังเคราะห์
+pusom_groan,บอส: ปู่โสม,คราง,,2,"ปู่โสม (stunned), ปู่โสม (idle), ปู่โสม (windup_slam)",deep groan old,pusom_groan_1.wav pusom_groan_2.wav,ยังเป็นเสียงสังเคราะห์
+pusom_death,บอส: ปู่โสม,ตาย,,1,ปู่โสม (death),deep death electric fade,pusom_death.wav,ยังเป็นเสียงสังเคราะห์
+pusom_step,บอส: ปู่โสม,เท้าหนัก,,2,"ปู่โสม (step), ผู้ประกาศ (step)",heavy footstep,pusom_step_1.wav pusom_step_2.wav,ยังเป็นเสียงสังเคราะห์
+pusom_slam,บอส: ปู่โสม,ทุบพื้น,,1,ปู่โสม (stomp),ground slam,pusom_slam.wav,ยังเป็นเสียงสังเคราะห์
+arc_charge,บอส: ปู่โสม,ไฟฟ้าประจุดังขึ้น 1.4 วินาที (คำเตือน),,1,ปู่โสม (windup),electric charge build up,arc_charge.wav,ยังเป็นเสียงสังเคราะห์
+arc_strike,บอส: ปู่โสม,สายฟ้าฟาด,,1,ปู่โสม (charge),lightning strike electric,arc_strike.wav,ยังเป็นเสียงสังเคราะห์
+power_down,โลก,เครื่องดับลง,,1,,power down machine,power_down.wav,ยังเป็นเสียงสังเคราะห์
+pylon_hum,โลก,เสาไฟฮัมหนึ่งจังหวะ,,1,,electric buzz,pylon_hum.wav,ยังเป็นเสียงสังเคราะห์
+pylon_cut,โลก,ประกายไฟตอนตัดสาย,,1,,sparks cutting wire,pylon_cut.wav,ยังเป็นเสียงสังเคราะห์
+pylon_off,โลก,เสาไฟดับ,,1,,power off clunk,pylon_off.wav,ยังเป็นเสียงสังเคราะห์
+pylon_on,โลก,เสาไฟติดกลับ,,1,,power up hum,pylon_on.wav,ยังเป็นเสียงสังเคราะห์
+arc_fire,อาวุธ,ปืนช็อตไฟฟ้ายิง ซ่าเปรี๊ยะ,,2,ปืนช็อต,taser electric zap shot,arc_fire_1.wav arc_fire_2.wav,ยังเป็นเสียงสังเคราะห์
+arc_zap,อาวุธ,สายฟ้ากระโดดไปตัวถัดไป,,1,,electric zap,arc_zap.wav,ยังเป็นเสียงสังเคราะห์
+mine_armed,อุปกรณ์,ทุ่นระเบิดพร้อม ติ๊ดสามโน้ต,,1,,beep arm three tone,mine_armed.wav,ยังเป็นเสียงสังเคราะห์
+mine_beep,อุปกรณ์,ทุ่นระเบิดรอ ติ๊ดเบาๆ,,1,,soft beep,mine_beep.wav,ยังเป็นเสียงสังเคราะห์
+mine_shock,อุปกรณ์,ทุ่นระเบิดไฟฟ้าทำงาน,,1,,electric explosion zap,mine_shock.wav,ยังเป็นเสียงสังเคราะห์
+steam_warn,โลก,ไอน้ำฟู่ดังขึ้น 1.5 วินาที (คำเตือน),,1,,steam pressure hiss rising,steam_warn.wav,ยังเป็นเสียงสังเคราะห์
+steam_blast,โลก,ไอน้ำพ่น 1.5 วินาที,,1,,steam blast,steam_blast.wav,ยังเป็นเสียงสังเคราะห์
+factory_ambience,บรรยากาศ,โรงงาน เครื่องจักรไกลๆ เหล็กกระทบ (วน),วน,1,"ภารกิจ m13, ภารกิจ m14, ภารกิจ m15, ภารกิจ m16",factory machinery ambience loop,factory_ambience.wav,ยังเป็นเสียงสังเคราะห์
+listener_click,ศัตรู: ผู้ฟัง,ดีดลิ้นเป็นชุด (เสียงคน),,2,"ผู้ฟัง (idle), ผู้ฟัง (suspicious), ผู้ฟัง (chase)",tongue click,listener_click_1.wav listener_click_2.wav,ยังเป็นเสียงสังเคราะห์
+listener_shriek,ศัตรู: ผู้ฟัง,กรีดร้องเมื่อได้ยินผู้เล่น,,1,ผู้ฟัง (alert),human shriek,listener_shriek.wav,ยังเป็นเสียงสังเคราะห์
+listener_death,ศัตรู: ผู้ฟัง,ตาย มีเสียงซ่าของหูฟังขาด,,1,ผู้ฟัง (death),death gasp static,listener_death.wav,ยังเป็นเสียงสังเคราะห์
+pret_whistle,ศัตรู: เปรต,หวีดแหลมเล็กจากที่สูง (เปรตปากเท่ารูเข็ม),,2,"เปรต (idle), เปรต (suspicious), เปรต (chase)",thin high whistle eerie,pret_whistle_1.wav pret_whistle_2.wav,ยังเป็นเสียงสังเคราะห์
+pret_wail,ศัตรู: เปรต,ร้องโหยหวนต่ำปนหวีด,,1,เปรต (alert),low wail ghost,pret_wail.wav,ยังเป็นเสียงสังเคราะห์
+pret_step,ศัตรู: เปรต,เท้าหนักช้าๆ,,2,เปรต (step),giant slow footstep,pret_step_1.wav pret_step_2.wav,ยังเป็นเสียงสังเคราะห์
+pret_reach,ศัตรู: เปรต,แขนยาวฟาดลงมา ลมวูบจากสูงลงต่ำ,,1,เปรต (windup),big swing whoosh downward,pret_reach.wav,ยังเป็นเสียงสังเคราะห์
+pret_death,ศัตรู: เปรต,ตาย ล้มไกล,,1,เปรต (death),giant death fall,pret_death.wav,ยังเป็นเสียงสังเคราะห์
+announcer_drone,บอส: ผู้ประกาศ,คลื่นพาหะฮัม (วน),วน,1,ผู้ประกาศ (loop),radio carrier drone loop,announcer_drone.wav,ยังเป็นเสียงสังเคราะห์
+announcer_voice,บอส: ผู้ประกาศ,ประโยคประกาศผ่านลำโพง (นักพากย์อ่านแล้วกรองเป็นเสียงลำโพง) ต้องชัดกว่า echo,,1,,pa announcement voice,announcer_voice.wav,ยังเป็นเสียงสังเคราะห์
+announcer_echo,บอส: ผู้ประกาศ,ประโยคเดียวกัน บางกว่า ห่างกว่า (สำเนาของ announcer_voice ที่กรองบางลง),,1,,pa voice thin echo,announcer_echo.wav,ยังเป็นเสียงสังเคราะห์
+announcer_intro,บอส: ผู้ประกาศ,ลำโพงเปิดพร้อมกัน ระฆังสถานี แล้วเสียงประกาศ,,1,"ผู้ประกาศ (intro), ผู้ประกาศ (summon)",station chime pa announcement,announcer_intro.wav,ยังเป็นเสียงสังเคราะห์
+announcer_glitch,บอส: ผู้ประกาศ,เสียงประกาศกระตุก ขาดๆ,,2,"ผู้ประกาศ (stunned), ผู้ประกาศ (idle)",voice glitch stutter,announcer_glitch_1.wav announcer_glitch_2.wav,ยังเป็นเสียงสังเคราะห์
+announcer_broadcast,บอส: ผู้ประกาศ,ประกาศดังพร่า (ตอนผู้เล่นช้า),,1,,loud distorted pa,announcer_broadcast.wav,ยังเป็นเสียงสังเคราะห์
+announcer_death,บอส: ผู้ประกาศ,เทปช้าลงจนหยุด แล้วซ่า,,1,ผู้ประกาศ (death),tape slow down stop static,announcer_death.wav,ยังเป็นเสียงสังเคราะห์
+sonic_charge,บอส: ผู้ประกาศ,เสียงทุ้มดังขึ้นและสูงขึ้น 1.5 วินาที (คำเตือน),,1,ผู้ประกาศ (windup),low tone rising charge,sonic_charge.wav,ยังเป็นเสียงสังเคราะห์
+sonic_blast,บอส: ผู้ประกาศ,คลื่นเสียงระเบิด,,1,ผู้ประกาศ (charge),sonic blast boom,sonic_blast.wav,ยังเป็นเสียงสังเคราะห์
+sonic_fire,อาวุธ,ปืนคลื่นเสียงยิง ทุ้มหนักๆ วูบ,,2,ปืนคลื่นเสียง,sonic boom low thump,sonic_fire_1.wav sonic_fire_2.wav,ยังเป็นเสียงสังเคราะห์
+static_burst,โลก,ซ่าสั้น,,1,,radio static burst,static_burst.wav,ยังเป็นเสียงสังเคราะห์
+broadcast_blare,โลก,ลำโพงเสาประกาศ 3 วินาที ระฆังแล้วเสียงพร่า,,1,,pa speaker announcement distorted,broadcast_blare.wav,ยังเป็นเสียงสังเคราะห์
+speaker_crackle,โลก,ลำโพงเปิดอยู่ ซ่าเบาๆ,,2,,speaker crackle hum,speaker_crackle_1.wav speaker_crackle_2.wav,ยังเป็นเสียงสังเคราะห์
+speaker_off,โลก,ดึงสายลำโพง หอนแล้วป๊อก,,1,,feedback squeal pop,speaker_off.wav,ยังเป็นเสียงสังเคราะห์
+tower_ambience,บรรยากาศ,ลมรอบตึกสูง สายเคเบิลกระทบ (วน),วน,1,"ภารกิจ m17, ภารกิจ m18, ภารกิจ m19, ภารกิจ m20",wind high rise building loop,tower_ambience.wav,ยังเป็นเสียงสังเคราะห์
+morning_ambience,บรรยากาศ,เช้าวันใหม่ นกร้อง ระฆังวัดไกลๆ (วน) ใช้ในฉากจบ,วน,1,,morning birds thai temple bell loop,morning_ambience.wav,ยังเป็นเสียงสังเคราะห์

@@ -1,0 +1,41 @@
+{
+  // Online survival: endless waves on the night market square. The run ends when nobody is left standing.
+  "mission": {
+    "id": "survival",
+    "map": "outpost",
+    "titleKey": "survival.title",
+    "briefingKey": "survival.brief",
+    "completeKey": "survival.over",
+    "stages": [ { "type": "survive", "textKey": "objective.survive" } ],
+    "loot": "canal",
+    "lootChance": 0,
+    "chapter": 0,
+    "reverb": "none",
+    "ambience": "canal_ambience"
+  },
+  "firstDelay": 10,
+  "breakSeconds": 15,
+  "baseCount": 4,
+  "perWave": 1.5,
+  "maxAlive": 9,
+  "spawnEvery": 1.6,
+  "pool": [
+    { "type": "hollow", "from": 1, "weight": 6 },
+    { "type": "crawler", "from": 2, "weight": 3 },
+    { "type": "screamer", "from": 3, "weight": 2 },
+    { "type": "stalker", "from": 4, "weight": 2 },
+    { "type": "krasue", "from": 5, "weight": 2 },
+    { "type": "prai", "from": 6, "weight": 1 },
+    { "type": "taihong", "from": 7, "weight": 1 },
+    { "type": "pob", "from": 8, "weight": 1 },
+    { "type": "riveter", "from": 9, "weight": 2 },
+    { "type": "kahang", "from": 10, "weight": 1 },
+    { "type": "listener", "from": 11, "weight": 2 },
+    { "type": "pret", "from": 12, "weight": 1 }
+  ],
+  "eliteEvery": 5,
+  "elites": [ "giant", "pob" ],
+  "rewardPerWave": { "scrap": 15 },
+  "bonusEvery": 5,
+  "bonus": { "spring": 1, "gunpowder": 2 }
+}

@@ -1,0 +1,12 @@
+[
+  { "id": "kill_hollow",   "kind": "kill",    "target": "hollow",   "count": 8,   "reward": { "scrap": 60 } },
+  { "id": "kill_any",      "kind": "kill",    "target": "",         "count": 15,  "reward": { "scrap": 80, "ammo_pistol": 12 } },
+  { "id": "kill_screamer", "kind": "kill",    "target": "screamer", "count": 2,   "reward": { "scrap": 50, "gunpowder": 2 } },
+  { "id": "kill_crawler",  "kind": "kill",    "target": "crawler",  "count": 3,   "reward": { "scrap": 50, "spring": 1 } },
+  { "id": "kill_pob",      "kind": "kill",    "target": "pob",      "count": 1,   "reward": { "scrap": 70, "chemical": 2 } },
+  { "id": "collect_scrap", "kind": "collect", "target": "scrap",    "count": 100, "reward": { "medkit": 1, "ammo_pistol": 12 } },
+  { "id": "collect_cloth", "kind": "collect", "target": "cloth",    "count": 3,   "reward": { "scrap": 40, "bandage": 2 } },
+  { "id": "collect_wire",  "kind": "collect", "target": "wire",     "count": 2,   "reward": { "scrap": 40, "battery": 1 } },
+  { "id": "revive",        "kind": "revive",  "target": "",         "count": 1,   "reward": { "scrap": 60, "stim": 1 } },
+  { "id": "arena_ko",      "kind": "arena",   "target": "",         "count": 3,   "reward": { "scrap": 60 } }
+]

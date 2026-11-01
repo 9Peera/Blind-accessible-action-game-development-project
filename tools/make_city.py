@@ -1,0 +1,103 @@
+"""Builds data/maps/city.txt, the open city (Phase 3a). Edit the layout here, then run:
+    python tools/make_city.py
+Zones (safe shelter, arena…) are rectangles in data/city.json and must match this layout."""
+import os
+
+W, H = 90, 60
+# Open ground (yards, alleys) everywhere, walls on the map edge; buildings are boxes on it.
+g = [['#' if x in (0, W - 1) or y in (0, H - 1) else '.' for x in range(W)] for y in range(H)]
+
+def fill(x1, y1, x2, y2, c):
+    for y in range(y1, y2 + 1):
+        for x in range(x1, x2 + 1):
+            g[y][x] = c
+
+def box(x1, y1, x2, y2, floor='.'):
+    """A building: walls on the edge, floor inside."""
+    fill(x1, y1, x2, y2, '#')
+    fill(x1 + 1, y1 + 1, x2 - 1, y2 - 1, floor)
+
+def put(x, y, c):
+    g[y][x] = c
+
+# Streets: three east-west, three north-south (asphalt = tiles '.', bridges metal '+')
+for y1 in (18, 38):
+    fill(1, y1, W - 2, y1 + 2, '.')
+for x1 in (24, 50, 72):
+    fill(x1, 1, x1 + 2, H - 2, '.')
+
+# --- The shelter (old radio station), top left: the safe zone -------------------------
+box(1, 1, 23, 17)
+fill(2, 2, 22, 16, '=')                       # wooden floors inside
+fill(2, 9, 22, 9, '#'); put(7, 9, 'D'); put(17, 9, 'D')   # inner wall between front and back rooms
+fill(12, 2, 12, 8, '#'); put(12, 5, 'D')      # back rooms: workshop | clinic
+put(12, 17, '.'); put(11, 17, '.'); put(13, 17, '.')       # the gate (always open)
+put(12, 15, 'P')                              # you arrive inside the gate
+put(5, 12, 'R')                               # Aunt Daeng, the trader (front room)
+put(19, 12, 'W')                              # Teacher Wit at the radio desk
+put(6, 4, 'C')                                # Ton's workshop
+put(18, 4, 'N')                               # Dr Nid's clinic
+put(16, 15, 'Q')                              # the locker
+put(8, 15, 'M')                               # the mission board by the gate
+
+# --- North blocks: houses and shops with doors to the street ---------------------------
+def building(x1, y1, x2, y2, door, floor='.', loot=(), spawn=()):
+    box(x1, y1, x2, y2, floor)
+    put(door[0], door[1], 'D')
+    for (x, y) in loot: put(x, y, 'l')
+    for (x, y) in spawn: put(x, y, 'Z')
+
+building(27, 2, 37, 9, (32, 9), loot=[(29, 4)], spawn=[(35, 6)])
+building(39, 2, 48, 9, (43, 9), floor='=', loot=[(46, 3)])
+building(27, 11, 48, 16, (38, 16), floor='*', loot=[(30, 13), (45, 14)], spawn=[(40, 13)])   # glass works: broken glass floor
+# riverside: the canal with a wooden pier
+fill(53, 2, 70, 16, '.')
+fill(53, 8, 70, 11, '~')                       # canal water (shallow, loud)
+fill(61, 8, 62, 11, '=')                       # wooden bridge
+put(56, 4, 'l'); put(67, 14, 'l'); put(58, 14, 'Z'); put(66, 4, 'Z')
+building(75, 2, 88, 9, (80, 9), loot=[(86, 4)], spawn=[(78, 5)])
+building(75, 11, 88, 16, (81, 11), floor='+', loot=[(84, 14)])   # garage, metal floor
+
+# --- Middle: the market plaza and the temple road --------------------------------------
+building(2, 22, 22, 28, (12, 28), loot=[(4, 24), (20, 26)], spawn=[(15, 24)])
+building(2, 30, 22, 36, (12, 30), floor='=', loot=[(6, 34)], spawn=[(18, 33)])
+fill(27, 21, 49, 37, '.')                      # the market plaza (open)
+for sx in range(29, 48, 5):                    # rows of stalls
+    fill(sx, 24, sx + 2, 25, '#')
+    fill(sx, 32, sx + 2, 33, '#')
+put(31, 28, 'l'); put(44, 28, 'l'); put(38, 35, 'l'); put(35, 22, 'Z'); put(46, 30, 'Z'); put(28, 36, 'Z')
+building(54, 22, 70, 36, (62, 22), floor='=', loot=[(56, 24), (68, 34)], spawn=[(58, 30), (66, 26)])  # the old temple hall
+fill(57, 28, 59, 29, '#'); fill(65, 28, 67, 29, '#')   # pillars
+building(75, 22, 88, 36, (80, 22), loot=[(86, 34)], spawn=[(82, 30)])
+
+# --- South: warehouses, the temple yard and the arena ----------------------------------
+building(1, 41, 23, 58, (12, 41), floor='+', loot=[(4, 44), (20, 56), (12, 50)], spawn=[(6, 54), (18, 46)])
+fill(10, 47, 14, 48, '#')                      # crates
+building(27, 41, 49, 58, (38, 41), loot=[(30, 56), (46, 44)], spawn=[(32, 48), (44, 52)])
+fill(36, 46, 40, 52, '#'); fill(37, 47, 39, 51, '.'); put(38, 52, 'D'); put(38, 49, 'l')   # an inner office
+fill(53, 41, 71, 58, '=')                      # the temple yard (wooden decking)
+fill(60, 47, 64, 51, '~')                      # lotus pond
+put(56, 44, 'l'); put(68, 55, 'Z'); put(55, 56, 'Z')
+# The arena: walled, two wide gates, pillars to hide behind
+box(75, 41, 88, 58, '.')
+put(80, 41, '.'); put(81, 41, '.')
+put(80, 58, '.'); put(81, 58, '.')
+for (px, py) in ((78, 45), (85, 45), (78, 54), (85, 54), (81, 49)):
+    fill(px, py, px + 1, py + 1, '#')
+for (ax, ay) in ((77, 43), (86, 43), (77, 56), (86, 56)):
+    put(ax, ay, 'A')
+
+# Enemies also come in along the streets
+for (x, y) in ((40, 19), (60, 19), (86, 19), (25, 30), (51, 50), (73, 30), (60, 39), (30, 39)):
+    put(x, y, 'Z')
+
+header = [
+    "; The open city (Phase 3a). Generated by tools/make_city.py — edit that, not this file.",
+    "; # wall  . floor  = wood  ~ water  * glass  + metal  D door",
+    "; P arrival in the shelter  Z enemy spawn  l loot",
+    "; R trader  C mechanic  N doctor  W teacher  Q locker  M mission board  A arena spawn",
+]
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "maps", "city.txt")
+with open(out, "w", encoding="utf-8", newline="\n") as f:
+    f.write("\n".join(header + [''.join(r) for r in g]) + "\n")
+print("wrote", out)

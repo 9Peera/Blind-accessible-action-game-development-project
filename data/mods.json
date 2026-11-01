@@ -1,0 +1,15 @@
+[
+  {
+    "id": "silencer",
+    "nameKey": "mod.silencer",
+    "weapon": "pistol",
+    "noiseMultiplier": 0.3,
+    "damageMultiplier": 0.9
+  },
+  {
+    "id": "extmag",
+    "nameKey": "mod.extmag",
+    "weapon": "pistol",
+    "magMultiplier": 1.5
+  }
+]
