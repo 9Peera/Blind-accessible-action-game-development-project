@@ -7,8 +7,6 @@ obj/
 # Server leaderboards (runtime data)
 save/
 
-# Native DLLs: download the official ones (see lib/README.txt), don't commit them
-lib/*.dll
 
 # Python
 __pycache__/

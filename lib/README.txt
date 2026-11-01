@@ -1,20 +1,18 @@
 Native DLLs (64-bit). They are copied next to SilentCity.exe on build.
 
-  soft_oal.dll              OpenAL Soft 1.23.1 (required)   LGPL 2 - https://openal-soft.org/
-  nvdaControllerClient.dll  NVDA Controller Client          LGPL 2.1 - https://github.com/nvaccess/nvda
+  soft_oal.dll              OpenAL Soft 1.25.2, Win64 (required)      LGPL 2 or later - https://openal-soft.org/
+                            from https://openal-soft.org/openal-binaries/openal-soft-1.25.2-bin.zip  (bin\Win64\soft_oal.dll)
+                            sha256 3963b06e319180700be0bcc0d027336664bb3a4975876b4a5442f10746fab5b4
+  nvdaControllerClient.dll  NVDA Controller Client from NVDA 2026.3, x64   LGPL 2.1 - https://github.com/nvaccess/nvda
+                            from https://download.nvaccess.org/releases/stable/nvda_2026.3_controllerClient.zip  (x64\nvdaControllerClient.dll)
+                            sha256 7ef3aaa056c8b3b37db9f8cd82da94ad6254f1726184f5fc17d8c90510f54908
 
-Source of the copies included here: downloaded from dllme.com (a third-party DLL site),
-not from the official projects. Both files are unsigned.
-  soft_oal.dll              sha256 4e2d830d2a3aa85bf17033aa50745e7c1a8bb11ae350fe14fedd2a1292a6e0e8
-  nvdaControllerClient.dll  sha256 41c1f5df5997e798fcfbf7c8f2589de811e768b069a60710600cf57cb23a0b09
-Replace them with the official downloads before giving the game to testers:
+Both are the official downloads (replacing the earlier copies from a third-party DLL site).
+Their licences are in licenses\ and must be shipped with the game.
+Note: in OpenAL Soft 1.25.2 the Win64 DLL's file properties say 1.25.1; the code is 1.25.2
+(https://github.com/kcat/openal-soft/issues/1284).
 
-  OpenAL Soft: https://github.com/kcat/openal-soft/releases (or https://openal-soft.org/ -> Download)
-    take openal-soft-<version>-bin.zip, use bin\Win64\soft_oal.dll (64-bit). Any 1.23 or newer works.
-  NVDA Controller Client: https://download.nvaccess.org/releases/stable/
-    take nvda_<version>_controllerClient.zip, use x64\nvdaControllerClient.dll
-    (example that exists: https://download.nvaccess.org/releases/2024.4/nvda_2024.4_controllerClient.zip)
-  Put both files here (lib\), same names, then rebuild. Keep the zip's license files with the game.
+To update: download a newer release from the same places, take the 64-bit DLL, put it here with
+the same name, and rebuild.
 
-ไฟล์ทั้งสองในโฟลเดอร์นี้ดาวน์โหลดจาก dllme.com ไม่ใช่เว็บต้นทาง
-ควรเปลี่ยนเป็นไฟล์จากเว็บทางการก่อนแจกให้ผู้ทดสอบ (ลิงก์ด้านบน ใช้ไฟล์ 64 บิต: bin\Win64 และ x64)
+ไฟล์ทั้งสองเป็นไฟล์ทางการ (แทนไฟล์เดิมจาก dllme.com แล้ว) สัญญาอนุญาตอยู่ในโฟลเดอร์ licenses ต้องแจกไปพร้อมเกม

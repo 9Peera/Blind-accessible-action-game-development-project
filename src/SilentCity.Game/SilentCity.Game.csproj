@@ -28,6 +28,7 @@
     <None Include="..\..\sounds\**\*.wav" LinkBase="sounds" CopyToOutputDirectory="PreserveNewest" />
     <None Include="..\..\sounds\CREDITS.csv" LinkBase="sounds" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\..\sounds\CREDITS.csv')" />
     <None Include="..\..\lib\*.dll" LinkBase="." CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\lib\licenses\*" LinkBase="licenses" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 
 </Project>

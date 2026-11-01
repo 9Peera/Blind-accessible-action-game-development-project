@@ -29,12 +29,7 @@
 3. เปิด cmd แล้วเข้าโฟลเดอร์เกม: `cd /d C:\Games\SilentCity`
 4. รันเกม: `dotnet run --project src\SilentCity.Game -c Release`
 
-ในโฟลเดอร์ `lib\` มี `soft_oal.dll` และ `nvdaControllerClient.dll` อยู่แล้ว ทั้งสองไฟล์ดาวน์โหลดจาก dllme.com ไม่ใช่เว็บต้นทาง ก่อนแจกเกมให้ผู้ทดสอบ ควรเปลี่ยนเป็นไฟล์ทางการ (ดูรายละเอียดใน `lib\README.txt`)
-
-ไฟล์ทางการ (ใช้ไฟล์ 64 บิต วางทับใน `lib\` ชื่อเดิม แล้วรันใหม่):
-- `soft_oal.dll`: https://github.com/kcat/openal-soft/releases (หรือ https://openal-soft.org/) โหลด `openal-soft-<เวอร์ชัน>-bin.zip` ใช้ไฟล์ `bin\Win64\soft_oal.dll`
-- `nvdaControllerClient.dll`: https://download.nvaccess.org/releases/stable/ โหลด `nvda_<เวอร์ชัน>_controllerClient.zip` ใช้ไฟล์ `x64\nvdaControllerClient.dll` (ตัวอย่าง: https://download.nvaccess.org/releases/2024.4/nvda_2024.4_controllerClient.zip)
-- ทั้งสองเป็น LGPL เก็บไฟล์ license ใน zip ไว้กับเกมด้วย
+ในโฟลเดอร์ `lib\` มี `soft_oal.dll` (OpenAL Soft 1.25.2) และ `nvdaControllerClient.dll` (จาก NVDA 2026.3) ทั้งสองเป็นไฟล์ทางการแบบ 64 บิต ดาวน์โหลดจาก openal-soft.org และ download.nvaccess.org ทั้งสองใช้สัญญาอนุญาต LGPL ไฟล์สัญญาอยู่ใน `lib\licenses\` ต้องแจกไปพร้อมเกม วิธีอัปเดตเป็นรุ่นใหม่ดูใน `lib\README.txt`
 
 ทดสอบกติกาเกม (ไม่ต้องใช้เสียง รันได้ทุกเครื่อง):
 
