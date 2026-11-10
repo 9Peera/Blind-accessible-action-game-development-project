@@ -1581,6 +1581,25 @@ Console.WriteLine("Recordings: reading, converting and levelling");
     Check("loop: noise isn't mistaken for a click", !AudioPrep.SeamClicks(AudioPrep.MakeLoop(hiss, 44100)));
 
     Check("voice: only fixed lines can be recorded", th.IsFixed("m1.briefing") && !th.IsFixed("wave.start") && !th.IsFixed("no.such.key"));
+    var heard = VoiceGroups.AllKeys(th);
+    Check("voice: the listening room lists every recordable line once, in both languages",
+        heard.Count == heard.Distinct().Count() && heard.Count >= 200 && heard.SequenceEqual(VoiceGroups.AllKeys(en)) &&
+        VoiceGroups.All.All(g => th.Has(g.Key) && en.Has(g.Key)));
+    Check("voice: the listening room sorts numbers naturally",
+        VoiceGroups.Keys(th, @"^m\d+\.briefing$").Take(2).SequenceEqual(new[] { "m1.briefing", "m2.briefing" }) &&
+        VoiceGroups.Keys(th, @"^m\d+\.briefing$").Last() == "m20.briefing");
+    // production\voice_cast.json sits in the source tree, a few folders above the build output.
+    string? castFile = null;
+    for (var up = new DirectoryInfo(AppContext.BaseDirectory); up != null && castFile == null; up = up.Parent)
+        if (File.Exists(Path.Combine(up.FullName, "production", "voice_cast.json"))) castFile = Path.Combine(up.FullName, "production", "voice_cast.json");
+    if (castFile != null)
+    {
+        // The voice script (built from voice_cast.json) and the listening room must cover the same lines.
+        var rules = System.Text.Json.JsonDocument.Parse(File.ReadAllText(castFile)).RootElement.GetProperty("rules")
+            .EnumerateArray().Select(r => r.GetProperty("pattern").GetString()!).ToList();
+        var scripted = th.Keys.Where(k => th.IsFixed(k) && rules.Any(r => System.Text.RegularExpressions.Regex.IsMatch(k, r))).ToHashSet();
+        Check("voice: the voice script and the listening room cover the same lines", scripted.SetEquals(heard));
+    }
     Directory.Delete(dir, true);
 }
 

@@ -14,6 +14,8 @@ internal sealed class AudioEngine : IDisposable
     private readonly IntPtr _device;
     private readonly IntPtr _context;
     private readonly Dictionary<string, List<uint>> _buffers = new();
+    /// <summary>Sounds that come from files in sounds\ rather than the synthesised placeholders.</summary>
+    private readonly HashSet<string> _recorded = new();
     private readonly uint[] _pool = new uint[PoolSize];
     private readonly double[] _poolStarted = new double[PoolSize];
     private readonly List<uint> _loops = new();
@@ -140,6 +142,7 @@ internal sealed class AudioEngine : IDisposable
                 if (SoundSynth.ReadWav(file) is { } wav) list.Add(MakeBuffer(wav.Pcm, wav.Rate));
             }
 
+            if (list.Count > 0) _recorded.Add(name);
             if (list.Count == 0)
             {
                 foreach (var make in generators) list.Add(MakeBuffer(SoundSynth.ToPcm16(make()), SoundSynth.Rate));
@@ -154,6 +157,23 @@ internal sealed class AudioEngine : IDisposable
         alGenBuffers(1, ids);
         alBufferData(ids[0], AL_FORMAT_MONO16, pcm, pcm.Length * 2, rate);
         return ids[0];
+    }
+
+    /// <summary>Whether this sound is a recording (a file in sounds\) rather than the synthesised placeholder.</summary>
+    public bool IsRecorded(string name) => _recorded.Contains(name);
+
+    /// <summary>How many versions of a sound there are (the game picks one at random each time).</summary>
+    public int VariantCount(string name) => _buffers.TryGetValue(name, out var list) ? list.Count : 0;
+
+    /// <summary>Plays one particular version, in front of the listener (the listening room).</summary>
+    public void PlayVariant(string name, int index, float gain = 1f)
+    {
+        if (!_buffers.TryGetValue(name, out var list) || list.Count == 0) return;
+        var src = AcquireSource();
+        alSourcei(src, AL_LOOPING, 0);
+        alSourcei(src, AL_BUFFER, (int)list[Math.Clamp(index, 0, list.Count - 1)]);
+        Place(src, 0, 0, 0, true, gain, 1f);
+        alSourcePlay(src);
     }
 
     private uint PickBuffer(string name) =>

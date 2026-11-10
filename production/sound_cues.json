@@ -1,1117 +1,1630 @@
 {
- "step_floor": {
-  "category": "ฝีเท้า",
-  "th": "เสียงเท้าผู้เล่นบนพื้นกระเบื้อง/ปูน รองเท้าผ้าใบ",
-  "search": "footstep sneaker tile concrete"
- },
- "step_wood": {
-  "category": "ฝีเท้า",
-  "th": "เสียงเท้าบนพื้นไม้ ทางเดินไม้ สะพานไม้ ดังกลวงนิดๆ",
-  "search": "footstep wooden floor boardwalk"
- },
- "step_water": {
-  "category": "ฝีเท้า",
-  "th": "ลุยน้ำตื้นระดับข้อเท้า น้ำกระฉอก",
-  "search": "footstep water splash wading shallow"
- },
- "step_glass": {
-  "category": "ฝีเท้า",
-  "th": "เหยียบเศษกระจก กรอบแกรบ",
-  "search": "footstep broken glass crunch"
- },
- "step_metal": {
-  "category": "ฝีเท้า",
-  "th": "เท้าบนพื้นเหล็ก ตะแกรงเหล็ก โลหะก้อง",
-  "search": "footstep metal grate catwalk"
- },
- "drag": {
-  "category": "ฝีเท้า",
-  "th": "ลากเท้า เสียงเท้าของพวกกลวง",
-  "search": "zombie foot drag shuffle"
- },
- "bump": {
-  "category": "ผู้เล่น",
-  "th": "ชนกำแพง ตุ้บทึบสั้นๆ",
-  "search": "body bump wall thud"
- },
- "tick": {
-  "category": "UI",
-  "th": "ติ๊กทั่วไป",
-  "search": "ui tick"
- },
- "pistol_fire": {
-  "category": "อาวุธ",
-  "th": "ปืนพกยิง",
-  "search": "pistol gunshot 9mm indoor"
- },
- "swing": {
-  "category": "อาวุธ",
-  "th": "มีดเหวี่ยงลม",
-  "search": "knife swing whoosh"
- },
- "hit": {
-  "category": "อาวุธ",
-  "th": "ยิงหรือตีโดนตัว เสียงเนื้อ",
-  "search": "bullet impact flesh hit"
- },
- "crit": {
-  "category": "อาวุธ",
-  "th": "โดนจุดตาย แรงกว่า hit",
-  "search": "critical hit impact heavy"
- },
- "backstab": {
-  "category": "อาวุธ",
-  "th": "แทงข้างหลังฆ่าทันที มีดเสียบ",
-  "search": "knife stab kill"
- },
- "enemy_death": {
-  "category": "ศัตรู",
-  "th": "ศัตรูตาย ล้มลง",
-  "search": "zombie death fall"
- },
- "ricochet": {
-  "category": "อาวุธ",
-  "th": "กระสุนพลาดกระทบกำแพง",
-  "search": "bullet ricochet wall"
- },
- "dry": {
-  "category": "อาวุธ",
-  "th": "ยิงตอนกระสุนหมด คลิก",
-  "search": "gun dry fire click empty"
- },
- "reload_start": {
-  "category": "อาวุธ",
-  "th": "ถอดแม็ก",
-  "search": "magazine out reload"
- },
- "reload_done": {
-  "category": "อาวุธ",
-  "th": "ใส่แม็กแล้วขึ้นลำ",
-  "search": "magazine insert slide rack"
- },
- "switch": {
-  "category": "อาวุธ",
-  "th": "เปลี่ยนอาวุธ",
-  "search": "weapon switch holster"
- },
- "groan": {
-  "category": "ศัตรู: พวกกลวง",
-  "th": "ครางต่ำแบบซอมบี้ (4 แบบ)",
-  "search": "zombie groan moan"
- },
- "snarl": {
-  "category": "ศัตรู: พวกกลวง",
-  "th": "คำรามตอนไล่",
-  "search": "zombie snarl angry"
- },
- "sniff": {
-  "category": "ศัตรู: พวกกลวง",
-  "th": "ดมกลิ่น สงสัย",
-  "search": "creature sniff"
- },
- "shriek": {
-  "category": "ศัตรู: พวกกลวง",
-  "th": "กรีดร้องตอนเห็นผู้เล่น",
-  "search": "zombie scream alert"
- },
- "windup": {
-  "category": "ศัตรู",
-  "th": "หายใจเฮือกก่อนตี (เตือนว่ากำลังจะโจมตี)",
-  "search": "monster inhale before attack"
- },
- "hurt": {
-  "category": "ผู้เล่น",
-  "th": "ผู้เล่นโดนตี ครางเจ็บ (เสียงคน)",
-  "search": "male grunt pain hurt"
- },
- "heartbeat": {
-  "category": "ผู้เล่น",
-  "th": "หัวใจเต้นเมื่อเลือดน้อย",
-  "search": "heartbeat single beat"
- },
- "sonar_ping": {
-  "category": "นำทาง",
-  "th": "โซนาร์ส่ง (ผู้เล่นกด F)",
-  "search": "sonar ping"
- },
- "sonar_echo": {
-  "category": "นำทาง",
-  "th": "เสียงสะท้อนจากกำแพง (สั้น ใส)",
-  "search": "short click echo"
- },
- "sonar_enemy": {
-  "category": "นำทาง",
-  "th": "เสียงสะท้อนจากศัตรู ต่างจากกำแพงชัดเจน",
-  "search": "sonar blip low"
- },
- "wall_tone": {
-  "category": "นำทาง",
-  "th": "เสียงฮัมบอกว่ากำแพงอยู่ใกล้ (วน)",
-  "search": "soft hum tone loop"
- },
- "item_chime": {
-  "category": "ไอเทม",
-  "th": "กระดิ่งเบาๆ ไอเทมทั่วไปอยู่ใกล้",
-  "search": "small bell chime"
- },
- "pickup": {
-  "category": "ไอเทม",
-  "th": "เก็บของ",
-  "search": "item pickup"
- },
- "heal": {
-  "category": "ผู้เล่น",
-  "th": "ใช้ยา ฉีกผ้าพันแผล/เปิดกล่องยา",
-  "search": "bandage rip medkit open"
- },
- "wave_start": {
-  "category": "เอาชีวิตรอด",
-  "th": "คลื่นศัตรูเริ่ม",
-  "search": "horror sting alarm"
- },
- "wave_clear": {
-  "category": "เอาชีวิตรอด",
-  "th": "ผ่านคลื่น",
-  "search": "relief sting"
- },
- "victory": {
-  "category": "ภารกิจ",
-  "th": "ชนะ",
-  "search": "victory sting dark"
- },
- "death": {
-  "category": "ผู้เล่น",
-  "th": "ผู้เล่นตาย เสียงล้มแล้วหัวใจหยุด",
-  "search": "death body fall heartbeat stop"
- },
- "ambience": {
-  "category": "บรรยากาศ",
-  "th": "โรงพยาบาลร้าง ลมเย็น เสียงฮัม (วน)",
-  "search": "abandoned hospital ambience loop"
- },
- "swing_heavy": {
-  "category": "อาวุธ",
-  "th": "ไม้เบสบอลเหวี่ยง ลมหนัก",
-  "search": "bat swing heavy whoosh"
- },
- "shotgun_fire": {
-  "category": "อาวุธ",
-  "th": "ปืนลูกซองยิง แล้วขึ้นลำ",
-  "search": "shotgun shot pump"
- },
- "crossbow_fire": {
-  "category": "อาวุธ",
-  "th": "หน้าไม้ยิง เสียงสายดีดเงียบๆ",
-  "search": "crossbow shot string twang"
- },
- "stun": {
-  "category": "อาวุธ",
-  "th": "ศัตรูมึนจากไม้เบสบอล เสียงหึ่งในหัว",
-  "search": "stunned dizzy hit"
- },
- "screamer_idle": {
-  "category": "ศัตรู: ตัวกรีดร้อง",
-  "th": "ครางแหลมสั่น",
-  "search": "high pitched creature whimper"
- },
- "screamer_cry": {
-  "category": "ศัตรู: ตัวกรีดร้อง",
-  "th": "กรีดร้องเต็มเสียง เรียกศัตรูทั้งด่าน",
-  "search": "piercing scream creature"
- },
- "step_light": {
-  "category": "ฝีเท้า",
-  "th": "เท้าเบาๆ เร็วๆ ของศัตรูตัวเล็ก (ตัวกรีดร้อง)",
-  "search": "light quick footsteps creature"
- },
- "crawler_idle": {
-  "category": "ศัตรู: ตัวคลาน",
-  "th": "คลิกเปียกๆ จากพื้น",
-  "search": "wet clicking creature floor"
- },
- "crawler_hiss": {
-  "category": "ศัตรู: ตัวคลาน",
-  "th": "ขู่ฟ่อ",
-  "search": "creature hiss"
- },
- "claws": {
-  "category": "ศัตรู: ตัวคลาน",
-  "th": "เล็บขูดพื้น (เสียงเท้าของมัน)",
-  "search": "claws scratch floor"
- },
- "crawler_lunge": {
-  "category": "ศัตรู: ตัวคลาน",
-  "th": "พุ่งใส่",
-  "search": "creature lunge attack"
- },
- "pob_idle": {
-  "category": "ศัตรู: ปอบ",
-  "th": "หัวเราะคิกคักต่ำๆ",
-  "search": "evil giggle creepy"
- },
- "pob_cackle": {
-  "category": "ศัตรู: ปอบ",
-  "th": "หัวเราะเสียงดัง",
-  "search": "evil cackle witch"
- },
- "pob_growl": {
-  "category": "ศัตรู: ปอบ",
-  "th": "คำราม",
-  "search": "monster growl"
- },
- "pob_eat": {
-  "category": "ศัตรู: ปอบ",
-  "th": "เคี้ยวเนื้อ (กินศพ)",
-  "search": "eating chewing gore"
- },
- "step_heavy": {
-  "category": "ฝีเท้า",
-  "th": "เท้าหนักๆ ของปอบ",
-  "search": "heavy footsteps monster"
- },
- "pob_death": {
-  "category": "ศัตรู: ปอบ",
-  "th": "ปอบตาย",
-  "search": "monster death scream"
- },
- "nurse_whisper": {
-  "category": "บอส: พยาบาลเงา",
-  "th": "กระซิบ (ตอนทิ้งรถเข็น)",
-  "search": "ghost whisper female"
- },
- "nurse_moan": {
-  "category": "บอส: พยาบาลเงา",
-  "th": "ครางตอนมึน",
-  "search": "female ghost moan"
- },
- "nurse_scream": {
-  "category": "บอส: พยาบาลเงา",
-  "th": "กรีดร้องตอนตื่น",
-  "search": "female ghost scream"
- },
- "nurse_windup": {
-  "category": "บอส: พยาบาลเงา",
-  "th": "รถเข็นสั่นถี่ขึ้น เตือนว่าจะพุ่ง",
-  "search": "trolley rattle shaking"
- },
- "nurse_charge": {
-  "category": "บอส: พยาบาลเงา",
-  "th": "พุ่ง ล้อรถเข็นวิ่งเร็ว",
-  "search": "trolley rolling fast"
- },
- "nurse_death": {
-  "category": "บอส: พยาบาลเงา",
-  "th": "ตาย",
-  "search": "ghost death wail"
- },
- "wall_crash": {
-  "category": "บอส",
-  "th": "บอสชนกำแพง โครม",
-  "search": "heavy crash impact wall"
- },
- "cart": {
-  "category": "บอส: พยาบาลเงา",
-  "th": "ล้อรถเข็นเอี๊ยดอ๊าด เสียงวน",
-  "search": "squeaky hospital trolley wheel loop"
- },
- "door_open": {
-  "category": "โลก",
-  "th": "ประตูเปิด เอี๊ยด",
-  "search": "door open creak"
- },
- "door_locked": {
-  "category": "โลก",
-  "th": "ประตูล็อก บิดลูกบิดไม่ออก",
-  "search": "door locked handle rattle"
- },
- "door_unlock": {
-  "category": "โลก",
-  "th": "ปลดล็อกด้วยคีย์การ์ด",
-  "search": "keycard beep unlock"
- },
- "sonar_door": {
-  "category": "นำทาง",
-  "th": "เสียงสะท้อนจากประตู",
-  "search": "sonar wood knock"
- },
- "objective_ping": {
-  "category": "ไอเทม",
-  "th": "ระฆังสองเสียงทุก 2 วินาที ของที่ภารกิจต้องการ",
-  "search": "two tone bell"
- },
- "find_chime": {
-  "category": "ไอเทม",
-  "th": "กระดิ่งไล่โน้ตขึ้น เทปหรือแบบแปลน",
-  "search": "ascending chime"
- },
- "bag_chime": {
-  "category": "ไอเทม",
-  "th": "เคาะทุ้มสองครั้งแล้วกระดิ่ง ถุงของที่ตกไว้",
-  "search": "knock knock chime"
- },
- "item_rare": {
-  "category": "ไอเทม",
-  "th": "กระดิ่งคู่ ของหายาก",
-  "search": "double chime sparkle"
- },
- "item_legendary": {
-  "category": "ไอเทม",
-  "th": "กระดิ่งพิเศษ ของหายากมาก",
-  "search": "magic chime shimmer"
- },
- "beacon": {
-  "category": "นำทาง",
-  "th": "ปิ๊งนุ่มๆ จากเป้าหมาย (บีคอน)",
-  "search": "soft ping chime"
- },
- "survivor_call": {
-  "category": "ภารกิจ",
-  "th": "ผู้รอดชีวิตตะโกน เฮ้ (เสียงคน)",
-  "search": "man shout hey"
- },
- "generator_start": {
-  "category": "ภารกิจ",
-  "th": "เครื่องปั่นไฟติด",
-  "search": "generator start pull cord"
- },
- "generator_loop": {
-  "category": "ภารกิจ",
-  "th": "เครื่องปั่นไฟเดิน (วน)",
-  "search": "generator running loop"
- },
- "generator_done": {
-  "category": "ภารกิจ",
-  "th": "เครื่องปั่นไฟเสร็จ",
-  "search": "generator power up done"
- },
- "stage_complete": {
-  "category": "ภารกิจ",
-  "th": "ทำขั้นภารกิจสำเร็จ",
-  "search": "success sting short"
- },
- "progress": {
-  "category": "ภารกิจ",
-  "th": "ความคืบหน้า (เก็บได้หนึ่งชิ้น)",
-  "search": "progress chime"
- },
- "stim": {
-  "category": "ผู้เล่น",
-  "th": "ฉีดยากระตุ้น เสียงฉีดสั้นๆ แล้วหายใจแรง",
-  "search": "injection syringe inhale"
- },
- "battery_swap": {
-  "category": "ผู้เล่น",
-  "th": "เปลี่ยนแบตเตอรี่ คลิกพลาสติก",
-  "search": "battery swap click plastic"
- },
- "too_heavy": {
-  "category": "ผู้เล่น",
-  "th": "กระเป๋าหนักเกิน เสียงเตือนต่ำๆ",
-  "search": "low error buzz"
- },
- "menu_move": {
-  "category": "UI",
-  "th": "เลื่อนในเมนู",
-  "search": "ui menu move click"
- },
- "menu_select": {
-  "category": "UI",
-  "th": "เลือกในเมนู",
-  "search": "ui menu select"
- },
- "menu_back": {
-  "category": "UI",
-  "th": "ย้อนกลับในเมนู",
-  "search": "ui menu back"
- },
- "menu_edge": {
-  "category": "UI",
-  "th": "สุดรายการ",
-  "search": "ui bump edge"
- },
- "hub_ambience": {
-  "category": "บรรยากาศ",
-  "th": "ศูนย์พักพิง: คนคุยไกลๆ ไฟฮัม (วน)",
-  "search": "shelter room tone people murmur loop"
- },
- "lock_on": {
-  "category": "อาวุธ",
-  "th": "ติ๊กสองครั้ง มีศัตรูอยู่ในแนวยิง (ช่วยเล็ง) ต้องเบาและสั้น",
-  "search": "ui double tick soft"
- },
- "compass_tick": {
-  "category": "นำทาง",
-  "th": "ติ๊กทุก 15 องศาเมื่อหมุนด้วยเมาส์",
-  "search": "ui tick soft"
- },
- "compass_north": {
-  "category": "นำทาง",
-  "th": "ติ๊กพิเศษเมื่อหันทิศเหนือ",
-  "search": "ui tick high"
- },
- "mouse_grab": {
-  "category": "UI",
-  "th": "จับเมาส์",
-  "search": "ui click lock"
- },
- "mouse_release": {
-  "category": "UI",
-  "th": "ปล่อยเมาส์",
-  "search": "ui click unlock"
- },
- "downed": {
-  "category": "ทีม",
-  "th": "เพื่อนล้มลง ตุ้บแล้วเสียงต่ำลากยาว",
-  "search": "body fall low drone"
- },
- "help_call": {
-  "category": "ทีม",
-  "th": "เพื่อนที่ล้มเรียกให้ชุบ สองโน้ตสลับ (ตัวเลียนเสียงก็ใช้)",
-  "search": "two tone call alarm soft"
- },
- "revive_start": {
-  "category": "ทีม",
-  "th": "เริ่มชุบเพื่อน",
-  "search": "revive start"
- },
- "revive_stop": {
-  "category": "ทีม",
-  "th": "หยุดชุบ",
-  "search": "revive cancel"
- },
- "revive_done": {
-  "category": "ทีม",
-  "th": "ชุบสำเร็จ ไล่โน้ตขึ้นสี่โน้ต",
-  "search": "revive success arpeggio"
- },
- "pin_drop": {
-  "category": "ทีม",
-  "th": "ปักหมุด",
-  "search": "marker place"
- },
- "pin_chime": {
-  "category": "ทีม",
-  "th": "กระดิ่งสั่นๆ ของหมุด",
-  "search": "marker chime"
- },
- "chat": {
-  "category": "ทีม",
-  "th": "ข้อความแชตเข้า",
-  "search": "message notification"
- },
- "radio_on": {
-  "category": "ทีม",
-  "th": "เปิดวิทยุ ซ่าสั้น",
-  "search": "radio squelch on"
- },
- "radio_off": {
-  "category": "ทีม",
-  "th": "ปิดวิทยุ",
-  "search": "radio squelch off"
- },
- "player_join": {
-  "category": "ทีม",
-  "th": "มีคนเข้าห้อง",
-  "search": "join notification"
- },
- "player_leave": {
-  "category": "ทีม",
-  "th": "มีคนออกจากห้อง",
-  "search": "leave notification"
- },
- "ready": {
-  "category": "ทีม",
-  "th": "กดพร้อม",
-  "search": "ready confirm"
- },
- "cloth": {
-  "category": "ฝีเท้า",
-  "th": "ผ้าเสียดสีเบาๆ ใช้แยกเสียงเท้าเพื่อนร่วมทีมจากเสียงเท้าตัวเอง",
-  "search": "clothes rustle movement jacket"
- },
- "zone": {
-  "category": "เมืองเปิด",
-  "th": "เดินเข้าย่านใหม่ เคาะไม้สองครั้ง",
-  "search": "wood knock twice"
- },
- "zone_safe": {
-  "category": "เมืองเปิด",
-  "th": "เข้าศูนย์พักพิง คอร์ดอบอุ่น",
-  "search": "warm chord safe"
- },
- "zone_arena": {
-  "category": "เมืองเปิด",
-  "th": "เข้าลานประลอง ฆ้อง",
-  "search": "gong"
- },
- "respawn": {
-  "category": "เมืองเปิด",
-  "th": "ฟื้นที่ศูนย์พักพิง",
-  "search": "respawn whoosh"
- },
- "arena_ko": {
-  "category": "เมืองเปิด",
-  "th": "ล้มในลานประลอง",
-  "search": "knockout bell"
- },
- "spot_chime": {
-  "category": "เมืองเปิด",
-  "th": "เคาะเบาๆ ทุก 3 วินาที คนที่ซื้อขายได้ในศูนย์พักพิง",
-  "search": "soft knock"
- },
- "contract_done": {
-  "category": "เมืองเปิด",
-  "th": "สัญญาประจำวันเสร็จ ไล่โน้ตห้าโน้ต",
-  "search": "reward fanfare short"
- },
- "rifle_fire": {
-  "category": "อาวุธ",
-  "th": "ไรเฟิลยิง ดังมาก ก้องในอุโมงค์ แล้วเสียงขึ้นลำ",
-  "search": "rifle shot bolt action"
- },
- "smg_fire": {
-  "category": "อาวุธ",
-  "th": "ปืนกลยิงทีละนัด (เล่นซ้ำเร็วๆ ขณะกดค้าง) ต้องสั้นมาก",
-  "search": "submachine gun single shot short"
- },
- "stalker_breath": {
-  "category": "ศัตรู: ตัวเงียบ",
-  "th": "หายใจเปียกช้าๆ ใกล้ตัว (ได้ยินแค่ 3 เมตร)",
-  "search": "creepy wet breathing"
- },
- "stalker_inhale": {
-  "category": "ศัตรู: ตัวเงียบ",
-  "th": "สูดลมก่อนตี",
-  "search": "sharp inhale creepy"
- },
- "stalker_death": {
-  "category": "ศัตรู: ตัวเงียบ",
-  "th": "ตาย",
-  "search": "creature death gasp"
- },
- "giant_groan": {
-  "category": "ศัตรู: ยักษ์",
-  "th": "ครางต่ำมาก",
-  "search": "giant monster groan low"
- },
- "giant_roar": {
-  "category": "ศัตรู: ยักษ์",
-  "th": "คำรามก่อนพุ่งชน",
-  "search": "giant roar"
- },
- "giant_step": {
-  "category": "ศัตรู: ยักษ์",
-  "th": "เท้ากระแทกพื้น",
-  "search": "giant footstep stomp"
- },
- "giant_death": {
-  "category": "ศัตรู: ยักษ์",
-  "th": "ตาย ล้มหนัก",
-  "search": "giant death fall"
- },
- "rat_squeak": {
-  "category": "ศัตรู: หนู",
-  "th": "จี๊ดๆ",
-  "search": "rat squeak"
- },
- "rat_patter": {
-  "category": "ศัตรู: หนู",
-  "th": "เท้าเล็กๆ วิ่ง",
-  "search": "rats scurrying"
- },
- "rat_bite": {
-  "category": "ศัตรู: หนู",
-  "th": "กัด",
-  "search": "rat bite"
- },
- "rat_death": {
-  "category": "ศัตรู: หนู",
-  "th": "ตาย",
-  "search": "rat squeal death"
- },
- "ghost_hum": {
-  "category": "ศัตรู: ผีตายโหง",
-  "th": "ฮัมเย็นๆ ขณะผีอยู่ (วน)",
-  "search": "ghost hum loop eerie"
- },
- "ghost_wail": {
-  "category": "ศัตรู: ผีตายโหง",
-  "th": "โหยหวนตอนโผล่ (เสียงคน)",
-  "search": "ghost wail female"
- },
- "ghost_vanish": {
-  "category": "ศัตรู: ผีตายโหง",
-  "th": "หายไป ลมหวีดดูด",
-  "search": "ghost vanish whoosh reverse"
- },
- "ghost_windup": {
-  "category": "ศัตรู: ผีตายโหง",
-  "th": "ก่อนพุ่ง",
-  "search": "ghost scream rise"
- },
- "ghost_death": {
-  "category": "ศัตรู: ผีตายโหง",
-  "th": "ตาย",
-  "search": "ghost death fade"
- },
- "rail_rumble": {
-  "category": "บอส: ราชาอุโมงค์",
-  "th": "รางสั่น (วน) ดังและสูงขึ้นเมื่อจะพุ่ง",
-  "search": "train rail rumble loop"
- },
- "rail_rumble_near": {
-  "category": "บอส: ราชาอุโมงค์",
-  "th": "รางสั่นใต้เท้า",
-  "search": "rail vibration close"
- },
- "king_roar": {
-  "category": "บอส: ราชาอุโมงค์",
-  "th": "คำราม",
-  "search": "monster roar huge"
- },
- "king_horn": {
-  "category": "บอส: ราชาอุโมงค์",
-  "th": "แตรรถไฟเพี้ยน",
-  "search": "train horn distorted"
- },
- "king_groan": {
-  "category": "บอส: ราชาอุโมงค์",
-  "th": "คราง",
-  "search": "monster groan metal"
- },
- "king_death": {
-  "category": "บอส: ราชาอุโมงค์",
-  "th": "ตาย",
-  "search": "monster death metal collapse"
- },
- "stomp": {
-  "category": "บอส",
-  "th": "กระทืบพื้น",
-  "search": "ground stomp heavy"
- },
- "device_place": {
-  "category": "อุปกรณ์",
-  "th": "วางอุปกรณ์ลงพื้น",
-  "search": "device place down plastic"
- },
- "lure_beep": {
-  "category": "อุปกรณ์",
-  "th": "ลำโพงล่อ บี๊บสองเสียง",
-  "search": "beep beep electronic"
- },
- "bomb_tick": {
-  "category": "อุปกรณ์",
-  "th": "ระเบิดเสียงติ๊ก",
-  "search": "bomb timer tick"
- },
- "explosion": {
-  "category": "อุปกรณ์",
-  "th": "ระเบิด",
-  "search": "explosion indoor"
- },
- "subway_ambience": {
-  "category": "บรรยากาศ",
-  "th": "อุโมงค์รถไฟใต้ดิน น้ำหยด ลม (วน)",
-  "search": "subway tunnel ambience drip loop"
- },
- "prai_bubbles": {
-  "category": "ศัตรู: พราย",
-  "th": "ฟองอากาศผุดในน้ำ",
-  "search": "underwater bubbles"
- },
- "prai_hiss": {
-  "category": "ศัตรู: พราย",
-  "th": "ขู่เปียกๆ",
-  "search": "wet hiss creature"
- },
- "prai_surface": {
-  "category": "ศัตรู: พราย",
-  "th": "โผล่จากน้ำ น้ำแตกแล้วคราง",
-  "search": "splash emerge water monster"
- },
- "prai_dive": {
-  "category": "ศัตรู: พราย",
-  "th": "ดำลงน้ำ",
-  "search": "dive into water gulp"
- },
- "prai_death": {
-  "category": "ศัตรู: พราย",
-  "th": "ตาย จมน้ำ",
-  "search": "drowning gurgle death"
- },
- "krasue_hum": {
-  "category": "ศัตรู: กระสือ",
-  "th": "ฮัมแหลมสั่นเหนือหัว (วน)",
-  "search": "eerie high hum loop"
- },
- "krasue_cackle": {
-  "category": "ศัตรู: กระสือ",
-  "th": "หัวเราะคิกคักแหลม (เสียงผู้หญิง)",
-  "search": "female ghost giggle"
- },
- "krasue_shriek": {
-  "category": "ศัตรู: กระสือ",
-  "th": "กรีดร้องแหลม",
-  "search": "female shriek ghost"
- },
- "krasue_death": {
-  "category": "ศัตรู: กระสือ",
-  "th": "ตาย ร่วงลงพื้น",
-  "search": "ghost death fall"
- },
- "mimic_reveal": {
-  "category": "ศัตรู: ตัวเลียนเสียง",
-  "th": "เสียงคนแปรเป็นเสียงสัตว์ประหลาด",
-  "search": "voice morph monster"
- },
- "khlong_bubbles": {
-  "category": "บอส: นางคลอง",
-  "th": "ฟองอากาศใหญ่เคลื่อนใต้น้ำ (วน)",
-  "search": "large bubbles underwater loop"
- },
- "khlong_scream": {
-  "category": "บอส: นางคลอง",
-  "th": "กรีดร้องพร้อมน้ำไหลจากตัว (เสียงผู้หญิง)",
-  "search": "female ghost scream water"
- },
- "khlong_grab": {
-  "category": "บอส: นางคลอง",
-  "th": "คว้าตัว น้ำแตก",
-  "search": "big splash grab"
- },
- "khlong_moan": {
-  "category": "บอส: นางคลอง",
-  "th": "คราง",
-  "search": "female moan ghost"
- },
- "khlong_death": {
-  "category": "บอส: นางคลอง",
-  "th": "ตาย จมหายไป",
-  "search": "ghost scream fade bubbles"
- },
- "flame_fire": {
-  "category": "อาวุธ",
-  "th": "เครื่องพ่นไฟพ่น สั้น 0.2 วินาที เล่นซ้ำขณะกดค้าง",
-  "search": "flamethrower burst whoosh"
- },
- "fire_crackle": {
-  "category": "อุปกรณ์",
-  "th": "กองไฟปะทุ",
-  "search": "fire crackle"
- },
- "saisin_chime": {
-  "category": "อุปกรณ์",
-  "th": "ระฆังเล็ก วงสายสิญจน์",
-  "search": "small temple bell"
- },
- "holy_splash": {
-  "category": "อุปกรณ์",
-  "th": "สาดน้ำมนต์ น้ำกระเซ็นแล้วซ่า",
-  "search": "water splash sizzle"
- },
- "canal_ambience": {
-  "category": "บรรยากาศ",
-  "th": "คลอง น้ำกระทบเสาไม้ กบ ลมผ่านกก (วน)",
-  "search": "canal water lapping frogs loop"
- },
- "riveter_mutter": {
-  "category": "ศัตรู: ช่างหมุดย้ำ",
-  "th": "บ่นพึมพำ (เสียงผู้ชาย)",
-  "search": "man mumble creepy"
- },
- "riveter_alert": {
-  "category": "ศัตรู: ช่างหมุดย้ำ",
-  "th": "ตะโกนเห็นผู้เล่น",
-  "search": "man shout angry"
- },
- "riveter_aim": {
-  "category": "ศัตรู: ช่างหมุดย้ำ",
-  "th": "เล็ง แกร๊กแกร๊กแล้วหวีดขึ้น (คำเตือนสำคัญ ต้องชัด)",
-  "search": "pneumatic tool charge click"
- },
- "riveter_death": {
-  "category": "ศัตรู: ช่างหมุดย้ำ",
-  "th": "ตาย ปืนตกพื้น",
-  "search": "death metal drop"
- },
- "rivet_fire": {
-  "category": "ศัตรู: ช่างหมุดย้ำ",
-  "th": "ยิงหมุด ลมอัด",
-  "search": "nail gun shot pneumatic"
- },
- "rivet_whiz": {
-  "category": "ศัตรู: ช่างหมุดย้ำ",
-  "th": "หมุดหวีดผ่าน สั้นมาก 0.1 วินาที เล่นซ้ำตามเส้นทาง",
-  "search": "bullet whiz short"
- },
- "rivet_wall": {
-  "category": "ศัตรู: ช่างหมุดย้ำ",
-  "th": "หมุดกระทบเหล็ก",
-  "search": "metal impact ping"
- },
- "rivet_hit": {
-  "category": "ศัตรู: ช่างหมุดย้ำ",
-  "th": "หมุดโดนผู้เล่น",
-  "search": "impact flesh thud"
- },
- "kahang_wings": {
-  "category": "ศัตรู: กระหัง",
-  "th": "กระด้งตีลม (วน)",
-  "search": "wings flapping large loop"
- },
- "kahang_grunt": {
-  "category": "ศัตรู: กระหัง",
-  "th": "ครางต่ำ",
-  "search": "creature grunt low"
- },
- "kahang_cry": {
-  "category": "ศัตรู: กระหัง",
-  "th": "ร้อง",
-  "search": "creature cry"
- },
- "kahang_dive": {
-  "category": "ศัตรู: กระหัง",
-  "th": "หวีดแหลมแล้วต่ำลง (คำเตือนว่ากำลังดิ่ง)",
-  "search": "falling whistle dive"
- },
- "kahang_land": {
-  "category": "ศัตรู: กระหัง",
-  "th": "ลงพื้น ตุ้บ",
-  "search": "heavy landing thud"
- },
- "kahang_rise": {
-  "category": "ศัตรู: กระหัง",
-  "th": "บินขึ้น",
-  "search": "wings takeoff"
- },
- "kahang_death": {
-  "category": "ศัตรู: กระหัง",
-  "th": "ตาย",
-  "search": "creature death"
- },
- "pusom_hum": {
-  "category": "บอส: ปู่โสม",
-  "th": "ไฟฟ้าฮัม (วน)",
-  "search": "electrical hum transformer loop"
- },
- "pusom_intro": {
-  "category": "บอส: ปู่โสม",
-  "th": "ปู่โสมลุกขึ้น เสียงทุ้มต่ำกับไฟฟ้า (เสียงชายแก่)",
-  "search": "deep old man groan electric"
- },
- "pusom_groan": {
-  "category": "บอส: ปู่โสม",
-  "th": "คราง",
-  "search": "deep groan old"
- },
- "pusom_death": {
-  "category": "บอส: ปู่โสม",
-  "th": "ตาย",
-  "search": "deep death electric fade"
- },
- "pusom_step": {
-  "category": "บอส: ปู่โสม",
-  "th": "เท้าหนัก",
-  "search": "heavy footstep"
- },
- "pusom_slam": {
-  "category": "บอส: ปู่โสม",
-  "th": "ทุบพื้น",
-  "search": "ground slam"
- },
- "arc_charge": {
-  "category": "บอส: ปู่โสม",
-  "th": "ไฟฟ้าประจุดังขึ้น 1.4 วินาที (คำเตือน)",
-  "search": "electric charge build up"
- },
- "arc_strike": {
-  "category": "บอส: ปู่โสม",
-  "th": "สายฟ้าฟาด",
-  "search": "lightning strike electric"
- },
- "power_down": {
-  "category": "โลก",
-  "th": "เครื่องดับลง",
-  "search": "power down machine"
- },
- "pylon_hum": {
-  "category": "โลก",
-  "th": "เสาไฟฮัมหนึ่งจังหวะ",
-  "search": "electric buzz"
- },
- "pylon_cut": {
-  "category": "โลก",
-  "th": "ประกายไฟตอนตัดสาย",
-  "search": "sparks cutting wire"
- },
- "pylon_off": {
-  "category": "โลก",
-  "th": "เสาไฟดับ",
-  "search": "power off clunk"
- },
- "pylon_on": {
-  "category": "โลก",
-  "th": "เสาไฟติดกลับ",
-  "search": "power up hum"
- },
- "arc_fire": {
-  "category": "อาวุธ",
-  "th": "ปืนช็อตไฟฟ้ายิง ซ่าเปรี๊ยะ",
-  "search": "taser electric zap shot"
- },
- "arc_zap": {
-  "category": "อาวุธ",
-  "th": "สายฟ้ากระโดดไปตัวถัดไป",
-  "search": "electric zap"
- },
- "mine_armed": {
-  "category": "อุปกรณ์",
-  "th": "ทุ่นระเบิดพร้อม ติ๊ดสามโน้ต",
-  "search": "beep arm three tone"
- },
- "mine_beep": {
-  "category": "อุปกรณ์",
-  "th": "ทุ่นระเบิดรอ ติ๊ดเบาๆ",
-  "search": "soft beep"
- },
- "mine_shock": {
-  "category": "อุปกรณ์",
-  "th": "ทุ่นระเบิดไฟฟ้าทำงาน",
-  "search": "electric explosion zap"
- },
- "steam_warn": {
-  "category": "โลก",
-  "th": "ไอน้ำฟู่ดังขึ้น 1.5 วินาที (คำเตือน)",
-  "search": "steam pressure hiss rising"
- },
- "steam_blast": {
-  "category": "โลก",
-  "th": "ไอน้ำพ่น 1.5 วินาที",
-  "search": "steam blast"
- },
- "factory_ambience": {
-  "category": "บรรยากาศ",
-  "th": "โรงงาน เครื่องจักรไกลๆ เหล็กกระทบ (วน)",
-  "search": "factory machinery ambience loop"
- },
- "listener_click": {
-  "category": "ศัตรู: ผู้ฟัง",
-  "th": "ดีดลิ้นเป็นชุด (เสียงคน)",
-  "search": "tongue click"
- },
- "listener_shriek": {
-  "category": "ศัตรู: ผู้ฟัง",
-  "th": "กรีดร้องเมื่อได้ยินผู้เล่น",
-  "search": "human shriek"
- },
- "listener_death": {
-  "category": "ศัตรู: ผู้ฟัง",
-  "th": "ตาย มีเสียงซ่าของหูฟังขาด",
-  "search": "death gasp static"
- },
- "pret_whistle": {
-  "category": "ศัตรู: เปรต",
-  "th": "หวีดแหลมเล็กจากที่สูง (เปรตปากเท่ารูเข็ม)",
-  "search": "thin high whistle eerie"
- },
- "pret_wail": {
-  "category": "ศัตรู: เปรต",
-  "th": "ร้องโหยหวนต่ำปนหวีด",
-  "search": "low wail ghost"
- },
- "pret_step": {
-  "category": "ศัตรู: เปรต",
-  "th": "เท้าหนักช้าๆ",
-  "search": "giant slow footstep"
- },
- "pret_reach": {
-  "category": "ศัตรู: เปรต",
-  "th": "แขนยาวฟาดลงมา ลมวูบจากสูงลงต่ำ",
-  "search": "big swing whoosh downward"
- },
- "pret_death": {
-  "category": "ศัตรู: เปรต",
-  "th": "ตาย ล้มไกล",
-  "search": "giant death fall"
- },
- "announcer_drone": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "คลื่นพาหะฮัม (วน)",
-  "search": "radio carrier drone loop"
- },
- "announcer_voice": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "ประโยคประกาศผ่านลำโพง (นักพากย์อ่านแล้วกรองเป็นเสียงลำโพง) ต้องชัดกว่า echo",
-  "search": "pa announcement voice"
- },
- "announcer_echo": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "ประโยคเดียวกัน บางกว่า ห่างกว่า (สำเนาของ announcer_voice ที่กรองบางลง)",
-  "search": "pa voice thin echo"
- },
- "announcer_intro": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "ลำโพงเปิดพร้อมกัน ระฆังสถานี แล้วเสียงประกาศ",
-  "search": "station chime pa announcement"
- },
- "announcer_glitch": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "เสียงประกาศกระตุก ขาดๆ",
-  "search": "voice glitch stutter"
- },
- "announcer_broadcast": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "ประกาศดังพร่า (ตอนผู้เล่นช้า)",
-  "search": "loud distorted pa"
- },
- "announcer_death": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "เทปช้าลงจนหยุด แล้วซ่า",
-  "search": "tape slow down stop static"
- },
- "sonic_charge": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "เสียงทุ้มดังขึ้นและสูงขึ้น 1.5 วินาที (คำเตือน)",
-  "search": "low tone rising charge"
- },
- "sonic_blast": {
-  "category": "บอส: ผู้ประกาศ",
-  "th": "คลื่นเสียงระเบิด",
-  "search": "sonic blast boom"
- },
- "sonic_fire": {
-  "category": "อาวุธ",
-  "th": "ปืนคลื่นเสียงยิง ทุ้มหนักๆ วูบ",
-  "search": "sonic boom low thump"
- },
- "static_burst": {
-  "category": "โลก",
-  "th": "ซ่าสั้น",
-  "search": "radio static burst"
- },
- "broadcast_blare": {
-  "category": "โลก",
-  "th": "ลำโพงเสาประกาศ 3 วินาที ระฆังแล้วเสียงพร่า",
-  "search": "pa speaker announcement distorted"
- },
- "speaker_crackle": {
-  "category": "โลก",
-  "th": "ลำโพงเปิดอยู่ ซ่าเบาๆ",
-  "search": "speaker crackle hum"
- },
- "speaker_off": {
-  "category": "โลก",
-  "th": "ดึงสายลำโพง หอนแล้วป๊อก",
-  "search": "feedback squeal pop"
- },
- "tower_ambience": {
-  "category": "บรรยากาศ",
-  "th": "ลมรอบตึกสูง สายเคเบิลกระทบ (วน)",
-  "search": "wind high rise building loop"
- },
- "morning_ambience": {
-  "category": "บรรยากาศ",
-  "th": "เช้าวันใหม่ นกร้อง ระฆังวัดไกลๆ (วน) ใช้ในฉากจบ",
-  "search": "morning birds thai temple bell loop"
- }
+  "step_floor": {
+    "category": "ฝีเท้า",
+    "th": "เสียงเท้าผู้เล่นบนพื้นกระเบื้อง/ปูน รองเท้าผ้าใบ",
+    "search": "footstep sneaker tile concrete",
+    "style": "แห้ง สั้น ส้นยางแตะกระเบื้อง ไม่มีเสียงก้อง แต่ละแบบต่างกันนิดเดียว (น้ำหนักเท้าซ้ายขวา)",
+    "how": "อัดเอง (foley)"
+  },
+  "step_wood": {
+    "category": "ฝีเท้า",
+    "th": "เสียงเท้าบนพื้นไม้ ทางเดินไม้ สะพานไม้ ดังกลวงนิดๆ",
+    "search": "footstep wooden floor boardwalk",
+    "style": "ไม้กลวงลั่นเบาๆ ใต้ฝ่าเท้า ให้รู้ว่าอยู่บนสะพานหรือโป๊ะ ทุ้มกว่าพื้นปูน",
+    "how": "อัดเอง (foley)"
+  },
+  "step_water": {
+    "category": "ฝีเท้า",
+    "th": "ลุยน้ำตื้นระดับข้อเท้า น้ำกระฉอก",
+    "search": "footstep water splash wading shallow",
+    "style": "น้ำตื้นแค่ข้อเท้า กระฉอกสั้น ไม่ใช่เสียงว่ายน้ำ ต้องแยกจากเสียงพรายได้",
+    "how": "อัดเอง (foley)"
+  },
+  "step_glass": {
+    "category": "ฝีเท้า",
+    "th": "เหยียบเศษกระจก กรอบแกรบ",
+    "search": "footstep broken glass crunch",
+    "style": "เศษกระจกแตกกรอบใต้รองเท้า คมและดังกว่าเท้าปกติ เตือนว่าเสียงเท้าดังขึ้น",
+    "how": "อัดเอง (foley)"
+  },
+  "step_metal": {
+    "category": "ฝีเท้า",
+    "th": "เท้าบนพื้นเหล็ก ตะแกรงเหล็ก โลหะก้อง",
+    "search": "footstep metal grate catwalk",
+    "style": "ตะแกรงเหล็กสั่นก้องสั้นๆ แบบโรงงาน มีเสียงโลหะค้างนิดเดียว",
+    "how": "อัดเอง (foley)"
+  },
+  "drag": {
+    "category": "ฝีเท้า",
+    "th": "ลากเท้า เสียงเท้าของพวกกลวง",
+    "search": "zombie foot drag shuffle",
+    "style": "ลากรองเท้าเปื่อยครูดพื้น จังหวะไม่สม่ำเสมอ เหมือนคนเดินไม่รู้สึกตัว",
+    "how": "อัดเอง (foley)"
+  },
+  "bump": {
+    "category": "ผู้เล่น",
+    "th": "ชนกำแพง ตุ้บทึบสั้นๆ",
+    "search": "body bump wall thud",
+    "style": "ไหล่ชนผนังปูน ตุ้บทึบ ไม่มีเสียงก้อง สั้นที่สุดเท่าที่ทำได้",
+    "how": "อัดเอง (foley)"
+  },
+  "tick": {
+    "category": "UI",
+    "th": "ติ๊กทั่วไป",
+    "search": "ui tick",
+    "style": "ติ๊กเบา ใส แห้ง ไม่เกิน 0.05 วินาที ใช้บ่อยมาก ห้ามน่ารำคาญ",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "pistol_fire": {
+    "category": "อาวุธ",
+    "th": "ปืนพกยิง",
+    "search": "pistol gunshot 9mm indoor",
+    "style": "ปืนพกยิงในที่โล่ง หัวเสียงคม หางสั้น ไม่ใส่เสียงก้องห้อง (เกมใส่ให้)",
+    "how": "คลังเสียง"
+  },
+  "swing": {
+    "category": "อาวุธ",
+    "th": "มีดเหวี่ยงลม",
+    "search": "knife swing whoosh",
+    "style": "มีดผ่าลมเร็ว วืดสั้น",
+    "how": "อัดเอง (foley)"
+  },
+  "hit": {
+    "category": "อาวุธ",
+    "th": "ยิงหรือตีโดนตัว เสียงเนื้อ",
+    "search": "bullet impact flesh hit",
+    "style": "เสียงโดนเนื้อ ทึบ ชัด ต้องได้ยินทันทีว่ายิงโดน",
+    "how": "คลังเสียง"
+  },
+  "crit": {
+    "category": "อาวุธ",
+    "th": "โดนจุดตาย แรงกว่า hit",
+    "search": "critical hit impact heavy",
+    "style": "โดนแรงกว่า hit มีเสียงกระดูกหรือเสียงแตกซ้อน",
+    "how": "คลังเสียง"
+  },
+  "backstab": {
+    "category": "อาวุธ",
+    "th": "แทงข้างหลังฆ่าทันที มีดเสียบ",
+    "search": "knife stab kill",
+    "style": "มีดเสียบเนื้อ เงียบแต่ชัด ไม่มีเสียงกรีดร้อง",
+    "how": "คลังเสียง"
+  },
+  "enemy_death": {
+    "category": "ศัตรู",
+    "th": "ศัตรูตาย ล้มลง",
+    "search": "zombie death fall",
+    "style": "ร่างล้มลงพื้น ทึบหนัก มีเสียงลมออกสุดท้าย",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "ricochet": {
+    "category": "อาวุธ",
+    "th": "กระสุนพลาดกระทบกำแพง",
+    "search": "bullet ricochet wall",
+    "style": "กระสุนเฉียดผนังปูน เปรี๊ยะสั้นๆ ต่างจาก hit ชัดเจน",
+    "how": "คลังเสียง"
+  },
+  "dry": {
+    "category": "อาวุธ",
+    "th": "ยิงตอนกระสุนหมด คลิก",
+    "search": "gun dry fire click empty",
+    "style": "คลิกไกปืนเปล่า เล็กและแห้ง",
+    "how": "อัดเอง (foley)"
+  },
+  "reload_start": {
+    "category": "อาวุธ",
+    "th": "ถอดแม็ก",
+    "search": "magazine out reload",
+    "style": "ปลดแม็กแล้วแม็กหลุดมือ โลหะและพลาสติก",
+    "how": "คลังเสียง"
+  },
+  "reload_done": {
+    "category": "อาวุธ",
+    "th": "ใส่แม็กแล้วขึ้นลำ",
+    "search": "magazine insert slide rack",
+    "style": "ดันแม็กเข้าแล้วขึ้นลำ บอกว่าพร้อมยิง",
+    "how": "คลังเสียง"
+  },
+  "switch": {
+    "category": "อาวุธ",
+    "th": "เปลี่ยนอาวุธ",
+    "search": "weapon switch holster",
+    "style": "เสียงผ้าและสายสะพาย หยิบอาวุธอีกชิ้น",
+    "how": "อัดเอง (foley)"
+  },
+  "groan": {
+    "category": "ศัตรู: พวกกลวง",
+    "th": "ครางต่ำแบบซอมบี้ (4 แบบ)",
+    "search": "zombie groan moan",
+    "style": "ครางต่ำจากคอ เหมือนคนที่ตาหายแต่ยังได้ยิน ไม่ใช่ซอมบี้หนัง มีความเศร้าปน 4 แบบสั้นยาวต่างกัน",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น) และ นักพากย์ 6 (เสียงทางการ)"
+  },
+  "snarl": {
+    "category": "ศัตรู: พวกกลวง",
+    "th": "คำรามตอนไล่",
+    "search": "zombie snarl angry",
+    "style": "คำรามผ่านฟัน เร่งเร้า ไล่ล่า",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "sniff": {
+    "category": "ศัตรู: พวกกลวง",
+    "th": "ดมกลิ่น สงสัย",
+    "search": "creature sniff",
+    "style": "ดมฟุดฟิดสองสามครั้ง สงสัย ไม่ก้าวร้าว",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "shriek": {
+    "category": "ศัตรู: พวกกลวง",
+    "th": "กรีดร้องตอนเห็นผู้เล่น",
+    "search": "zombie scream alert",
+    "style": "กรีดร้องแตกพร่าเมื่อเจอผู้เล่น ตกใจ สั้น",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "windup": {
+    "category": "ศัตรู",
+    "th": "หายใจเฮือกก่อนตี (เตือนว่ากำลังจะโจมตี)",
+    "search": "monster inhale before attack",
+    "style": "สูดลมเฮือกผ่านคอ เตือนว่ากำลังจะตี ต้องสั้นและได้ยินชัดในระยะ 2 เมตร",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "hurt": {
+    "category": "ผู้เล่น",
+    "th": "ผู้เล่นโดนตี ครางเจ็บ (เสียงคน)",
+    "search": "male grunt pain hurt",
+    "style": "ครางเจ็บสั้นๆ ไม่เป็นคำ ผ่านฟัน แบบคนพยายามเงียบ สองแบบต่างระดับความเจ็บ",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "heartbeat": {
+    "category": "ผู้เล่น",
+    "th": "หัวใจเต้นเมื่อเลือดน้อย",
+    "search": "heartbeat single beat",
+    "style": "หัวใจเต้นสองจังหวะ ลับ-ดับ ทุ้ม อู้อี้แบบได้ยินจากข้างใน เล่นซ้ำตามจังหวะเกม อย่าใส่หลายจังหวะในไฟล์",
+    "how": "คลังเสียง"
+  },
+  "sonar_ping": {
+    "category": "นำทาง",
+    "th": "โซนาร์ส่ง (ผู้เล่นกด F)",
+    "search": "sonar ping",
+    "style": "ปิ๊งใสหนึ่งครั้ง แบบโซนาร์ ต้องไม่ฟังคล้ายเสียงอื่นในเกม",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "sonar_echo": {
+    "category": "นำทาง",
+    "th": "เสียงสะท้อนจากกำแพง (สั้น ใส)",
+    "search": "short click echo",
+    "style": "สะท้อนสั้นและใสจากกำแพง สั้นกว่า ping",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "sonar_enemy": {
+    "category": "นำทาง",
+    "th": "เสียงสะท้อนจากศัตรู ต่างจากกำแพงชัดเจน",
+    "search": "sonar blip low",
+    "style": "สะท้อนจากศัตรู ทุ้มและสั่นกว่า sonar_echo ชัดเจน ฟังครั้งเดียวต้องรู้ว่ามีตัวอะไรอยู่",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "wall_tone": {
+    "category": "นำทาง",
+    "th": "เสียงฮัมบอกว่ากำแพงอยู่ใกล้ (วน)",
+    "search": "soft hum tone loop",
+    "style": "ฮัมนุ่มเสียงเดียว วน ไม่มีจังหวะ ดังขึ้นเมื่อใกล้กำแพง",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "item_chime": {
+    "category": "ไอเทม",
+    "th": "กระดิ่งเบาๆ ไอเทมทั่วไปอยู่ใกล้",
+    "search": "small bell chime",
+    "style": "กระดิ่งแก้วเบาๆ หนึ่งโน้ต",
+    "how": "คลังเสียง"
+  },
+  "pickup": {
+    "category": "ไอเทม",
+    "th": "เก็บของ",
+    "search": "item pickup",
+    "style": "หยิบของใส่กระเป๋า ผ้าและซิป",
+    "how": "อัดเอง (foley)"
+  },
+  "heal": {
+    "category": "ผู้เล่น",
+    "th": "ใช้ยา ฉีกผ้าพันแผล/เปิดกล่องยา",
+    "search": "bandage rip medkit open",
+    "style": "ฉีกผ้าพันแผลและพันเร็วๆ เสียงชัดแบบใกล้หู โล่งใจ",
+    "how": "อัดเอง (foley)"
+  },
+  "wave_start": {
+    "category": "เอาชีวิตรอด",
+    "th": "คลื่นศัตรูเริ่ม",
+    "search": "horror sting alarm",
+    "style": "ไซเรนต่ำหรือฆ้องตีหนึ่งครั้ง ตึงเครียด รู้ว่ากำลังมา",
+    "how": "คลังเสียง"
+  },
+  "wave_clear": {
+    "category": "เอาชีวิตรอด",
+    "th": "ผ่านคลื่น",
+    "search": "relief sting",
+    "style": "คอร์ดคลายตัว โล่งใจ สั้น",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "victory": {
+    "category": "ภารกิจ",
+    "th": "ชนะ",
+    "search": "victory sting dark",
+    "style": "คอร์ดอบอุ่นไล่ขึ้น แบบเพลงจบตอน ไม่ฉูดฉาด",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "death": {
+    "category": "ผู้เล่น",
+    "th": "ผู้เล่นตาย เสียงล้มแล้วหัวใจหยุด",
+    "search": "death body fall heartbeat stop",
+    "style": "ล้มลงพื้น หายใจออกยาว แล้วหัวใจเต้นสองครั้งและหยุด จบด้วยความเงียบ",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "ambience": {
+    "category": "บรรยากาศ",
+    "th": "โรงพยาบาลร้าง ลมเย็น เสียงฮัม (วน)",
+    "search": "abandoned hospital ambience loop",
+    "style": "ตึกโรงพยาบาลร้างตอนกลางคืน: ลมผ่านหน้าต่างแตก ไฟนีออนฮัมเบาๆ ประตูไกลๆ กระทบลม ห้ามมีเสียงคนหรือเสียงเด่นที่ฟังออกว่าวน",
+    "how": "คลังเสียง"
+  },
+  "swing_heavy": {
+    "category": "อาวุธ",
+    "th": "ไม้เบสบอลเหวี่ยง ลมหนัก",
+    "search": "bat swing heavy whoosh",
+    "style": "ไม้เบสบอลผ่าลมหนัก วูบต่ำ ช้ากว่ามีด",
+    "how": "อัดเอง (foley)"
+  },
+  "shotgun_fire": {
+    "category": "อาวุธ",
+    "th": "ปืนลูกซองยิง แล้วขึ้นลำ",
+    "search": "shotgun shot pump",
+    "style": "ลูกซองยิงหนักแล้วขึ้นลำทันที ในไฟล์เดียว",
+    "how": "คลังเสียง"
+  },
+  "crossbow_fire": {
+    "category": "อาวุธ",
+    "th": "หน้าไม้ยิง เสียงสายดีดเงียบๆ",
+    "search": "crossbow shot string twang",
+    "style": "สายหน้าไม้ดีด ปึ้งเบาๆ เงียบกว่าปืนมาก",
+    "how": "คลังเสียง"
+  },
+  "stun": {
+    "category": "อาวุธ",
+    "th": "ศัตรูมึนจากไม้เบสบอล เสียงหึ่งในหัว",
+    "search": "stunned dizzy hit",
+    "style": "หึ่งในหัวแบบหูอื้อ บอกว่าศัตรูมึน",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "screamer_idle": {
+    "category": "ศัตรู: ตัวกรีดร้อง",
+    "th": "ครางแหลมสั่น",
+    "search": "high pitched creature whimper",
+    "style": "ครางแหลมสั่น แบบผู้หญิงสะอื้นปนหายใจหอบ",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "screamer_cry": {
+    "category": "ศัตรู: ตัวกรีดร้อง",
+    "th": "กรีดร้องเต็มเสียง เรียกศัตรูทั้งด่าน",
+    "search": "piercing scream creature",
+    "style": "กรีดร้องเต็มเสียงยาว ดังที่สุดในบทที่ 1 เรียกทั้งด่าน",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "step_light": {
+    "category": "ฝีเท้า",
+    "th": "เท้าเบาๆ เร็วๆ ของศัตรูตัวเล็ก (ตัวกรีดร้อง)",
+    "search": "light quick footsteps creature",
+    "style": "ฝีเท้าเปล่าเร็วและเบา ป๊อกแป๊กแบบเด็กวิ่ง ฟังแล้วขนลุก",
+    "how": "อัดเอง (foley)"
+  },
+  "crawler_idle": {
+    "category": "ศัตรู: ตัวคลาน",
+    "th": "คลิกเปียกๆ จากพื้น",
+    "search": "wet clicking creature floor",
+    "style": "คลิกลิ้นเปียกๆ ช้าๆ แบบสัตว์เลื้อยคลาน",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "crawler_hiss": {
+    "category": "ศัตรู: ตัวคลาน",
+    "th": "ขู่ฟ่อ",
+    "search": "creature hiss",
+    "style": "ขู่ฟ่อผ่านฟันยาว",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "claws": {
+    "category": "ศัตรู: ตัวคลาน",
+    "th": "เล็บขูดพื้น (เสียงเท้าของมัน)",
+    "search": "claws scratch floor",
+    "style": "เล็บขูดกระเบื้องเร็วๆ",
+    "how": "อัดเอง (foley)"
+  },
+  "crawler_lunge": {
+    "category": "ศัตรู: ตัวคลาน",
+    "th": "พุ่งใส่",
+    "search": "creature lunge attack",
+    "style": "พุ่งพร้อมเสียงคำรามสั้นกับลมพัด",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "pob_idle": {
+    "category": "ศัตรู: ปอบ",
+    "th": "หัวเราะคิกคักต่ำๆ",
+    "search": "evil giggle creepy",
+    "style": "หัวเราะคิกคักต่ำในลำคอ แบบยายแก่ขี้เล่นที่น่ากลัว",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 3 (ป้าแดง)"
+  },
+  "pob_cackle": {
+    "category": "ศัตรู: ปอบ",
+    "th": "หัวเราะเสียงดัง",
+    "search": "evil cackle witch",
+    "style": "หัวเราะเสียงดังโหยหิว ลากยาว",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 3 (ป้าแดง)"
+  },
+  "pob_growl": {
+    "category": "ศัตรู: ปอบ",
+    "th": "คำราม",
+    "search": "monster growl",
+    "style": "คำรามแหบปนน้ำลาย ไล่ล่า",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 3 (ป้าแดง)"
+  },
+  "pob_eat": {
+    "category": "ศัตรู: ปอบ",
+    "th": "เคี้ยวเนื้อ (กินศพ)",
+    "search": "eating chewing gore",
+    "style": "เคี้ยวเปียกๆ กัดกระดูก (ใช้ผักกาด ขึ้นฉ่าย หรือส้มบีบ อัดใกล้ไมค์)",
+    "how": "อัดเอง (foley)"
+  },
+  "step_heavy": {
+    "category": "ฝีเท้า",
+    "th": "เท้าหนักๆ ของปอบ",
+    "search": "heavy footsteps monster",
+    "style": "เท้าเปล่าหนัก ตุ้บพร้อมเสียงเนื้อแนบพื้น ปอบตัวใหญ่ เดินลากน้ำหนัก",
+    "how": "อัดเอง (foley)"
+  },
+  "pob_death": {
+    "category": "ศัตรู: ปอบ",
+    "th": "ปอบตาย",
+    "search": "monster death scream",
+    "style": "กรีดร้องแหบแล้วสำลักจนเงียบ",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 3 (ป้าแดง)"
+  },
+  "nurse_whisper": {
+    "category": "บอส: พยาบาลเงา",
+    "th": "กระซิบ (ตอนทิ้งรถเข็น)",
+    "search": "ghost whisper female",
+    "style": "กระซิบคำขาดๆ แบบพยาบาลปลอบคนไข้ เช่น ไม่เจ็บนะ นอนนิ่งๆ ฟังไม่ชัดทั้งหมด",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "nurse_moan": {
+    "category": "บอส: พยาบาลเงา",
+    "th": "ครางตอนมึน",
+    "search": "female ghost moan",
+    "style": "ครางเจ็บแบบมึนงง",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "nurse_scream": {
+    "category": "บอส: พยาบาลเงา",
+    "th": "กรีดร้องตอนตื่น",
+    "search": "female ghost scream",
+    "style": "กรีดร้องยาวแหลม เปิดการต่อสู้",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "nurse_windup": {
+    "category": "บอส: พยาบาลเงา",
+    "th": "รถเข็นสั่นถี่ขึ้น เตือนว่าจะพุ่ง",
+    "search": "trolley rattle shaking",
+    "style": "ล้อรถเข็นสั่นถี่ขึ้นเรื่อยๆ ราว 1.3 วินาที แล้วจบตรงจังหวะพุ่ง ห้ามสั้นหรือยาวกว่านี้",
+    "how": "อัดเอง (foley)"
+  },
+  "nurse_charge": {
+    "category": "บอส: พยาบาลเงา",
+    "th": "พุ่ง ล้อรถเข็นวิ่งเร็ว",
+    "search": "trolley rolling fast",
+    "style": "รถเข็นวิ่งเร็วเต็มที่ ล้อกระทบพื้นถี่",
+    "how": "อัดเอง (foley)"
+  },
+  "nurse_death": {
+    "category": "บอส: พยาบาลเงา",
+    "th": "ตาย",
+    "search": "ghost death wail",
+    "style": "กรีดร้องจางลงพร้อมล้อหมุนช้าลงจนหยุด",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "wall_crash": {
+    "category": "บอส",
+    "th": "บอสชนกำแพง โครม",
+    "search": "heavy crash impact wall",
+    "style": "ร่างใหญ่ชนกำแพงปูน โครมพร้อมเศษหล่น",
+    "how": "คลังเสียง"
+  },
+  "cart": {
+    "category": "บอส: พยาบาลเงา",
+    "th": "ล้อรถเข็นเอี๊ยดอ๊าด เสียงวน",
+    "search": "squeaky hospital trolley wheel loop",
+    "style": "ล้อรถเข็นโรงพยาบาลเอี๊ยดอ๊าดเป็นจังหวะช้าๆ วนไม่สะดุด",
+    "how": "อัดเอง (foley)"
+  },
+  "door_open": {
+    "category": "โลก",
+    "th": "ประตูเปิด เอี๊ยด",
+    "search": "door open creak",
+    "style": "ประตูไม้เก่าเอี๊ยด สั้น 1 วินาที สามแบบเสียงต่างกัน",
+    "how": "อัดเอง (foley)"
+  },
+  "door_locked": {
+    "category": "โลก",
+    "th": "ประตูล็อก บิดลูกบิดไม่ออก",
+    "search": "door locked handle rattle",
+    "style": "บิดลูกบิดสองครั้งแล้วติด",
+    "how": "อัดเอง (foley)"
+  },
+  "door_unlock": {
+    "category": "โลก",
+    "th": "ปลดล็อกด้วยคีย์การ์ด",
+    "search": "keycard beep unlock",
+    "style": "บี๊บเครื่องอ่านการ์ดแล้วกลอนไฟฟ้าปลด",
+    "how": "คลังเสียง"
+  },
+  "sonar_door": {
+    "category": "นำทาง",
+    "th": "เสียงสะท้อนจากประตู",
+    "search": "sonar wood knock",
+    "style": "สะท้อนจากประตู กลวงแบบเคาะไม้ ต่างจากกำแพง",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "objective_ping": {
+    "category": "ไอเทม",
+    "th": "ระฆังสองเสียงทุก 2 วินาที ของที่ภารกิจต้องการ",
+    "search": "two tone bell",
+    "style": "ระฆังสองเสียงลงต่ำ แบบระฆังวัดเล็ก ชัดในทุกบรรยากาศ",
+    "how": "คลังเสียง"
+  },
+  "find_chime": {
+    "category": "ไอเทม",
+    "th": "กระดิ่งไล่โน้ตขึ้น เทปหรือแบบแปลน",
+    "search": "ascending chime",
+    "style": "กระดิ่งไล่โน้ตขึ้นสามโน้ต ดีใจเล็กๆ",
+    "how": "คลังเสียง"
+  },
+  "bag_chime": {
+    "category": "ไอเทม",
+    "th": "เคาะทุ้มสองครั้งแล้วกระดิ่ง ถุงของที่ตกไว้",
+    "search": "knock knock chime",
+    "style": "เคาะไม้ทุ้มสองครั้งแล้วกระดิ่งหนึ่งครั้ง",
+    "how": "คลังเสียง"
+  },
+  "item_rare": {
+    "category": "ไอเทม",
+    "th": "กระดิ่งคู่ ของหายาก",
+    "search": "double chime sparkle",
+    "style": "กระดิ่งคู่สดใสกว่า item_chime",
+    "how": "คลังเสียง"
+  },
+  "item_legendary": {
+    "category": "ไอเทม",
+    "th": "กระดิ่งพิเศษ ของหายากมาก",
+    "search": "magic chime shimmer",
+    "style": "กระดิ่งหลายใบไล่ขึ้นยาว มีประกาย",
+    "how": "คลังเสียง"
+  },
+  "beacon": {
+    "category": "นำทาง",
+    "th": "ปิ๊งนุ่มๆ จากเป้าหมาย (บีคอน)",
+    "search": "soft ping chime",
+    "style": "ปิ๊งนุ่มเหมือนกระดิ่งแก้ว ไพเราะ ฟังได้ทั้งชั่วโมงไม่รำคาญ",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "survivor_call": {
+    "category": "ภารกิจ",
+    "th": "ผู้รอดชีวิตตะโกน เฮ้ (เสียงคน)",
+    "search": "man shout hey",
+    "style": "ลุงชมตะโกน เฮ้ หนู ทางนี้ จากที่ไกล เสียงแหบเหนื่อย",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "generator_start": {
+    "category": "ภารกิจ",
+    "th": "เครื่องปั่นไฟติด",
+    "search": "generator start pull cord",
+    "style": "ดึงเชือกเครื่องปั่นไฟสองครั้งแล้วติด",
+    "how": "คลังเสียง"
+  },
+  "generator_loop": {
+    "category": "ภารกิจ",
+    "th": "เครื่องปั่นไฟเดิน (วน)",
+    "search": "generator running loop",
+    "style": "เครื่องปั่นไฟเดินเรียบ วนได้ไม่มีจุดสะดุด",
+    "how": "คลังเสียง"
+  },
+  "generator_done": {
+    "category": "ภารกิจ",
+    "th": "เครื่องปั่นไฟเสร็จ",
+    "search": "generator power up done",
+    "style": "เครื่องเร่งขึ้นแล้วตัดเป็นเสียงคงที่ บอกว่าเสร็จ",
+    "how": "คลังเสียง"
+  },
+  "stage_complete": {
+    "category": "ภารกิจ",
+    "th": "ทำขั้นภารกิจสำเร็จ",
+    "search": "success sting short",
+    "style": "กระดิ่งสองโน้ตขึ้น สั้น",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "progress": {
+    "category": "ภารกิจ",
+    "th": "ความคืบหน้า (เก็บได้หนึ่งชิ้น)",
+    "search": "progress chime",
+    "style": "ติ๊กกระดิ่งสั้นๆ หนึ่งโน้ต",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "stim": {
+    "category": "ผู้เล่น",
+    "th": "ฉีดยากระตุ้น เสียงฉีดสั้นๆ แล้วหายใจแรง",
+    "search": "injection syringe inhale",
+    "style": "เข็มฉีดกดสั้นๆ แล้วสูดลมหายใจแรงหนึ่งครั้ง ตื่นตัว",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "battery_swap": {
+    "category": "ผู้เล่น",
+    "th": "เปลี่ยนแบตเตอรี่ คลิกพลาสติก",
+    "search": "battery swap click plastic",
+    "style": "คลิกพลาสติกฝาถ่าน ถอดแล้วใส่ สองจังหวะ",
+    "how": "อัดเอง (foley)"
+  },
+  "too_heavy": {
+    "category": "ผู้เล่น",
+    "th": "กระเป๋าหนักเกิน เสียงเตือนต่ำๆ",
+    "search": "low error buzz",
+    "style": "ทุ้มสั้นสองครั้ง เหมือนเตือน ไม่ตกใจ ไม่ต้องเป็นเสียงจริง",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "menu_move": {
+    "category": "UI",
+    "th": "เลื่อนในเมนู",
+    "search": "ui menu move click",
+    "style": "ติ๊กไม้เบาๆ สั้นมาก ผู้เล่นตาบอดเลื่อนเมนูเร็ว เสียงต้องไม่กลบเสียงอ่านหน้าจอ",
+    "how": "คลังเสียง"
+  },
+  "menu_select": {
+    "category": "UI",
+    "th": "เลือกในเมนู",
+    "search": "ui menu select",
+    "style": "คลิกยืนยันสองชั้น หนักกว่า menu_move เล็กน้อย",
+    "how": "คลังเสียง"
+  },
+  "menu_back": {
+    "category": "UI",
+    "th": "ย้อนกลับในเมนู",
+    "search": "ui menu back",
+    "style": "คลิกลงต่ำ กลับทิศจาก menu_select",
+    "how": "คลังเสียง"
+  },
+  "menu_edge": {
+    "category": "UI",
+    "th": "สุดรายการ",
+    "search": "ui bump edge",
+    "style": "ทุ้มทึบสั้น บอกว่าสุดรายการแล้ว",
+    "how": "คลังเสียง"
+  },
+  "hub_ambience": {
+    "category": "บรรยากาศ",
+    "th": "ศูนย์พักพิง: คนคุยไกลๆ ไฟฮัม (วน)",
+    "search": "shelter room tone people murmur loop",
+    "style": "ศูนย์พักพิงบนดาดฟ้า สถานีวิทยุเล็ก: คนคุยกันไกลๆ ฟังไม่ออกว่าพูดอะไร ลมเบาๆ บนดาดฟ้า เครื่องปั่นไฟเล็กไกลๆ วิทยุซ่าเบาๆ อบอุ่นและปลอดภัย",
+    "how": "คลังเสียง"
+  },
+  "lock_on": {
+    "category": "อาวุธ",
+    "th": "ติ๊กสองครั้ง มีศัตรูอยู่ในแนวยิง (ช่วยเล็ง) ต้องเบาและสั้น",
+    "search": "ui double tick soft",
+    "style": "ติ๊กสองครั้งเล็กและแหลม เบา ไม่รบกวน เล่นบ่อย",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "compass_tick": {
+    "category": "นำทาง",
+    "th": "ติ๊กทุก 15 องศาเมื่อหมุนด้วยเมาส์",
+    "search": "ui tick soft",
+    "style": "ติ๊กเล็กที่สุด",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "compass_north": {
+    "category": "นำทาง",
+    "th": "ติ๊กพิเศษเมื่อหันทิศเหนือ",
+    "search": "ui tick high",
+    "style": "ติ๊กสูงกว่า compass_tick ชัดเจน",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "mouse_grab": {
+    "category": "UI",
+    "th": "จับเมาส์",
+    "search": "ui click lock",
+    "style": "คลิกขึ้นเบาๆ",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "mouse_release": {
+    "category": "UI",
+    "th": "ปล่อยเมาส์",
+    "search": "ui click unlock",
+    "style": "คลิกลงเบาๆ คู่กับ mouse_grab",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "downed": {
+    "category": "ทีม",
+    "th": "เพื่อนล้มลง ตุ้บแล้วเสียงต่ำลากยาว",
+    "search": "body fall low drone",
+    "style": "เพื่อนล้มลง ตุ้บแล้วเสียงต่ำลากยาว",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "help_call": {
+    "category": "ทีม",
+    "th": "เพื่อนที่ล้มเรียกให้ชุบ สองโน้ตสลับ (ตัวเลียนเสียงก็ใช้)",
+    "search": "two tone call alarm soft",
+    "style": "สองโน้ตสลับขึ้นลงแบบเรียกหา ชัดจากระยะไกล",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "revive_start": {
+    "category": "ทีม",
+    "th": "เริ่มชุบเพื่อน",
+    "search": "revive start",
+    "style": "คอร์ดเบาๆ เริ่มขึ้น",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "revive_stop": {
+    "category": "ทีม",
+    "th": "หยุดชุบ",
+    "search": "revive cancel",
+    "style": "คอร์ดขาดลงกลางคัน",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "revive_done": {
+    "category": "ทีม",
+    "th": "ชุบสำเร็จ ไล่โน้ตขึ้นสี่โน้ต",
+    "search": "revive success arpeggio",
+    "style": "สี่โน้ตไล่ขึ้น อบอุ่น",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "pin_drop": {
+    "category": "ทีม",
+    "th": "ปักหมุด",
+    "search": "marker place",
+    "style": "ปักหมุดลงพื้น ติ๊กไม้",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "pin_chime": {
+    "category": "ทีม",
+    "th": "กระดิ่งสั่นๆ ของหมุด",
+    "search": "marker chime",
+    "style": "กระดิ่งสั่นเล็กๆ ที่หมุด",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "chat": {
+    "category": "ทีม",
+    "th": "ข้อความแชตเข้า",
+    "search": "message notification",
+    "style": "ป๊อปสั้น ข้อความเข้า",
+    "how": "คลังเสียง"
+  },
+  "radio_on": {
+    "category": "ทีม",
+    "th": "เปิดวิทยุ ซ่าสั้น",
+    "search": "radio squelch on",
+    "style": "กดวิทยุสื่อสาร ซ่าสั้นแบบวอ",
+    "how": "คลังเสียง"
+  },
+  "radio_off": {
+    "category": "ทีม",
+    "th": "ปิดวิทยุ",
+    "search": "radio squelch off",
+    "style": "ปล่อยวอ คลิกและซ่าขาด",
+    "how": "คลังเสียง"
+  },
+  "player_join": {
+    "category": "ทีม",
+    "th": "มีคนเข้าห้อง",
+    "search": "join notification",
+    "style": "สองโน้ตขึ้น",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "player_leave": {
+    "category": "ทีม",
+    "th": "มีคนออกจากห้อง",
+    "search": "leave notification",
+    "style": "สองโน้ตลง",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "ready": {
+    "category": "ทีม",
+    "th": "กดพร้อม",
+    "search": "ready confirm",
+    "style": "ติ๊กยืนยันสั้น",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "cloth": {
+    "category": "ฝีเท้า",
+    "th": "ผ้าเสียดสีเบาๆ ใช้แยกเสียงเท้าเพื่อนร่วมทีมจากเสียงเท้าตัวเอง",
+    "search": "clothes rustle movement jacket",
+    "style": "ผ้าแจ็กเก็ตเสียดสีสั้นๆ ไม่มีเสียงเท้าปน ใช้บอกว่าเพื่อนเดินอยู่ตรงนั้น",
+    "how": "อัดเอง (foley)"
+  },
+  "zone": {
+    "category": "เมืองเปิด",
+    "th": "เดินเข้าย่านใหม่ เคาะไม้สองครั้ง",
+    "search": "wood knock twice",
+    "style": "เคาะไม้สองครั้งแบบเกราะ",
+    "how": "คลังเสียง"
+  },
+  "zone_safe": {
+    "category": "เมืองเปิด",
+    "th": "เข้าศูนย์พักพิง คอร์ดอบอุ่น",
+    "search": "warm chord safe",
+    "style": "คอร์ดอบอุ่น ปลอดภัย",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "zone_arena": {
+    "category": "เมืองเปิด",
+    "th": "เข้าลานประลอง ฆ้อง",
+    "search": "gong",
+    "style": "ฆ้องตีหนึ่งครั้งแบบเวทีมวย",
+    "how": "คลังเสียง"
+  },
+  "respawn": {
+    "category": "เมืองเปิด",
+    "th": "ฟื้นที่ศูนย์พักพิง",
+    "search": "respawn whoosh",
+    "style": "หายใจเฮือกแบบเพิ่งฟื้น แล้วเสียงศูนย์พักพิง",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "arena_ko": {
+    "category": "เมืองเปิด",
+    "th": "ล้มในลานประลอง",
+    "search": "knockout bell",
+    "style": "ระฆังมวยสามครั้ง",
+    "how": "คลังเสียง"
+  },
+  "spot_chime": {
+    "category": "เมืองเปิด",
+    "th": "เคาะเบาๆ ทุก 3 วินาที คนที่ซื้อขายได้ในศูนย์พักพิง",
+    "search": "soft knock",
+    "style": "เคาะไม้เบาๆ หนึ่งครั้ง",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "contract_done": {
+    "category": "เมืองเปิด",
+    "th": "สัญญาประจำวันเสร็จ ไล่โน้ตห้าโน้ต",
+    "search": "reward fanfare short",
+    "style": "ห้าโน้ตไล่ขึ้น",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "rifle_fire": {
+    "category": "อาวุธ",
+    "th": "ไรเฟิลยิง ดังมาก ก้องในอุโมงค์ แล้วเสียงขึ้นลำ",
+    "search": "rifle shot bolt action",
+    "style": "ไรเฟิลยิงดังสนั่น หางยาวแบบอุโมงค์ แล้วเสียงขึ้นลำ",
+    "how": "คลังเสียง"
+  },
+  "smg_fire": {
+    "category": "อาวุธ",
+    "th": "ปืนกลยิงทีละนัด (เล่นซ้ำเร็วๆ ขณะกดค้าง) ต้องสั้นมาก",
+    "search": "submachine gun single shot short",
+    "style": "นัดเดียวสั้นที่สุด 0.1 ถึง 0.2 วินาที เกมเล่นซ้ำเองตอนกดค้าง ห้ามมีหางยาว",
+    "how": "คลังเสียง"
+  },
+  "stalker_breath": {
+    "category": "ศัตรู: ตัวเงียบ",
+    "th": "หายใจเปียกช้าๆ ใกล้ตัว (ได้ยินแค่ 3 เมตร)",
+    "search": "creepy wet breathing",
+    "style": "หายใจเปียกช้าๆ ใกล้หูมาก แทบไม่ได้ยิน อัดห่างไมค์ 10 ซม. เบาที่สุด",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "stalker_inhale": {
+    "category": "ศัตรู: ตัวเงียบ",
+    "th": "สูดลมก่อนตี",
+    "search": "sharp inhale creepy",
+    "style": "สูดลมยาวก่อนโจมตี ชัดกว่า breath",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "stalker_death": {
+    "category": "ศัตรู: ตัวเงียบ",
+    "th": "ตาย",
+    "search": "creature death gasp",
+    "style": "ลมออกยาวแล้วเงียบ",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "giant_groan": {
+    "category": "ศัตรู: ยักษ์",
+    "th": "ครางต่ำมาก",
+    "search": "giant monster groan low",
+    "style": "ครางทุ้มมาก (อัดแล้วลดระดับเสียงลง 4 ถึง 6 เซมิโทน)",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "giant_roar": {
+    "category": "ศัตรู: ยักษ์",
+    "th": "คำรามก่อนพุ่งชน",
+    "search": "giant roar",
+    "style": "คำรามดังก่อนพุ่งชน",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "giant_step": {
+    "category": "ศัตรู: ยักษ์",
+    "th": "เท้ากระแทกพื้น",
+    "search": "giant footstep stomp",
+    "style": "เท้าหนักมาก ตุ้บสั่นพื้น",
+    "how": "คลังเสียง"
+  },
+  "giant_death": {
+    "category": "ศัตรู: ยักษ์",
+    "th": "ตาย ล้มหนัก",
+    "search": "giant death fall",
+    "style": "ล้มหนัก พื้นสะเทือน",
+    "how": "คลังเสียง"
+  },
+  "rat_squeak": {
+    "category": "ศัตรู: หนู",
+    "th": "จี๊ดๆ",
+    "search": "rat squeak",
+    "style": "จี๊ดๆ หนูจริง สั้น",
+    "how": "คลังเสียง"
+  },
+  "rat_patter": {
+    "category": "ศัตรู: หนู",
+    "th": "เท้าเล็กๆ วิ่ง",
+    "search": "rats scurrying",
+    "style": "เท้าเล็กๆ วิ่งบนปูนหลายตัว",
+    "how": "คลังเสียง"
+  },
+  "rat_bite": {
+    "category": "ศัตรู: หนู",
+    "th": "กัด",
+    "search": "rat bite",
+    "style": "กัดฉับสั้น",
+    "how": "คลังเสียง"
+  },
+  "rat_death": {
+    "category": "ศัตรู: หนู",
+    "th": "ตาย",
+    "search": "rat squeal death",
+    "style": "จี๊ดสั้นแล้วเงียบ",
+    "how": "คลังเสียง"
+  },
+  "ghost_hum": {
+    "category": "ศัตรู: ผีตายโหง",
+    "th": "ฮัมเย็นๆ ขณะผีอยู่ (วน)",
+    "search": "ghost hum loop eerie",
+    "style": "ฮัมเย็นต่ำปนเสียงคนหลายคนพึมพำไกลๆ (คนงานที่ตายในอุโมงค์) วน",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น) และ นักพากย์ 6 (เสียงทางการ)"
+  },
+  "ghost_wail": {
+    "category": "ศัตรู: ผีตายโหง",
+    "th": "โหยหวนตอนโผล่ (เสียงคน)",
+    "search": "ghost wail female",
+    "style": "โหยหวนเรียกชื่อแบบฟังไม่ออก ก้องในตัว",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "ghost_vanish": {
+    "category": "ศัตรู: ผีตายโหง",
+    "th": "หายไป ลมหวีดดูด",
+    "search": "ghost vanish whoosh reverse",
+    "style": "ลมหวีดดูดกลับเข้าไป",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "ghost_windup": {
+    "category": "ศัตรู: ผีตายโหง",
+    "th": "ก่อนพุ่ง",
+    "search": "ghost scream rise",
+    "style": "เสียงสูดเย็นๆ ก่อนพุ่ง",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "ghost_death": {
+    "category": "ศัตรู: ผีตายโหง",
+    "th": "ตาย",
+    "search": "ghost death fade",
+    "style": "โหยหวนจางลงจนหาย",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "rail_rumble": {
+    "category": "บอส: ราชาอุโมงค์",
+    "th": "รางสั่น (วน) ดังและสูงขึ้นเมื่อจะพุ่ง",
+    "search": "train rail rumble loop",
+    "style": "รางสั่นต่ำๆ แบบรถไฟกำลังมาไกลๆ วนได้",
+    "how": "คลังเสียง"
+  },
+  "rail_rumble_near": {
+    "category": "บอส: ราชาอุโมงค์",
+    "th": "รางสั่นใต้เท้า",
+    "search": "rail vibration close",
+    "style": "รางสั่นแรงใต้เท้า เหล็กกระทบ",
+    "how": "คลังเสียง"
+  },
+  "king_roar": {
+    "category": "บอส: ราชาอุโมงค์",
+    "th": "คำราม",
+    "search": "monster roar huge",
+    "style": "คำรามปนเสียงเบรกเหล็กครูดราง ผสมเสียงคน",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "king_horn": {
+    "category": "บอส: ราชาอุโมงค์",
+    "th": "แตรรถไฟเพี้ยน",
+    "search": "train horn distorted",
+    "style": "แตรรถไฟเพี้ยนต่ำลง เหมือนเครื่องเสีย",
+    "how": "คลังเสียง"
+  },
+  "king_groan": {
+    "category": "บอส: ราชาอุโมงค์",
+    "th": "คราง",
+    "search": "monster groan metal",
+    "style": "ครางปนเหล็กลั่น",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "king_death": {
+    "category": "บอส: ราชาอุโมงค์",
+    "th": "ตาย",
+    "search": "monster death metal collapse",
+    "style": "แตรรถไฟจางลงพร้อมเหล็กทรุด",
+    "how": "คลังเสียง"
+  },
+  "stomp": {
+    "category": "บอส",
+    "th": "กระทืบพื้น",
+    "search": "ground stomp heavy",
+    "style": "กระทืบพื้นหนักมาก ทุ้มลึกจนสั่น",
+    "how": "คลังเสียง"
+  },
+  "device_place": {
+    "category": "อุปกรณ์",
+    "th": "วางอุปกรณ์ลงพื้น",
+    "search": "device place down plastic",
+    "style": "วางกล่องพลาสติกลงพื้น",
+    "how": "อัดเอง (foley)"
+  },
+  "lure_beep": {
+    "category": "อุปกรณ์",
+    "th": "ลำโพงล่อ บี๊บสองเสียง",
+    "search": "beep beep electronic",
+    "style": "ลำโพงเล็กบี๊บสองเสียงแบบนาฬิกาปลุก",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "bomb_tick": {
+    "category": "อุปกรณ์",
+    "th": "ระเบิดเสียงติ๊ก",
+    "search": "bomb timer tick",
+    "style": "ติ๊กนาฬิกากลไก",
+    "how": "อัดเอง (foley)"
+  },
+  "explosion": {
+    "category": "อุปกรณ์",
+    "th": "ระเบิด",
+    "search": "explosion indoor",
+    "style": "ระเบิดใกล้ ทุ้ม แรง มีเศษหล่นตาม",
+    "how": "คลังเสียง"
+  },
+  "subway_ambience": {
+    "category": "บรรยากาศ",
+    "th": "อุโมงค์รถไฟใต้ดิน น้ำหยด ลม (วน)",
+    "search": "subway tunnel ambience drip loop",
+    "style": "อุโมงค์รถไฟใต้ดิน: น้ำหยดในที่ก้อง ลมดูดผ่านอุโมงค์ ไฟกะพริบฮัม ราวเหล็กเย็น",
+    "how": "คลังเสียง"
+  },
+  "prai_bubbles": {
+    "category": "ศัตรู: พราย",
+    "th": "ฟองอากาศผุดในน้ำ",
+    "search": "underwater bubbles",
+    "style": "ฟองอากาศผุดขึ้นจากน้ำลึก ทีละฟอง",
+    "how": "อัดเอง (foley)"
+  },
+  "prai_hiss": {
+    "category": "ศัตรู: พราย",
+    "th": "ขู่เปียกๆ",
+    "search": "wet hiss creature",
+    "style": "ขู่เปียกๆ ปากชิดน้ำ (อัดแล้วซ้อนเสียงน้ำ)",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "prai_surface": {
+    "category": "ศัตรู: พราย",
+    "th": "โผล่จากน้ำ น้ำแตกแล้วคราง",
+    "search": "splash emerge water monster",
+    "style": "น้ำแตกพร้อมร่างโผล่ แล้วครางสำลักน้ำ",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "prai_dive": {
+    "category": "ศัตรู: พราย",
+    "th": "ดำลงน้ำ",
+    "search": "dive into water gulp",
+    "style": "ดำลงน้ำ จ๋อมหนัก",
+    "how": "อัดเอง (foley)"
+  },
+  "prai_death": {
+    "category": "ศัตรู: พราย",
+    "th": "ตาย จมน้ำ",
+    "search": "drowning gurgle death",
+    "style": "สำลักแล้วจมหาย ฟองสุดท้าย",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "krasue_hum": {
+    "category": "ศัตรู: กระสือ",
+    "th": "ฮัมแหลมสั่นเหนือหัว (วน)",
+    "search": "eerie high hum loop",
+    "style": "ฮัมแหลมสั่นเหมือนแมลงปนเสียงผู้หญิงฮัมเพลง ลอยเหนือหัว วน",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "krasue_cackle": {
+    "category": "ศัตรู: กระสือ",
+    "th": "หัวเราะคิกคักแหลม (เสียงผู้หญิง)",
+    "search": "female ghost giggle",
+    "style": "หัวเราะคิกคักแหลมของผู้หญิง ลอยๆ",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "krasue_shriek": {
+    "category": "ศัตรู: กระสือ",
+    "th": "กรีดร้องแหลม",
+    "search": "female shriek ghost",
+    "style": "กรีดร้องแหลมพุ่ง",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "krasue_death": {
+    "category": "ศัตรู: กระสือ",
+    "th": "ตาย ร่วงลงพื้น",
+    "search": "ghost death fall",
+    "style": "กรีดร้องแล้วร่วงตุ้บลงพื้น",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "mimic_reveal": {
+    "category": "ศัตรู: ตัวเลียนเสียง",
+    "th": "เสียงคนแปรเป็นเสียงสัตว์ประหลาด",
+    "search": "voice morph monster",
+    "style": "เริ่มจากเสียงผู้หญิงพูดว่า ช่วยด้วย แล้วเสียงยืดต่ำแปรเป็นคำรามภายใน 1.4 วินาที",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 3 (ป้าแดง)"
+  },
+  "khlong_bubbles": {
+    "category": "บอส: นางคลอง",
+    "th": "ฟองอากาศใหญ่เคลื่อนใต้น้ำ (วน)",
+    "search": "large bubbles underwater loop",
+    "style": "ฟองใหญ่เคลื่อนใต้น้ำ วน ช้าๆ ใหญ่กว่า prai_bubbles",
+    "how": "อัดเอง (foley)"
+  },
+  "khlong_scream": {
+    "category": "บอส: นางคลอง",
+    "th": "กรีดร้องพร้อมน้ำไหลจากตัว (เสียงผู้หญิง)",
+    "search": "female ghost scream water",
+    "style": "หญิงกรีดร้องพร้อมน้ำไหลจากตัว เศร้าและโกรธ",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "khlong_grab": {
+    "category": "บอส: นางคลอง",
+    "th": "คว้าตัว น้ำแตก",
+    "search": "big splash grab",
+    "style": "มือคว้าแขนพร้อมน้ำแตก",
+    "how": "อัดเอง (foley)"
+  },
+  "khlong_moan": {
+    "category": "บอส: นางคลอง",
+    "th": "คราง",
+    "search": "female moan ghost",
+    "style": "ครางเศร้าลากยาวแบบคนจมน้ำ",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "khlong_death": {
+    "category": "บอส: นางคลอง",
+    "th": "ตาย จมหายไป",
+    "search": "ghost scream fade bubbles",
+    "style": "กรีดร้องจมลงใต้น้ำจนเงียบสนิท",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 5 (หมอนิด)"
+  },
+  "flame_fire": {
+    "category": "อาวุธ",
+    "th": "เครื่องพ่นไฟพ่น สั้น 0.2 วินาที เล่นซ้ำขณะกดค้าง",
+    "search": "flamethrower burst whoosh",
+    "style": "พ่นไฟฟู่สั้น 0.2 วินาที ต่อกันได้ไม่มีรอย",
+    "how": "คลังเสียง"
+  },
+  "fire_crackle": {
+    "category": "อุปกรณ์",
+    "th": "กองไฟปะทุ",
+    "search": "fire crackle",
+    "style": "กองไฟปะทุเปรี๊ยะ",
+    "how": "คลังเสียง"
+  },
+  "saisin_chime": {
+    "category": "อุปกรณ์",
+    "th": "ระฆังเล็ก วงสายสิญจน์",
+    "search": "small temple bell",
+    "style": "ระฆังเล็กทองเหลืองแบบกระดิ่งวัด กังวานยาว เป็นเสียงศักดิ์สิทธิ์",
+    "how": "คลังเสียง"
+  },
+  "holy_splash": {
+    "category": "อุปกรณ์",
+    "th": "สาดน้ำมนต์ น้ำกระเซ็นแล้วซ่า",
+    "search": "water splash sizzle",
+    "style": "สาดน้ำจากขันลงพื้นแล้วเสียงซ่าเหมือนไหม้",
+    "how": "อัดเอง (foley)"
+  },
+  "canal_ambience": {
+    "category": "บรรยากาศ",
+    "th": "คลอง น้ำกระทบเสาไม้ กบ ลมผ่านกก (วน)",
+    "search": "canal water lapping frogs loop",
+    "style": "คลองตอนกลางคืน: น้ำกระทบเสาไม้ เรือเปล่าโยก กบ จิ้งหรีด ลมผ่านต้นจาก ฟังแล้วเป็นไทย",
+    "how": "คลังเสียง"
+  },
+  "riveter_mutter": {
+    "category": "ศัตรู: ช่างหมุดย้ำ",
+    "th": "บ่นพึมพำ (เสียงผู้ชาย)",
+    "search": "man mumble creepy",
+    "style": "บ่นพึมพำแบบคนงานกะดึก ฟังไม่ออก เหมือนท่องขั้นตอนทำงาน",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "riveter_alert": {
+    "category": "ศัตรู: ช่างหมุดย้ำ",
+    "th": "ตะโกนเห็นผู้เล่น",
+    "search": "man shout angry",
+    "style": "ตะโกนสั้นแบบหัวหน้าคนงาน เฮ้ย",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "riveter_aim": {
+    "category": "ศัตรู: ช่างหมุดย้ำ",
+    "th": "เล็ง แกร๊กแกร๊กแล้วหวีดขึ้น (คำเตือนสำคัญ ต้องชัด)",
+    "search": "pneumatic tool charge click",
+    "style": "แกร๊กแกร๊กแล้วลมอัดหวีดขึ้น 0.8 วินาทีพอดี เป็นคำเตือนสำคัญที่สุดในบทที่ 4",
+    "how": "คลังเสียง"
+  },
+  "riveter_death": {
+    "category": "ศัตรู: ช่างหมุดย้ำ",
+    "th": "ตาย ปืนตกพื้น",
+    "search": "death metal drop",
+    "style": "ล้มลงพร้อมปืนยิงหมุดตกกระทบพื้นเหล็ก",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "rivet_fire": {
+    "category": "ศัตรู: ช่างหมุดย้ำ",
+    "th": "ยิงหมุด ลมอัด",
+    "search": "nail gun shot pneumatic",
+    "style": "ปืนลมยิงหมุด ปึ้ง ลมอัด",
+    "how": "คลังเสียง"
+  },
+  "rivet_whiz": {
+    "category": "ศัตรู: ช่างหมุดย้ำ",
+    "th": "หมุดหวีดผ่าน สั้นมาก 0.1 วินาที เล่นซ้ำตามเส้นทาง",
+    "search": "bullet whiz short",
+    "style": "หมุดหวีดผ่าน 0.1 วินาที เกมเล่นซ้ำตามเส้นทาง",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "rivet_wall": {
+    "category": "ศัตรู: ช่างหมุดย้ำ",
+    "th": "หมุดกระทบเหล็ก",
+    "search": "metal impact ping",
+    "style": "หมุดกระทบเหล็ก แก๊งค้าง",
+    "how": "คลังเสียง"
+  },
+  "rivet_hit": {
+    "category": "ศัตรู: ช่างหมุดย้ำ",
+    "th": "หมุดโดนผู้เล่น",
+    "search": "impact flesh thud",
+    "style": "หมุดฝังเนื้อ ทึบ",
+    "how": "คลังเสียง"
+  },
+  "kahang_wings": {
+    "category": "ศัตรู: กระหัง",
+    "th": "กระด้งตีลม (วน)",
+    "search": "wings flapping large loop",
+    "style": "กระด้งไม้ไผ่ตีลมเป็นจังหวะช้าๆ วน (อัดได้จากกระด้งจริงหรือพัดไม้ไผ่)",
+    "how": "อัดเอง (foley)"
+  },
+  "kahang_grunt": {
+    "category": "ศัตรู: กระหัง",
+    "th": "ครางต่ำ",
+    "search": "creature grunt low",
+    "style": "ครางต่ำแบบชายแก่",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "kahang_cry": {
+    "category": "ศัตรู: กระหัง",
+    "th": "ร้อง",
+    "search": "creature cry",
+    "style": "ร้องแหบดัง",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "kahang_dive": {
+    "category": "ศัตรู: กระหัง",
+    "th": "หวีดแหลมแล้วต่ำลง (คำเตือนว่ากำลังดิ่ง)",
+    "search": "falling whistle dive",
+    "style": "หวีดแหลมแล้วต่ำลง 1.0 วินาทีพอดี บอกว่ากำลังดิ่งลงมาที่ผู้เล่น",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "kahang_land": {
+    "category": "ศัตรู: กระหัง",
+    "th": "ลงพื้น ตุ้บ",
+    "search": "heavy landing thud",
+    "style": "ลงพื้นตุ้บพร้อมกระด้งกระทบ",
+    "how": "อัดเอง (foley)"
+  },
+  "kahang_rise": {
+    "category": "ศัตรู: กระหัง",
+    "th": "บินขึ้น",
+    "search": "wings takeoff",
+    "style": "กระด้งตีแรงสองครั้ง บินขึ้น",
+    "how": "อัดเอง (foley)"
+  },
+  "kahang_death": {
+    "category": "ศัตรู: กระหัง",
+    "th": "ตาย",
+    "search": "creature death",
+    "style": "ร้องแล้วตกพร้อมไม้ไผ่หัก",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "pusom_hum": {
+    "category": "บอส: ปู่โสม",
+    "th": "ไฟฟ้าฮัม (วน)",
+    "search": "electrical hum transformer loop",
+    "style": "ไฟฟ้าแรงสูงฮัมปนเสียงคนแก่ฮัมในลำคอ วน",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 2 (ครูวิทย์)"
+  },
+  "pusom_intro": {
+    "category": "บอส: ปู่โสม",
+    "th": "ปู่โสมลุกขึ้น เสียงทุ้มต่ำกับไฟฟ้า (เสียงชายแก่)",
+    "search": "deep old man groan electric",
+    "style": "ชายชราพูดเสียงต่ำว่า ใครกล้า (ลดระดับเสียง) ปนไฟฟ้าแตก",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 2 (ครูวิทย์)"
+  },
+  "pusom_groan": {
+    "category": "บอส: ปู่โสม",
+    "th": "คราง",
+    "search": "deep groan old",
+    "style": "ครางชราทุ้มแบบเหนื่อย",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 2 (ครูวิทย์)"
+  },
+  "pusom_death": {
+    "category": "บอส: ปู่โสม",
+    "th": "ตาย",
+    "search": "deep death electric fade",
+    "style": "ถอนหายใจยาวแบบโล่งใจ ไฟฟ้าดับตาม เศร้ามากกว่าน่ากลัว",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 2 (ครูวิทย์)"
+  },
+  "pusom_step": {
+    "category": "บอส: ปู่โสม",
+    "th": "เท้าหนัก",
+    "search": "heavy footstep",
+    "style": "เท้าหนักบนดินลูกรังปนกรวด",
+    "how": "อัดเอง (foley)"
+  },
+  "pusom_slam": {
+    "category": "บอส: ปู่โสม",
+    "th": "ทุบพื้น",
+    "search": "ground slam",
+    "style": "ทุบพื้นหนักพร้อมไฟฟ้าแตก",
+    "how": "คลังเสียง"
+  },
+  "arc_charge": {
+    "category": "บอส: ปู่โสม",
+    "th": "ไฟฟ้าประจุดังขึ้น 1.4 วินาที (คำเตือน)",
+    "search": "electric charge build up",
+    "style": "ไฟฟ้าประจุไล่ดังขึ้น 1.4 วินาทีพอดี คำเตือนให้หนี",
+    "how": "คลังเสียง"
+  },
+  "arc_strike": {
+    "category": "บอส: ปู่โสม",
+    "th": "สายฟ้าฟาด",
+    "search": "lightning strike electric",
+    "style": "สายฟ้าฟาดลงพื้น",
+    "how": "คลังเสียง"
+  },
+  "power_down": {
+    "category": "โลก",
+    "th": "เครื่องดับลง",
+    "search": "power down machine",
+    "style": "ไฟฟ้าดับ เสียงฮัมลดระดับต่ำลงจนเงียบ",
+    "how": "คลังเสียง"
+  },
+  "pylon_hum": {
+    "category": "โลก",
+    "th": "เสาไฟฮัมหนึ่งจังหวะ",
+    "search": "electric buzz",
+    "style": "เสาไฟแรงสูงฮัมหนึ่งจังหวะ 50 เฮิรตซ์ ปนซ่า",
+    "how": "คลังเสียง"
+  },
+  "pylon_cut": {
+    "category": "โลก",
+    "th": "ประกายไฟตอนตัดสาย",
+    "search": "sparks cutting wire",
+    "style": "ประกายไฟแตกสั้นตอนตัดสาย",
+    "how": "คลังเสียง"
+  },
+  "pylon_off": {
+    "category": "โลก",
+    "th": "เสาไฟดับ",
+    "search": "power off clunk",
+    "style": "ฮัมลดระดับแล้วดับ พร้อมเสียงคลายของรีเลย์",
+    "how": "คลังเสียง"
+  },
+  "pylon_on": {
+    "category": "โลก",
+    "th": "เสาไฟติดกลับ",
+    "search": "power up hum",
+    "style": "ฮัมกลับมาไล่ระดับขึ้น เตือนว่าเสาติดใหม่",
+    "how": "คลังเสียง"
+  },
+  "arc_fire": {
+    "category": "อาวุธ",
+    "th": "ปืนช็อตไฟฟ้ายิง ซ่าเปรี๊ยะ",
+    "search": "taser electric zap shot",
+    "style": "ไฟฟ้าแรงสูงซ่าเปรี๊ยะ สั้นและคม",
+    "how": "คลังเสียง"
+  },
+  "arc_zap": {
+    "category": "อาวุธ",
+    "th": "สายฟ้ากระโดดไปตัวถัดไป",
+    "search": "electric zap",
+    "style": "ประกายเล็กกระโดดจากตัวหนึ่งไปอีกตัว เล็กกว่า arc_fire",
+    "how": "คลังเสียง"
+  },
+  "mine_armed": {
+    "category": "อุปกรณ์",
+    "th": "ทุ่นระเบิดพร้อม ติ๊ดสามโน้ต",
+    "search": "beep arm three tone",
+    "style": "ติ๊ดสามโน้ตไล่ขึ้น พร้อม",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "mine_beep": {
+    "category": "อุปกรณ์",
+    "th": "ทุ่นระเบิดรอ ติ๊ดเบาๆ",
+    "search": "soft beep",
+    "style": "ติ๊ดเบาๆ ทุกช่วง",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "mine_shock": {
+    "category": "อุปกรณ์",
+    "th": "ทุ่นระเบิดไฟฟ้าทำงาน",
+    "search": "electric explosion zap",
+    "style": "ไฟฟ้าแรงสูงปล่อยเต็มที่ 1 วินาที",
+    "how": "คลังเสียง"
+  },
+  "steam_warn": {
+    "category": "โลก",
+    "th": "ไอน้ำฟู่ดังขึ้น 1.5 วินาที (คำเตือน)",
+    "search": "steam pressure hiss rising",
+    "style": "ไอน้ำฟู่ไล่ดังขึ้น 1.5 วินาทีพอดี เป็นคำเตือนให้ถอย",
+    "how": "คลังเสียง"
+  },
+  "steam_blast": {
+    "category": "โลก",
+    "th": "ไอน้ำพ่น 1.5 วินาที",
+    "search": "steam blast",
+    "style": "ไอน้ำพ่นแรงเต็มที่ 1.5 วินาที",
+    "how": "คลังเสียง"
+  },
+  "factory_ambience": {
+    "category": "บรรยากาศ",
+    "th": "โรงงาน เครื่องจักรไกลๆ เหล็กกระทบ (วน)",
+    "search": "factory machinery ambience loop",
+    "style": "นิคมโรงงานที่คนหายไปหมดแต่เครื่องยังเดิน: เครื่องจักรไกลๆ เหล็กกระทบเป็นระยะ หม้อแปลงฮัม",
+    "how": "คลังเสียง"
+  },
+  "listener_click": {
+    "category": "ศัตรู: ผู้ฟัง",
+    "th": "ดีดลิ้นเป็นชุด (เสียงคน)",
+    "search": "tongue click",
+    "style": "ดีดลิ้นเป็นชุดสามถึงห้าครั้งแบบค้างคาว (echolocation)",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "listener_shriek": {
+    "category": "ศัตรู: ผู้ฟัง",
+    "th": "กรีดร้องเมื่อได้ยินผู้เล่น",
+    "search": "human shriek",
+    "style": "กรีดร้องแหลมเมื่อได้ยินผู้เล่น",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "listener_death": {
+    "category": "ศัตรู: ผู้ฟัง",
+    "th": "ตาย มีเสียงซ่าของหูฟังขาด",
+    "search": "death gasp static",
+    "style": "ล้มลง พร้อมหูฟังที่ใส่อยู่ซ่าขาด",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 4 (ช่างต้น)"
+  },
+  "pret_whistle": {
+    "category": "ศัตรู: เปรต",
+    "th": "หวีดแหลมเล็กจากที่สูง (เปรตปากเท่ารูเข็ม)",
+    "search": "thin high whistle eerie",
+    "style": "หวีดเล็กแหลมผ่านรูเข็ม (หวีดลมผ่านฟัน) มาจากที่สูง",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "pret_wail": {
+    "category": "ศัตรู: เปรต",
+    "th": "ร้องโหยหวนต่ำปนหวีด",
+    "search": "low wail ghost",
+    "style": "ร้องโหยหวนต่ำปนหวีด หิวโหย",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "pret_step": {
+    "category": "ศัตรู: เปรต",
+    "th": "เท้าหนักช้าๆ",
+    "search": "giant slow footstep",
+    "style": "เท้าหนักช้ามาก ห่างกันนาน",
+    "how": "อัดเอง (foley)"
+  },
+  "pret_reach": {
+    "category": "ศัตรู: เปรต",
+    "th": "แขนยาวฟาดลงมา ลมวูบจากสูงลงต่ำ",
+    "search": "big swing whoosh downward",
+    "style": "ลมวูบจากสูงลงต่ำ แขนยาวฟาด",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "pret_death": {
+    "category": "ศัตรู: เปรต",
+    "th": "ตาย ล้มไกล",
+    "search": "giant death fall",
+    "style": "ล้มไกลหนัก กระดูกกระทบ",
+    "how": "คลังเสียง"
+  },
+  "announcer_drone": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "คลื่นพาหะฮัม (วน)",
+    "search": "radio carrier drone loop",
+    "style": "คลื่นพาหะวิทยุฮัมต่ำ วน",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "announcer_voice": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "ประโยคประกาศผ่านลำโพง (นักพากย์อ่านแล้วกรองเป็นเสียงลำโพง) ต้องชัดกว่า echo",
+    "search": "pa announcement voice",
+    "style": "นักพากย์ 6 พูดว่า ประชาชนทุกท่าน โปรดฟัง (1.5 วินาที) กรองเป็นเสียงลำโพง ชัดและเต็ม",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "announcer_echo": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "ประโยคเดียวกัน บางกว่า ห่างกว่า (สำเนาของ announcer_voice ที่กรองบางลง)",
+    "search": "pa voice thin echo",
+    "style": "ประโยคเดียวกับ announcer_voice กรองบางกว่า ไกลกว่า และมีเสียงซ้อนช้ากว่าเล็กน้อย",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "announcer_intro": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "ลำโพงเปิดพร้อมกัน ระฆังสถานี แล้วเสียงประกาศ",
+    "search": "station chime pa announcement",
+    "style": "ระฆังสถานีสามโน้ต แล้ว ที่นี่สถานีกลาง การออกอากาศเริ่มแล้ว",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "announcer_glitch": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "เสียงประกาศกระตุก ขาดๆ",
+    "search": "voice glitch stutter",
+    "style": "เสียงประกาศกระตุกขาดเป็นท่อน",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "announcer_broadcast": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "ประกาศดังพร่า (ตอนผู้เล่นช้า)",
+    "search": "loud distorted pa",
+    "style": "ประกาศดังพร่า ทุกคนจงฟัง",
+    "how": "นักพากย์อัด (เสียงคน)",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "announcer_death": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "เทปช้าลงจนหยุด แล้วซ่า",
+    "search": "tape slow down stop static",
+    "style": "เทปช้าลงจนเสียงต่ำและหยุด แล้วซ่า",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "sonic_charge": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "เสียงทุ้มดังขึ้นและสูงขึ้น 1.5 วินาที (คำเตือน)",
+    "search": "low tone rising charge",
+    "style": "ทุ้มไล่ดังและสูงขึ้น 1.5 วินาทีพอดี คำเตือนให้ออกจากแนวหน้า",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "sonic_blast": {
+    "category": "บอส: ผู้ประกาศ",
+    "th": "คลื่นเสียงระเบิด",
+    "search": "sonic blast boom",
+    "style": "คลื่นเสียงระเบิดออก ทุ้มกว้าง",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "sonic_fire": {
+    "category": "อาวุธ",
+    "th": "ปืนคลื่นเสียงยิง ทุ้มหนักๆ วูบ",
+    "search": "sonic boom low thump",
+    "style": "วูบทุ้มหนักแบบลำโพงใหญ่ดันลม ไม่ใช่เสียงระเบิด",
+    "how": "ออกแบบ/สังเคราะห์ (เก็บเสียงเดิมได้)"
+  },
+  "static_burst": {
+    "category": "โลก",
+    "th": "ซ่าสั้น",
+    "search": "radio static burst",
+    "style": "วิทยุซ่าสั้นๆ แตกพร่า",
+    "how": "คลังเสียง"
+  },
+  "broadcast_blare": {
+    "category": "โลก",
+    "th": "ลำโพงเสาประกาศ 3 วินาที ระฆังแล้วเสียงพร่า",
+    "search": "pa speaker announcement distorted",
+    "style": "ระฆังสถานีวิทยุสามโน้ต แล้วเสียงประกาศพร่าจากลำโพงเสา 3 วินาที น่ากลัวแบบเป็นทางการ",
+    "how": "นักพากย์อัด + ซ้อนเสียงจากคลัง",
+    "performer": "นักพากย์ 6 (เสียงทางการ)"
+  },
+  "speaker_crackle": {
+    "category": "โลก",
+    "th": "ลำโพงเปิดอยู่ ซ่าเบาๆ",
+    "search": "speaker crackle hum",
+    "style": "ลำโพงเปิดค้าง ซ่าเบาๆ มีหึ่งไฟ ช่วยให้ผู้เล่นหาลำโพงเจอ",
+    "how": "คลังเสียง"
+  },
+  "speaker_off": {
+    "category": "โลก",
+    "th": "ดึงสายลำโพง หอนแล้วป๊อก",
+    "search": "feedback squeal pop",
+    "style": "ไมค์หอนสั้นๆ แล้วป๊อกเงียบ",
+    "how": "คลังเสียง"
+  },
+  "tower_ambience": {
+    "category": "บรรยากาศ",
+    "th": "ลมรอบตึกสูง สายเคเบิลกระทบ (วน)",
+    "search": "wind high rise building loop",
+    "style": "ยอดตึกสูง: ลมแรงรอบตัว สายสลิงกระทบเสา วิทยุคลื่นว่างซ่าไกลๆ เปิดกว้างและโดดเดี่ยว",
+    "how": "คลังเสียง"
+  },
+  "morning_ambience": {
+    "category": "บรรยากาศ",
+    "th": "เช้าวันใหม่ นกร้อง ระฆังวัดไกลๆ (วน) ใช้ในฉากจบ",
+    "search": "morning birds thai temple bell loop",
+    "style": "เช้าแรกหลังทุกอย่างจบ: นกร้อง ไก่ขัน มอเตอร์ไซค์คันแรกไกลๆ ระฆังวัด สดใสแต่เงียบสงบ",
+    "how": "คลังเสียง"
+  }
 }

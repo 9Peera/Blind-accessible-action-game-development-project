@@ -11,7 +11,10 @@ using SilentCity.Game;
 //   check                          check every file in sounds\ and sounds\voice\ (names, format, level, loops, credits)
 //   import <file or folder> [options]
 //        --voice th|en             the files are voice lines (named by text key, e.g. m1.briefing.wav)
-//        --style tape|pa|clean     voice: make it sound like a cassette tape or a PA speaker (default: clean)
+//        --style auto|tape|pa|clean  voice: make it sound like a cassette tape or a PA speaker. auto (the default):
+//                                  tapes get the tape sound (tape 5 the PA sound), everything else stays clean.
+//                                  A narrator's ending for a tape (tape_4.tail.wav next to tape_4.text.wav) is
+//                                  joined onto the end of the tape, clean.
 //        --source "..." --author "..." --license "..." --url "..."   recorded in sounds\CREDITS.csv
 //        --dry                     only show what would happen
 // Recordings can be 8, 16, 24 or 32-bit PCM or float WAV, any sample rate, mono or stereo.
@@ -44,7 +47,7 @@ int Help()
     Console.WriteLine("Silent City audio tool");
     Console.WriteLine("  export   write the sound cue sheet and the voice scripts (production\\*.csv)");
     Console.WriteLine("  check    check the files in sounds\\ and sounds\\voice\\");
-    Console.WriteLine("  import <file or folder> [--voice th|en] [--style tape|pa|clean] [--source ..] [--author ..] [--license ..] [--url ..] [--dry]");
+    Console.WriteLine("  import <file or folder> [--voice th|en] [--style auto|tape|pa|clean] [--source ..] [--author ..] [--license ..] [--url ..] [--dry]");
     return 0;
 }
 
@@ -57,7 +60,11 @@ int Export()
 
     var rows = new List<string[]>
     {
-        new[] { "ชื่อเสียง (ชื่อไฟล์)", "หมวด", "คำอธิบาย", "วน (loop)", "จำนวนแบบ", "ใช้ที่", "คำค้นภาษาอังกฤษ", "ไฟล์ที่ต้องส่ง", "สถานะ" },
+        new[] { "ชื่อเสียง (ชื่อไฟล์)", "หมวด", "คำอธิบาย", "แนวเสียงและบรรยากาศ", "วิธีได้เสียง", "ใครอัด", "วน (loop)", "จำนวนแบบ", "ความยาวเสียงเดิม (วินาที)", "ใช้ที่", "คำค้นภาษาอังกฤษ", "ไฟล์ที่ต้องส่ง", "สถานะ" },
+    };
+    var vocals = new List<string[]>
+    {
+        new[] { "ชื่อไฟล์", "เสียงอะไร", "แนวเสียง", "ใครอัด", "จำนวนแบบ", "ความยาวเดิม (วินาที)" },
     };
     foreach (var (name, gens) in SoundSynth.All)
     {
@@ -65,15 +72,22 @@ int Export()
         var loop = SoundSynth.Loops.Contains(name);
         var files = gens.Length == 1 ? $"{name}.wav" : string.Join(" ", Enumerable.Range(1, gens.Length).Select(i => $"{name}_{i}.wav"));
         var have = SoundFiles(name).Count;
+        var seconds = PlaceholderSeconds(gens);
         rows.Add(new[]
         {
-            name, cue?.Category ?? "", cue?.Th ?? "", loop ? "วน" : "", gens.Length.ToString(),
+            name, cue?.Category ?? "", cue?.Th ?? "", cue?.Style ?? "", cue?.How ?? "", cue?.Performer ?? "",
+            loop ? "วน" : "", gens.Length.ToString(), seconds,
             string.Join(", ", usedBy.GetValueOrDefault(name) ?? new List<string>()), cue?.Search ?? "", files,
             have > 0 ? $"มีแล้ว {have} ไฟล์" : "ยังเป็นเสียงสังเคราะห์",
         });
+        if (!string.IsNullOrEmpty(cue?.Performer))
+            vocals.Add(new[] { files, cue.Th, cue.Style ?? "", cue.Performer, gens.Length.ToString(), seconds });
     }
     WriteCsv(Path.Combine(prodDir, "sound_cues.csv"), rows);
     Console.WriteLine($"sound_cues.csv: {rows.Count - 1} sounds");
+    // Grouped by actor, so each actor's creature noises can be done at the end of their own session.
+    WriteCsv(Path.Combine(prodDir, "sessions", "creature_vocals.csv"), vocals.Take(1).Concat(vocals.Skip(1).OrderBy(r => r[3], StringComparer.Ordinal)).ToList());
+    Console.WriteLine($"sessions/creature_vocals.csv: {vocals.Count - 1} sounds performed by the voice actors");
 
     foreach (var (code, l) in langs)
     {
@@ -87,7 +101,8 @@ int Export()
         var n = 0;
         foreach (var v in script)
         {
-            var file = Path.Combine("sounds", "voice", code, v.Key + ".wav");
+            // A tape's narrator ending is not a file of its own in the game: import joins it onto the tape.
+            var file = Path.Combine("sounds", "voice", code, (v.Key.EndsWith(".tail") ? v.Key[..^5] + ".text" : v.Key) + ".wav");
             vr.Add(new[]
             {
                 (++n).ToString(), v.Key, v.Character, v.Text, v.Direction, v.Context,
@@ -96,12 +111,63 @@ int Export()
             });
         }
         WriteCsv(Path.Combine(prodDir, $"voice_script_{code}.csv"), vr);
+        WriteActorSheets(code, script);
         var minutes = script.Sum(v => EstimateSeconds(v.Text, code)) / 60;
         Console.WriteLine($"voice_script_{code}.csv: {script.Count} lines, about {minutes:0} minutes of speech");
         foreach (var g in script.GroupBy(v => v.Character.Split(':')[0]))
             Console.WriteLine($"    {g.Key}: {g.Count()} lines, about {g.Sum(v => EstimateSeconds(v.Text, code)) / 60:0.0} min");
     }
     return 0;
+}
+
+/// <summary>
+/// One script per voice actor (production\sessions\th\actor1_....csv): every line that actor reads, in story
+/// order, so each actor's session needs only their own sheet. Who reads what comes from "actors" in voice_cast.json.
+/// </summary>
+void WriteActorSheets(string code, List<VoiceLine> script)
+{
+    if (cast.ValueKind != JsonValueKind.Object || !cast.TryGetProperty("actors", out var actors)) return;
+    var dir = Path.Combine(prodDir, "sessions", code);
+    if (Directory.Exists(dir)) foreach (var old in Directory.GetFiles(dir, "actor*.csv")) File.Delete(old);
+    var rules = cast.GetProperty("rules").EnumerateArray().ToList();
+    string CharacterOf(string key) => key.EndsWith(".tail") ? "narrator"
+        : rules.First(r => Regex.IsMatch(key, r.GetProperty("pattern").GetString()!)).GetProperty("character").GetString()!;
+    foreach (var a in actors.EnumerateArray())
+    {
+        var id = a.GetProperty("id").GetString()!;
+        var roles = a.GetProperty("characters").EnumerateArray().Select(x => x.GetString()!).ToHashSet();
+        var tapes = a.TryGetProperty("tapes", out var t) ? t.EnumerateArray().Select(x => x.GetString()!).ToHashSet() : new HashSet<string>();
+        var lines = script.Where(v => tapes.Contains(v.Key.EndsWith(".text") ? v.Key[..^5] : "") ||
+                                      (CharacterOf(v.Key) is var c && c != "tape" && roles.Contains(c))).ToList();
+        var rows = new List<string[]>
+        {
+            code == "th"
+                ? new[] { "ลำดับ", "รหัส (ชื่อไฟล์)", "ตัวละคร", "บทที่ต้องอ่าน", "คำกำกับ", "ฉาก", "ความยาวประมาณ (วินาที)", "ไฟล์", "สถานะ" }
+                : new[] { "No", "Key (file name)", "Character", "Line to read", "Direction", "Where it plays", "About (seconds)", "File", "Status" },
+        };
+        var n = 0;
+        foreach (var v in lines)
+        {
+            // A tape's narrator ending is not a file of its own in the game: import joins it onto the tape.
+            var file = Path.Combine("sounds", "voice", code, (v.Key.EndsWith(".tail") ? v.Key[..^5] + ".text" : v.Key) + ".wav");
+            rows.Add(new[]
+            {
+                (++n).ToString(), v.Key, v.Character, v.Text, v.Direction, v.Context,
+                EstimateSeconds(v.Text, code).ToString("0"), file.Replace('\\', '/'),
+                File.Exists(Path.Combine(root, file)) ? (code == "th" ? "อัดแล้ว" : "recorded") : "",
+            });
+        }
+        var safe = Regex.Replace(a.GetProperty("file").GetString()!, @"[^A-Za-z0-9_-]", "_");
+        WriteCsv(Path.Combine(dir, $"{id}_{safe}.csv"), rows);
+        Console.WriteLine($"    sessions/{code}/{id}_{safe}.csv: {lines.Count} lines, about {lines.Sum(v => EstimateSeconds(v.Text, code)) / 60:0.0} min");
+    }
+}
+
+/// <summary>How long the synthesised placeholder is (the first variant): a guide to how long the real sound should be.</summary>
+static string PlaceholderSeconds(Func<float[]>[] gens)
+{
+    try { return (gens[0]().Length / (double)SoundSynth.Rate).ToString("0.00"); }
+    catch { return ""; }
 }
 
 /// <summary>Thai is read at roughly 13 characters a second, English at about 15.</summary>
@@ -156,9 +222,22 @@ IEnumerable<VoiceLine> VoiceLines(string code)
                 var desc = who.GetString()!;
                 var pa = desc.Contains("--style pa");
                 name = $"{name}: {desc.Split(" (")[0]}";
-                direction = (pa ? "อัดเสียงสะอาด แล้วนำเข้าด้วย --style pa (เสียงลำโพงประกาศ). " : "อัดเสียงสะอาด แล้วนำเข้าด้วย --style tape. ") + direction;
+                direction = (pa ? "อัดเสียงสะอาด ไม่ใส่เอฟเฟกต์ เครื่องมือนำเข้าทำเป็นเสียงลำโพงประกาศให้เอง. " : "อัดเสียงสะอาด ไม่ใส่เอฟเฟกต์ เครื่องมือนำเข้าทำเป็นเสียงเทปให้เอง. ") + direction;
+            }
+            // A narrator's closing words for a tape are read by the narrator, not the voice on the tape.
+            VoiceLine? tailLine = null;
+            if (tapeId.Length > 0 && cast.TryGetProperty("tails", out var tails) && tails.TryGetProperty(tapeId, out var tail) &&
+                tail.TryGetProperty(code, out var tailText) && text.TrimEnd().EndsWith(tailText.GetString()!))
+            {
+                var t2 = tailText.GetString()!;
+                text = text.TrimEnd()[..^t2.Length].TrimEnd();
+                var narrator = chars["narrator"];
+                tailLine = new VoiceLine(tapeId + ".tail", narrator.GetProperty(code == "th" ? "th" : "en").GetString()!, t2,
+                    narrator.GetProperty("direction").GetString()! + (code == "th" ? ". เครื่องมือนำเข้าต่อท้ายเทปให้เอง" : ". The import tool joins it onto the end of the tape"),
+                    code == "th" ? $"ท้าย{tapeId.Replace("tape_", "เทป ")}" : $"End of {tapeId.Replace('_', ' ')}");
             }
             yield return new VoiceLine(key, name, text.Trim(), direction, rule.GetProperty("context").GetString()!);
+            if (tailLine != null) yield return tailLine;
             break;
         }
     }
@@ -216,7 +295,7 @@ int Check()
     {
         var dir = Path.Combine(soundsDir, "voice", code);
         Console.WriteLine($"Voice ({code}): sounds\\voice\\{code}\\*.wav");
-        var script = VoiceLines(code).Select(v => v.Key).ToHashSet();
+        var script = VoiceLines(code).Select(v => v.Key).Where(k => !k.EndsWith(".tail")).ToHashSet();
         var done = 0;
         foreach (var file in Directory.Exists(dir) ? Directory.GetFiles(dir, "*.wav").OrderBy(f => f) : Enumerable.Empty<string>())
         {
@@ -256,13 +335,13 @@ static void CheckLevels(string shown, float[] s, WavInfo info, bool loop, bool v
 
 int Import(string[] a)
 {
-    if (a.Length == 0) { Console.WriteLine("import <file or folder> [--voice th|en] [--style tape|pa|clean] [--dry]"); return 1; }
+    if (a.Length == 0) { Console.WriteLine("import <file or folder> [--voice th|en] [--style auto|tape|pa|clean] [--dry]"); return 1; }
     string? Opt(string name) { var i = Array.IndexOf(a, name); return i >= 0 && i + 1 < a.Length ? a[i + 1] : null; }
     var dry = a.Contains("--dry");
     var voice = Opt("--voice");
-    var style = Opt("--style") ?? "clean";
+    var style = Opt("--style") ?? "auto";
     if (voice != null && !langs.ContainsKey(voice)) { Console.WriteLine("--voice must be th or en"); return 1; }
-    if (style is not ("clean" or "tape" or "pa")) { Console.WriteLine("--style must be clean, tape or pa"); return 1; }
+    if (style is not ("auto" or "clean" or "tape" or "pa")) { Console.WriteLine("--style must be auto, clean, tape or pa"); return 1; }
 
     var input = a[0];
     var sources = Directory.Exists(input) ? Directory.GetFiles(input, "*.wav").OrderBy(f => f).ToList()
@@ -276,13 +355,20 @@ int Import(string[] a)
         var stem = Path.GetFileNameWithoutExtension(src);
         string target;
         bool loop;
+        var fileStyle = style;
         if (voice != null)
         {
             var l = langs[voice];
+            if (stem.EndsWith(".tail"))
+            {
+                Console.WriteLine($"  join   {Path.GetFileName(src)}: goes on the end of {stem[..^5]}.text (keep it in the same folder)");
+                continue;
+            }
             if (!l.Has(stem)) { Console.WriteLine($"  skip   {Path.GetFileName(src)}: no text key '{stem}' (name the file after its key, e.g. m1.briefing.wav)"); continue; }
             if (!l.IsFixed(stem)) { Console.WriteLine($"  skip   {Path.GetFileName(src)}: this line has numbers or names filled in; it stays with the screen reader"); continue; }
             target = Path.Combine(soundsDir, "voice", voice, stem + ".wav");
             loop = false;
+            if (style == "auto") fileStyle = AutoStyle(stem);
         }
         else
         {
@@ -294,9 +380,26 @@ int Import(string[] a)
         }
 
         if (Wav.Read(src, out var why) is not { } w) { Console.WriteLine($"  skip   {Path.GetFileName(src)}: {why}"); continue; }
-        var s = Prepare(w.Samples, w.Info.Rate, voice != null, loop, style, Path.GetFileNameWithoutExtension(target));
+        var s = Prepare(w.Samples, w.Info.Rate, voice != null, loop, fileStyle, Path.GetFileNameWithoutExtension(target));
+        var joined = false;
+        if (voice != null && stem.EndsWith(".text"))
+        {
+            // The narrator's closing words for a tape ("…and then the sound cut out"): clean, after a short pause.
+            var tail = Path.Combine(Path.GetDirectoryName(src)!, stem[..^5] + ".tail.wav");
+            if (File.Exists(tail))
+            {
+                if (Wav.Read(tail, out var tailWhy) is not { } t) { Console.WriteLine($"  skip   {Path.GetFileName(tail)}: {tailWhy}"); }
+                else
+                {
+                    var ts = Prepare(t.Samples, t.Info.Rate, true, false, "clean", stem);
+                    s = s.Concat(new float[(int)(0.6f * AudioPrep.GameRate)]).Concat(ts).ToArray();
+                    joined = true;
+                }
+            }
+        }
         var info = $"{w.Info.Channels} ch {w.Info.Rate} Hz {w.Info.Bits}-bit {w.Info.Seconds:0.00} s → mono 44100 Hz 16-bit {s.Length / (double)AudioPrep.GameRate:0.00} s" +
-                   (loop ? ", loop seam blended" : "") + (voice != null && style != "clean" ? $", {style}" : "");
+                   (loop ? ", loop seam blended" : "") + (voice != null && fileStyle != "clean" ? $", {fileStyle}" : "") +
+                   (joined ? ", narrator's ending joined" : "");
         Console.WriteLine($"  {(dry ? "would " : "")}write {Path.GetRelativePath(root, target)}  ({info})");
         if (dry) continue;
         Wav.Write16(target, s, AudioPrep.GameRate);
@@ -312,6 +415,15 @@ int Import(string[] a)
     if (!dry && credits.Count > 0) WriteCredits(credits);
     Console.WriteLine($"{done} file(s) imported. Run 'check' to review them.");
     return 0;
+}
+
+/// <summary>Tapes sound like a cassette (tape 5, the station announcement, like a PA speaker); other lines stay clean.</summary>
+string AutoStyle(string key)
+{
+    if (!Regex.IsMatch(key, @"^tape_\d+\.text$")) return "clean";
+    var id = key[..^5];
+    return cast.ValueKind == JsonValueKind.Object && cast.TryGetProperty("tapes", out var tapes) &&
+           tapes.TryGetProperty(id, out var desc) && desc.GetString()!.Contains("--style pa") ? "pa" : "tape";
 }
 
 static float[] Prepare(float[] samples, int rate, bool voice, bool loop, string style, string name)
@@ -432,6 +544,6 @@ static string[] ParseCsvLine(string line)
     return cells.ToArray();
 }
 
-sealed record Cue(string Category, string Th, string Search);
+sealed record Cue(string Category, string Th, string Search, string? Style = null, string? How = null, string? Performer = null);
 
 sealed record VoiceLine(string Key, string Character, string Text, string Direction, string Context);

@@ -3,7 +3,7 @@ using SilentCity.Core;
 namespace SilentCity.Game;
 
 /// <summary>Builds every menu screen. Labels are functions, so they always read current values.</summary>
-internal static class Menus
+internal static partial class Menus
 {
     private static MenuItem Back(MenuScene scene, GameApp app) => new() { Label = () => app.L.T("menu.back"), Activate = () => scene.Back() };
 
@@ -129,6 +129,7 @@ internal static class Menus
                     Label = () => app.L.T("settings.invertWheel", OnOff(app, s.InvertWheel)),
                     Adjust = _ => { s.InvertWheel = !s.InvertWheel; Changed(); },
                 },
+                MenuItem.Of(app.L.T("settings.listen"), () => scene.Open(ListeningRoom(app, scene))),
                 Back(scene, app),
             },
         };
