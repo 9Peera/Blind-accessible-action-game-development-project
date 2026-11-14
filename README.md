@@ -24,10 +24,16 @@
 
 ทำเหมือนเฟส 0 ทุกอย่าง:
 
-1. ติดตั้ง .NET 8 SDK (ทำครั้งเดียว)
+1. ติดตั้ง .NET 8 SDK แบบ x64 (ทำครั้งเดียว) จาก https://dotnet.microsoft.com/download/dotnet/8.0 ต้องเป็นช่อง SDK ไม่ใช่ Runtime (ถ้ามี .NET รุ่นใหม่กว่า เช่น 9 หรือ 10 อยู่แล้วก็ใช้ได้)
 2. แตกไฟล์ zip
 3. เปิด cmd แล้วเข้าโฟลเดอร์เกม: `cd /d C:\Games\SilentCity`
 4. รันเกม: `dotnet run --project src\SilentCity.Game -c Release`
+
+ถ้าขึ้นว่า `It was not possible to find any installed .NET SDKs` ทั้งที่ติดตั้งแล้ว ให้สั่ง `check-dotnet.cmd` ในโฟลเดอร์เกม มันบอกว่าเป็นกรณีไหนและแก้อย่างไร สาเหตุที่พบบ่อยมีสามอย่าง:
+
+- ติดตั้ง .NET Runtime ไม่ใช่ SDK (Runtime รันโปรแกรมได้แต่สร้างไม่ได้)
+- ติดตั้งแบบ x86 (32 บิต) แทน x64
+- มี dotnet อีกตัวอยู่ก่อนใน PATH เช่น `C:\Program Files (x86)\dotnet\` ซึ่งมองไม่เห็น SDK แบบ 64 บิต แก้โดยเลื่อน `C:\Program Files\dotnet\` ขึ้นบนสุดใน Path ของ Environment Variables แล้วเปิด cmd ใหม่
 
 ในโฟลเดอร์ `lib\` มี `soft_oal.dll` (OpenAL Soft 1.25.2) และ `nvdaControllerClient.dll` (จาก NVDA 2026.3) ทั้งสองเป็นไฟล์ทางการแบบ 64 บิต ดาวน์โหลดจาก openal-soft.org และ download.nvaccess.org ทั้งสองใช้สัญญาอนุญาต LGPL ไฟล์สัญญาอยู่ใน `lib\licenses\` ต้องแจกไปพร้อมเกม วิธีอัปเดตเป็นรุ่นใหม่ดูใน `lib\README.txt`
 

@@ -2,3 +2,4 @@
 *.wav binary
 *.dll binary
 *.sln text eol=crlf
+*.cmd text eol=crlf

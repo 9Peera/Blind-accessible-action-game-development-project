@@ -1,0 +1,9 @@
+<Project>
+  <!--
+    Shared by every project. The game targets .NET 8, but anyone who installed a newer .NET (9, 10, ...)
+    instead can still run it: RollForward=Major lets it start on the next major version when 8 is missing.
+  -->
+  <PropertyGroup>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+</Project>
