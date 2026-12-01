@@ -1,0 +1,58 @@
+# Builds the ready-to-play Windows package and attaches it to a GitHub release.
+# Players need nothing else: .NET is bundled (self-contained), the OpenAL and NVDA DLLs are in lib\.
+# Runs when a tag such as v1.0.0 is pushed, or by hand from the Actions tab.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag, e.g. v1.0.0"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+
+      - name: Version
+        id: v
+        shell: pwsh
+        run: |
+          $tag = if ("${{ github.event_name }}" -eq "workflow_dispatch") { "${{ inputs.tag }}" } else { "${{ github.ref_name }}" }
+          "tag=$tag" >> $env:GITHUB_OUTPUT
+          "num=$($tag.TrimStart('v'))" >> $env:GITHUB_OUTPUT
+
+      - name: Self-test
+        run: dotnet run --project tests/SilentCity.SelfTest -c Release
+
+      - name: Publish game and server
+        shell: pwsh
+        run: |
+          $v = "${{ steps.v.outputs.num }}"
+          dotnet publish src/SilentCity.Game -c Release -r win-x64 --self-contained true -p:Version=$v -o dist/SilentCity
+          dotnet publish src/SilentCity.Server -c Release -r win-x64 --self-contained true -p:Version=$v -o dist/SilentCity/server
+          Copy-Item release/README-player.txt "dist/SilentCity/อ่านก่อนเล่น.txt"
+          Copy-Item release/README-player-en.txt "dist/SilentCity/README.txt"
+          Remove-Item dist/SilentCity/*.pdb, dist/SilentCity/server/*.pdb -ErrorAction SilentlyContinue
+          if (!(Test-Path dist/SilentCity/SilentCity.exe)) { throw "SilentCity.exe missing" }
+          if (!(Test-Path dist/SilentCity/soft_oal.dll)) { throw "soft_oal.dll missing" }
+          if (!(Test-Path dist/SilentCity/data)) { throw "data folder missing" }
+          Compress-Archive -Path dist/SilentCity -DestinationPath "SilentCity-${{ steps.v.outputs.tag }}-windows.zip"
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.v.outputs.tag }}
+          name: คืนที่เมืองดับ (Silent City) ${{ steps.v.outputs.tag }}
+          body_path: release/RELEASE_NOTES.md
+          files: SilentCity-${{ steps.v.outputs.tag }}-windows.zip
